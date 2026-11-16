@@ -61,6 +61,15 @@ body {
 }
 
 
+@font-face {
+  font-family: 'hiragana';
+  /* Gunakan ../ jika folder font berada di luar folder CSS */
+  src: url('../font/bd_hiragana_kuro.otf') format('opentype');
+
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
 
 
 

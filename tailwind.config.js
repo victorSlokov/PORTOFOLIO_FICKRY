@@ -8,6 +8,7 @@ module.exports = {
         'vam': ['DancingVampyrish', 'sans-serif'],
         'broken': ['BROKEN15', 'sans-serif'],
         'clash': ['clash', 'bold'],
+        'bd_hiragana_kuro' : ['hiragana', 'bold'],
       },
     },
   },
