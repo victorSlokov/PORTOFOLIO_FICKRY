@@ -7,7 +7,7 @@
   <title>Portofolio - Fickry Abdi Rabbani</title>
 
   <!-- Tailwind CSS v3 via CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./dist/output.css">
 
   <!-- Google Fonts: Montserrat & Libre Barcode 39 & Pixel Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,14 +24,90 @@
 <body>
 
 
-  <!-- HEADER / NAVBAR -->
-  <header id="dashboard-header" class="dashboard-nav">
-    <nav class="p-6 flex justify-between items-center bg-white shadow-sm sticky top-0 z-50">
-      <h1 class="text-2xl font-bold">@FCRYBDIBBI</h1>
-      <div class="space-x-6 text-gray-600"></div>
+  <!-- HEADER / NAVBAR (Persona 5 x Sticker Cutout Style) -->
+  <header id="dashboard-header" class="dashboard-nav sticky top-0 z-50 bg-[#FFFFFF]  transition-transform duration-300">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex justify-between items-center relative">
+
+      <!-- Brand / Logo -->
+      <a href="https://www.instagram.com/fcrybdibbi/" target="_blank" rel="noopener noreferrer"
+        class="text-lg sm:text-2xl font-black italic tracking-tighter text-[#0d0d0d] hover:text-[#e60012] transition-colors">
+        @FCRYBDIBBI
+      </a>
+
+      <!-- MENU DESKTOP (Trapesium Miring Khas UI Persona 5) -->
+      <div class="hidden md:flex items-center space-x-3">
+        <!-- Active Item -->
+        <a href="#home"
+          class="group relative inline-block -skew-x-12 bg-[#e60012] text-white border-2 border-white px-4 py-1.5 shadow-[4px_4px_0px_#000000,6px_6px_0px_#ffffff] hover:-translate-y-0.5 transition-all">
+          <span class="block skew-x-12 font-black italic uppercase text-xs tracking-widest">
+            Home
+          </span>
+        </a>
+
+        <!-- Menu Item 2 -->
+        <a href="#about"
+          class="group relative inline-block -skew-x-12 bg-[#171717] text-white border-2 border-white/80 px-4 py-1.5 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d] hover:border-[#0d0d0d] hover:-translate-y-0.5 transition-all">
+          <span class="block skew-x-12 font-black italic uppercase text-xs tracking-widest">
+            About Me
+          </span>
+        </a>
+
+        <!-- Menu Item 3 -->
+        <a href="#background"
+          class="group relative inline-block -skew-x-12 bg-[#171717] text-white border-2 border-white/80 px-4 py-1.5 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d] hover:border-[#0d0d0d] hover:-translate-y-0.5 transition-all">
+          <span class="block skew-x-12 font-black italic uppercase text-xs tracking-widest">
+            Background Me
+          </span>
+        </a>
+
+        <!-- Menu Item 4 -->
+        <a href="#project"
+          class="group relative inline-block -skew-x-12 bg-[#171717] text-white border-2 border-white/80 px-4 py-1.5 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d] hover:border-[#0d0d0d] hover:-translate-y-0.5 transition-all">
+          <span class="block skew-x-12 font-black italic uppercase text-xs tracking-widest">
+            Project
+          </span>
+        </a>
+      </div>
+
+      <!-- MENU MOBILE / BURGER BUTTON -->
+      <details id="mobile-nav-details" class="group md:hidden">
+        <summary
+          class="list-none cursor-pointer inline-flex items-center justify-center p-2 -skew-x-12 bg-[#e60012] border-2 border-white text-white shadow-[3px_3px_0px_#ffffff] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none transition-all [&::-webkit-details-marker]:hidden">
+          <!-- Ikon Garis Tiga (Burger) -->
+          <svg class="w-5 h-5 skew-x-12 block group-open:hidden" fill="none" stroke="currentColor" stroke-width="3"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="square" stroke-linejoin="miter" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <!-- Ikon Silang (Close) -->
+          <svg class="w-5 h-5 skew-x-12 hidden group-open:block text-white" fill="none" stroke="currentColor"
+            stroke-width="3" viewBox="0 0 24 24">
+            <path stroke-linecap="square" stroke-linejoin="miter" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </summary>
+
+        <!-- Dropdown Menu HP (Menu Cutout Persona 5) -->
+        <div
+          class="absolute left-0 right-0 top-full bg-[#0d0d0d] border-t-2 border-b-4 border-[#e60012] px-6 py-5 space-y-3 shadow-[0_12px_24px_rgba(0,0,0,0.9)]">
+          <a href="#home"
+            class="mobile-nav-link block -skew-x-6 px-4 py-2.5 font-black italic uppercase text-xs tracking-widest bg-[#e60012] text-white border-2 border-white shadow-[4px_4px_0px_#ffffff]">
+            <span class="block skew-x-6">01 // Home</span>
+          </a>
+          <a href="#about"
+            class="mobile-nav-link block -skew-x-6 px-4 py-2.5 font-black italic uppercase text-xs tracking-widest bg-[#171717] text-white border-2 border-white/80 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d]">
+            <span class="block skew-x-6">02 // About Me</span>
+          </a>
+          <a href="#background"
+            class="mobile-nav-link block -skew-x-6 px-4 py-2.5 font-black italic uppercase text-xs tracking-widest bg-[#171717] text-white border-2 border-white/80 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d]">
+            <span class="block skew-x-6">03 // Background Me</span>
+          </a>
+          <a href="#project"
+            class="mobile-nav-link block -skew-x-6 px-4 py-2.5 font-black italic uppercase text-xs tracking-widest bg-[#171717] text-white border-2 border-white/80 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d]">
+            <span class="block skew-x-6">04 // Project</span>
+          </a>
+        </div>
+      </details>
+
     </nav>
-
-
   </header>
 
   <!-- Indikator Navigasi Spasi -->
@@ -44,7 +120,7 @@
   <!-- SLIDE 1 — COVER -->
   <!-- SLIDE 1 — COVER (Responsif Mobile & Desktop) -->
   <section class="cover-slide relative w-full min-h-screen flex flex-col justify-between 
-    items-center overflow-hidden bg-white text-black px-6 py-5">
+    items-center overflow-hidden bg-white text-black px-6 py-5" id="home">
 
     <!-- Kontainer Utama Cover -->
     <div
@@ -90,6 +166,52 @@
 
     </div>
 
+    <!-- Bagian Footer / Tech Announcement Responsif Mobile (Sesuai Kode Anda) -->
+    <div class="w-full max-w-4xl mx-auto px-4 z-30 mt-6 mb-4">
+      <p
+        class="tech-announcement flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs text-neutral-600 text-center leading-relaxed">
+
+        <span>Website ini dibuat dengan bantuan</span>
+
+        <span
+          class="inline-flex items-center gap-1 bg-neutral-100 border border-neutral-300 px-2 py-0.5 rounded-md font-medium shadow-sm">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Google_Gemini_logo.svg" alt="Gemini AI"
+            class="w-3.5 h-3.5 sm:w-4 sm:h-4">
+          Gemini AI (model 3)
+        </span>,
+
+        <span
+          class="inline-flex items-center gap-1 bg-neutral-100 border border-neutral-300 px-2 py-0.5 rounded-md font-medium shadow-sm">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"
+            class="w-3.5 h-3.5 sm:w-4 sm:h-4">
+          HTML
+        </span>,
+
+        <span
+          class="inline-flex items-center gap-1 bg-neutral-100 border border-neutral-300 px-2 py-0.5 rounded-md font-medium shadow-sm">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"
+            class="w-3.5 h-3.5 sm:w-4 sm:h-4">
+          CSS
+        </span>,
+
+        <span
+          class="inline-flex items-center gap-1 bg-neutral-100 border border-neutral-300 px-2 py-0.5 rounded-md font-medium shadow-sm">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"
+            class="w-3.5 h-3.5 sm:w-4 sm:h-4">
+          Node.js <small class="text-[10px]">(CLI)</small>
+        </span>, dan
+
+        <span
+          class="inline-flex items-center gap-1 bg-neutral-100 border border-neutral-300 px-2 py-0.5 rounded-md font-medium shadow-sm">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
+            alt="Tailwind v3" class="w-3.5 h-3.5 sm:w-4 sm:h-4">
+          Tailwind CSS v3
+        </span>.
+
+        <b class="w-full text-center mt-1 text-neutral-800 font-semibold text-xs">Hasilnya sebagai portofolio &amp;
+          hobi.</b>
+      </p>
+    </div>
 
   </section>
 
@@ -116,6 +238,7 @@
     </div>
 
     <!-- KOLOM KIRI: Ilustrasi Karakter + Tombol CV -->
+
     <div class="about-left relative z-10 w-full lg:w-[34%] flex flex-col justify-end bg-[#c2c2c2] border-4 rounded-lg">
 
       <!-- Bungkus Ilustrasi Karakter -->
@@ -309,7 +432,7 @@
 
 
   <!-- SLIDE 3 — EXPERIENCE & SOFTWARE SKILLS -->
-  <section class="experience-section" id="experience">
+  <section class="experience-section" id="background">
     <div class="exp-container">
 
       <!-- Bungkus Utama Grid: 1 Kolom di HP, 2 Kolom di Desktop -->
@@ -340,50 +463,75 @@
         </div>
 
         <!-- 2. PENGALAMAN (HP: Urutan 2 | Desktop: Kolom Kanan Penuh) -->
+
+        <!-- 2. PENGALAMAN (HP: Urutan 2 | Desktop: Kolom Kanan Penuh) -->
         <div class="exp-col order-2 lg:col-start-2 lg:row-start-1 lg:row-span-2">
           <h2 class="exp-title">Pengalaman</h2>
-          <div class="exp-list space-y-5">
+          <div class="exp-list space-y-3">
 
-            <div class="exp-item">
-              <h3 class="mb-1.5">TOKO CAT DELUCEN’T (2020 - 3 bulan)</h3>
-              <div class="space-y-3 text-neutral-700">
+            <!-- Pengalaman 1 -->
+            <details name="exp-accordion"
+              class="exp-item group border-2 border-[#111111] bg-white/80 p-3 shadow-[3px_3px_0px_#111111] transition-all"
+              open>
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-2 font-bold select-none [&::-webkit-details-marker]:hidden">
+                <h3 class="m-0 text-sm sm:text-base">TOKO CAT DELUCEN’T (2020 - 3 bulan)</h3>
+                <span
+                  class="shrink-0 font-mono text-xs font-black px-1.5 py-0.5 bg-[#111111] text-white transition-transform duration-200 group-open:rotate-180">
+                  ▼
+                </span>
+              </summary>
+              <div class="mt-3 pt-2.5 border-t border-neutral-300 space-y-2.5 text-neutral-700">
                 <p class="company text-xs sm:text-[13px] leading-snug text-justify">• Memberikan pelayanan prima kepada
-                  pelanggan
-                  (customer service) dalam berkonsultasi dan memilih produk cat yang sesuai kebutuhan.</p>
+                  pelanggan (customer service) dalam berkonsultasi dan memilih produk cat yang sesuai kebutuhan.</p>
                 <p class="company text-xs sm:text-[13px] leading-snug text-justify">• Mengelola operasional kasir secara
-                  akurat,
-                  termasuk melakukan pencatatan transaksi penjualan, rekap pembayaran, dan pengelolaan uang tunai maupun
+                  akurat, termasuk melakukan pencatatan transaksi penjualan, rekap pembayaran, dan pengelolaan uang
+                  tunai maupun
                   non-tunai.</p>
                 <p class="company text-xs sm:text-[13px] leading-snug text-justify">• Menjaga kerapian toko, menata stok
-                  display
-                  produk cat, serta membantu proses inventaris barang harian.</p>
+                  display produk cat, serta membantu proses inventaris barang harian.</p>
               </div>
-            </div>
+            </details>
 
-            <div class="exp-item">
-              <h3 class="mb-1.5">PT PROKEMAS ADIKARYA (2022 - 2 bulan)</h3>
-              <div class="space-y-3 text-neutral-700">
-                <p class="company text-xs sm:text-[13px] leading-snug text-justify">• Melakukan proses
-                  quality control
+            <!-- Pengalaman 2 -->
+            <details name="exp-accordion"
+              class="exp-item group border-2 border-[#111111] bg-white/80 p-3 shadow-[3px_3px_0px_#111111] transition-all">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-2 font-bold select-none [&::-webkit-details-marker]:hidden">
+                <h3 class="m-0 text-sm sm:text-base">PT PROKEMAS ADIKARYA (2022 - 2 bulan)</h3>
+                <span
+                  class="shrink-0 font-mono text-xs font-black px-1.5 py-0.5 bg-[#111111] text-white transition-transform duration-200 group-open:rotate-180">
+                  ▼
+                </span>
+              </summary>
+              <div class="mt-3 pt-2.5 border-t border-neutral-300 space-y-2.5 text-neutral-700">
+                <p class="company text-xs sm:text-[13px] leading-snug text-justify">• Melakukan proses quality control
                   dasar dengan menyortir dan menyeleksi produk kardus minuman sesuai standar kualitas perusahaan.</p>
                 <p class="company text-xs sm:text-[13px] leading-snug text-justify">• Menjalankan prosedur pengemasan
-                  (packaging)
-                  produk kardus secara aman, rapi, dan efisien.</p>
+                  (packaging) produk kardus secara aman, rapi, dan efisien.</p>
                 <p class="company text-xs sm:text-[13px] leading-snug text-justify">• Bertanggung jawab atas penanganan
-                  material
-                  (material handling) dan pemindahan logistik kardus produksi ke area penyimpanan dengan aman.</p>
-              </div>
-            </div>
-
-            <div class="exp-item">
-              <h3 class="mb-1.5">MAGANG PT DAMBIRO (2024 - 6 bulan)</h3>
-              <div class="space-y-3 text-neutral-700">
-                <p class="company text-xs sm:text-[13px] leading-snug text-justify">• Merancang dan memproduksi berbagai
-                  materi
-                  visual kreatif (seperti poster, dan grafis promosi) untuk kebutuhan publikasi media sosial perusahaan.
+                  material (material handling) dan pemindahan logistik kardus produksi ke area penyimpanan dengan aman.
                 </p>
               </div>
-            </div>
+            </details>
+
+            <!-- Pengalaman 3 -->
+            <details name="exp-accordion"
+              class="exp-item group border-2 border-[#111111] bg-white/80 p-3 shadow-[3px_3px_0px_#111111] transition-all">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-2 font-bold select-none [&::-webkit-details-marker]:hidden">
+                <h3 class="m-0 text-sm sm:text-base">MAGANG PT DAMBIRO (2024 - 6 bulan)</h3>
+                <span
+                  class="shrink-0 font-mono text-xs font-black px-1.5 py-0.5 bg-[#111111] text-white transition-transform duration-200 group-open:rotate-180">
+                  ▼
+                </span>
+              </summary>
+              <div class="mt-3 pt-2.5 border-t border-neutral-300 space-y-2.5 text-neutral-700">
+                <p class="company text-xs sm:text-[13px] leading-snug text-justify">• Merancang dan memproduksi berbagai
+                  materi visual kreatif (seperti poster, dan grafis promosi) untuk kebutuhan publikasi media sosial
+                  perusahaan.</p>
+              </div>
+            </details>
 
           </div>
         </div>
@@ -472,1398 +620,491 @@
       </div>
 
     </div>
+
+
+
   </section>
 
-  <!--==========================================SLIDE 4 — PROJECT TTB==========================================-->
-
-  <!-- ============ SLIDE 4 — Pengembangan Produk ============ -->
-  <section class="relative z-10 w-full min-h-[auto] sm:min-h-screen overflow-hidden border-b border-white/10 
-    bg-black flex flex-col justify-start py-6 sm:py-10" id="project-1">
-
-    <img src="Adobe_ilustrasi/awan1.webp" alt="" data-animate="slide-right" class="pointer-events-none absolute 
-    inset-0 z-0 h-full w-full object-cover object-bottom 
-      [mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)] 
-      [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)]">
-
-
-    <div class="relative z-10 flex h-full flex-col items-center px-4 pt-2 sm:pt-6 text-center">
-      <h2 class="text-[clamp(1.8rem,4vw,3.5rem)] font-extrabold leading-tight text-[hsl(41,100%,50%)]">Pengembangan
-        Produk</h2>
-      <p class="mt-1 text-base sm:text-lg font-semibold text-[hsl(41,100%,50%)]">Tindak Tutur Barudak</p>
-
-      <div class="mt-4 sm:mt-8 grid w-full max-w-5xl grid-cols-1 items-center gap-4 sm:gap-6 sm:grid-cols-2">
-        <div class="flex h-[150px] sm:h-[260px] items-center justify-center">
-          <img src="Adobe_ilustrasi/logo 1.png" alt="Logo 1" data-animate="slide-left"
-            class="max-h-full max-w-full object-contain">
-        </div>
-        <div class="flex h-[150px] sm:h-[260px] items-center justify-center">
-          <img src="Adobe_ilustrasi/logo 2.png" alt="Logo 2" data-animate="slide-right"
-            class="max-h-full max-w-full object-contain [--delay:0.2s]">
-        </div>
-      </div>
-
-      <div data-animate="slide-right" class="mt-4 sm:mt-6 flex flex-col items-center gap-1 sm:gap-2 [--delay:0.3s]">
-        <img src="Adobe_ilustrasi/logo_ai.webp" alt="Adobe Illustrator"
-          class="h-16 w-16 sm:h-20 sm:w-20 object-contain">
-        <span class="text-xs sm:text-sm font-bold text-[hsl(41,100%,50%)]">Adobe Ilustator</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ SLIDE 5 — Deskripsi Produk ============ -->
-  <section
-    class="relative z-10 w-full min-h-[auto] sm:min-h-screen overflow-hidden border-b border-white/10 bg-black flex flex-col justify-start py-6 sm:py-10">
-    <img src="Adobe_ilustrasi/awan2.webp" alt="" data-animate="slide-right" class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover object-bottom 
-      [mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)] 
-      [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)]">
-
-    <div class="relative z-10 mx-auto flex h-full max-w-5xl flex-col items-center px-4 pt-2 sm:pt-6 text-center">
-      <h2 class="text-[clamp(1.8rem,4vw,3.5rem)] font-extrabold leading-tight text-[hsl(41,100%,50%)]">Deskripsi Produk
-      </h2>
-
-      <h3 class="mt-4 sm:mt-8 text-xl sm:text-[28px] font-extrabold tracking-wide text-white">HISTORI TINDAK TUTUR
-        BARUDAK</h3>
-
-      <div class="mt-3 sm:mt-5 max-w-3xl space-y-3 sm:space-y-4 text-xs sm:text-sm leading-relaxed text-neutral-200">
-        <p>
-          <b class="block">Tugas Project Kampus</b>
-          Kata tindak tutur berarti tindakan berbicara atau menyampaikan pesan dan barudak mengartikan anak-anak.
-          Jadi arti Tindak Tutur Barudak yaitu "Anak-anak yang menyampaikan suatu pesan". Brand ini menyampaikan
-          bagaimana cerita dan ekspresi melalui produk pakaian.
-        </p>
-        <p>
-          Warna emas kami pilih untuk memberi kesan keberuntungan, kemewahan, dan keindahan sejalan dengan
-          kebudayaan di Indonesia yang beragam. Biru dongker melambangkan kepercayaan, martabat, kecerdasan,
-          dan otoritas.
-        </p>
-      </div>
-
-      <div class="mt-4 sm:mt-8 grid w-full grid-cols-1 gap-4 sm:gap-6 sm:grid-cols-2 pb-4">
-        <div class="overflow-hidden rounded-lg" data-animate="slide-left">
-          <img src="flipbook/ttb/Tindak Tutur Barudak-page-14.webp" alt="Mockup TTB 1"
-            class="h-full max-h-[250px] sm:max-h-[380px] w-full object-cover" onclick="openZoom(this)"
-            id="fotografi_pointer">
-        </div>
-        <div class="overflow-hidden rounded-lg [--delay:0.2s]" data-animate="slide-right">
-          <img src="flipbook/ttb/Tindak Tutur Barudak-page-24.webp" alt="Mockup TTB 2"
-            class="h-full max-h-[250px] sm:max-h-[380px] w-full object-cover" onclick="openZoom(this)"
-            id="fotografi_pointer">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ SLIDE 7 — Mockup Produk ============ -->
-  <section
-    class="relative z-10 w-full min-h-[auto] sm:min-h-screen overflow-hidden border-b border-white/10 bg-black flex flex-col justify-start py-6 sm:py-10">
-    <img src="Adobe_ilustrasi/awan2.webp" alt="" data-animate="slide-right" class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover object-bottom 
-      [mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)] 
-      [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)]">
-
-    <div class="relative z-10 flex h-full flex-col items-center px-4 pt-2 sm:pt-6">
-      <h2 class="text-[clamp(1.8rem,4vw,3.5rem)] font-extrabold leading-tight text-[hsl(41,100%,50%)]">Mockup Produk
-      </h2>
-
-      <div class="mt-4 flex w-full max-w-6xl flex-col items-center">
-        <div class="flex w-full flex-col sm:flex-row gap-2 sm:gap-0">
-          <img src="flipbook/ttb/Tindak Tutur Barudak-page-18.webp" alt="Design Folcard" data-animate="slide-left"
-            class="w-full object-contain sm:w-1/2 max-h-[200px] sm:max-h-none">
-          <img src="flipbook/ttb/Tindak Tutur Barudak-page-17.webp" alt="Kemasan produk" data-animate="slide-right"
-            class="w-full object-contain sm:w-1/2 max-h-[200px] sm:max-h-none [--delay:0.2s]">
-        </div>
-        <img src="flipbook/ttb/Tindak Tutur Barudak-page-16.webp" alt="Logo merek dan t-shirt"
-          data-animate="slide-right"
-          class="max-h-[25vh] sm:max-h-[38vh] w-full max-w-3xl object-contain [--delay:0.4s] mt-2">
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ SLIDE 8 — Mockup Model ============ -->
-  <section
-    class="relative z-10 w-full min-h-[auto] sm:min-h-screen overflow-hidden border-b border-white/10 bg-black flex flex-col justify-start py-6 sm:py-10">
-    <img src="Adobe_ilustrasi/awan1.webp" alt="" data-animate="slide-right" class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover object-bottom 
-      [mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)] 
-      [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)]">
-
-    <div class="relative z-10 flex h-full items-center py-4">
-      <div class="grid w-full grid-cols-1 sm:grid-cols-2 gap-4">
-        <img src="flipbook/ttb/Tindak Tutur Barudak-page-25.webp" alt="Mockup model 1" data-animate="slide-left"
-          class="w-full object-contain max-h-[300px] sm:max-h-none">
-        <img src="flipbook/ttb/Tindak Tutur Barudak-page-26.webp" alt="Mockup model 2" data-animate="slide-right"
-          class="w-full object-contain max-h-[300px] sm:max-h-none [--delay:0.2s]">
-      </div>
-    </div>
-
-    <!-- Tombol Lihat Full Webp (Posisi di Tengah) -->
-    <a href="https://drive.google.com/file/d/1sm1iXnrQtOAV0-pJyXa1WimI-oC-3t0G/view?usp=drive_open" target="_blank"
-      rel="noopener noreferrer" data-animate="slide-left"
-      class="group absolute bottom-6 sm:bottom-12 left-1/2 -translate-x-1/2 z-30 flex flex-col items-center gap-1.5 rounded-xl border border-white/20 bg-black/75 px-3 py-2 sm:px-4 sm:py-3 shadow-xl backdrop-blur hover:bg-white hover:border-white">
-      <img src="Adobe_ilustrasi/btnwebp.webp" alt=""
-        class="h-[35px] w-[35px] sm:h-[50px] sm:w-[50px] object-contain transition group-hover:scale-110">
-      <span class="text-[10px] sm:text-[11px] font-semibold tracking-wide text-white group-hover:text-black">Lihat Full
-        Webp</span>
-    </a>
-  </section>
-
-  <!-- Mockup lainnya -->
-  <section class="py-12 px-4 max-w-1xl mx-auto bg-[#000000]">
-    <!-- Judul Section -->
-    <div class="py-12 px-4 max-w-6xl mx-auto bg-[#000000] -z-10">
-      <h2 class="text-2xl font-bold text-center mb-8 text-white">Mockup Tugas Kampus Pon Aceh Rebrending</h2>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 items-start">
-
-        <!-- Item Gambar 1 -->
-        <div class="overflow-hidden rounded-xl shadow-lg bg-gray-800 group">
-          <img src="mockup/pon01.webp" alt="Karya 1"
-            class="w-full h-auto object-contain  transition duration-300 cursor-pointer" onclick="openZoom(this)">
-        </div>
-
-        <!-- Item Gambar 2 -->
-        <div class="overflow-hidden rounded-xl shadow-lg bg-gray-800 group">
-          <img src="mockup/pon02.webp" alt="Karya 2"
-            class="w-full h-auto object-contain  transition duration-300 cursor-pointer" onclick="openZoom(this)">
-        </div>
-
-        <!-- Item Gambar 3 -->
-        <div class="overflow-hidden rounded-xl shadow-lg bg-gray-800 group">
-          <img src="mockup/pon03.webp" alt="Karya 3"
-            class="w-full h-auto object-contain  transition duration-300 cursor-pointer" onclick="openZoom(this)">
-        </div>
-
-        <!-- Item Gambar 4 -->
-        <div class="overflow-hidden rounded-xl shadow-lg bg-gray-800 group">
-          <img src="mockup/pon04.webp" alt="Karya 4"
-            class="w-full h-auto object-contain  transition duration-300 cursor-pointer" onclick="openZoom(this)">
-        </div>
-
-        <!-- Item Gambar 5 -->
-        <div class="overflow-hidden rounded-xl shadow-lg bg-gray-800 group">
-          <img src="mockup/pon05.webp" alt="Karya 5"
-            class="w-full h-auto object-contain  transition duration-300 cursor-pointer" onclick="openZoom(this)">
-        </div>
-
-        <!-- Item Gambar 6 -->
-        <div class="overflow-hidden rounded-xl shadow-lg bg-gray-800 group">
-          <img src="mockup/pon06.webp" alt="Karya 6"
-            class="w-full h-auto object-contain  transition duration-300 cursor-pointer" onclick="openZoom(this)">
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- SLIDE 9 — ASSET GAME PIXEL (POSISI RESPONSIF HP & KOMPUTER) -->
-  <div class="stack-wrapper">
-    <section
-      class="sticky top-0 w-full min-h-screen relative block overflow-hidden bg-cover bg-center bg-no-repeat z-10 [top:-10%]"
-      style="background-image: url('asset_pixel/ttb/bg.webp');">
-
-
-      <!-- Wrapper Kontainer Karakter -->
-      <div class="absolute inset-0 w-full h-full flex justify-between items-center px-4 sm:px-12 md:block">
-
-        <!-- Karakter 1 (Sebelah Kiri) -->
-        <!-- Di HP posisinya agak ke bawah (top-[75%]), di komputer/tablet kembali ke top-[65%] -->
-        <div
-          class="absolute top-[70%] sm:top-[65%] left-[20%] sm:left-[25%] w-[120px] sm:w-[160px] md:w-[200px] z-20 -translate-x-1/2 -translate-y-1/2 will-change-transform group cursor-pointer">
-          <img src="asset_pixel/ttb/karakter_1.gif" alt="Karakter 1"
-            class="w-full h-auto object-cover block transition-all duration-300 group-hover:grayscale-[50%]"
-            loading="lazy" decoding="async" width="1920" height="1080">
-        </div>
-
-        <!-- Farmgirl / Karakter 2 (Sebelah Kanan) -->
-        <!-- Di HP posisinya agak ke bawah (top-[72%]), di komputer/tablet kembali ke top-[60%] -->
-        <div
-          class="absolute top-[70%] sm:top-[65%] left-[80%] sm:left-[59%] w-[120px] sm:w-[160px] md:w-[200px] z-20 -translate-x-1/2 sm:translate-x-[45%] -translate-y-1/2 will-change-transform group cursor-pointer">
-          <img src="asset_pixel/ttb/farmgirl.gif" alt="Farmgirl 1"
-            class="w-full h-auto object-cover block transition-all duration-300 group-hover:grayscale-[50%]"
-            loading="lazy" decoding="async" width="1920" height="1080">
-        </div>
-
-      </div>
-
-    </section>
+  <!-- Lengkungan Hitam Bawah (Menyatu ke Section Berikutnya) -->
+  <div class="pointer-events-none relative w-full overflow-hidden leading-none mt-10">
+    <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="block w-full h-12 sm:h-20 md:h-24"
+      preserveAspectRatio="none">
+      <path d="M0 24C360 112 1080 112 1440 24V120H0V24Z" fill="#161618" />
+    </svg>
   </div>
 
-  <!-- SECTION GALERI GRID KOTAK ASSET -->
-  <section class="w-full min-h-[400px] bg-repeat bg-auto py-8"
-    style="background-image: url('asset_pixel/ttb/tanah.webp');">
+  <section id="project" class="relative w-full py-16 px-4 sm:px-8 bg-[#161618] text-[#111111] overflow-hidden">
+    <!-- Background Cutting Mat (Garis Grid + Angka Skala) -->
+    <div class="pointer-events-none absolute inset-0 opacity-25" style="
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,0.12) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.12) 1px, transparent 1px);
+      background-size: 24px 24px;
+    "></div>
 
-    <div class="square-gallery-header mb-6 text-center px-4">
-      <h2 class="square-gallery-title text-xl sm:text-5xl font-bold">Asset Game Pixel Art</h2>
-      <p class="square-gallery-subtitle text-xs sm:text-sm text-neutral-300">Scroll kebawah untuk melihat tampilan penuh
-      </p>
+    <div class="relative z-10 mx-auto max-w-6xl">
+      <!-- Header Section -->
+      <div class="mb-12 flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-zinc-700/80 pb-5">
+        <div>
+          <span
+            class="inline-block bg-[#d93829] text-white px-2.5 py-0.5 text-[10px] font-black uppercase tracking-widest mb-2">
+            PORTFOLIO ARCHIVE // 2026
+          </span>
+          <h2 class="text-4xl sm:text-6xl font-black uppercase tracking-tight text-[#f2efe9] leading-tight mb-4"
+            style="font-family: 'Impact', 'Arial Black', sans-serif;">
+            PROJECT COLLAGE
+          </h2>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="w-4 h-4 rounded-full bg-[#e65c2e]"></span>
+          <span class="w-4 h-4 rounded-full bg-[#1e3a8a]"></span>
+          <span class="w-4 h-4 rounded-full bg-[#f59e0b]"></span>
+          <span class="ml-1 font-mono text-xs text-zinc-400">@fcrybdibbi</span>
+          <span class="ml-1 font-mono text-xs text-zinc-400">klik button</span>
+        </div>
+      </div>
 
-      <p class="square-gallery-subtitle text-xs sm:text-sm text-neutral-300 block md:hidden">Clik 2x untuk zoom in
-      </p>
-    </div>
-
-    <!-- Tambahkan utility Tailwind grid responsif di sini -->
-    <div
-      class="square-gallery-grid grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 sm:gap-4 px-4 max-w-5xl mx-auto">
-
-      <!-- Jika asset_01 ingin dibuat normal seukuran kotak lain di HP, hilangkan/ubah kelas item-wide atau buat ukurannya seragam -->
+      <!-- GRID 12 COLLAGE CARDS (Bisa ditambah terus ke bawah) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
 
 
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_02.webp" alt="Asset 2" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_03.webp" alt="Asset 3" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_04.webp" alt="Asset 4" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_05.webp" alt="Asset 5" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_06.webp" alt="Asset 6" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_07.webp" alt="Asset 7" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_08.webp" alt="Asset 8" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_09.webp" alt="Asset 9" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_10.webp" alt="Asset 10" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_11.webp" alt="Asset 11" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_12.webp" alt="Asset 12" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_13.webp" alt="Asset 13" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_14.webp" alt="Asset 14" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_15.webp" alt="Asset 15" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_16.webp" alt="Asset 16" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_17.webp" alt="Asset 17" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_18.webp" alt="Asset 18" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_19.webp" alt="Asset 19" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_20.webp" alt="Asset 20" loading="lazy"
-          onclick="openZoom(this)"></div>
-      <div class="square-gallery-item"><img src="asset_pixel/ttb/asset_21.webp" alt="Asset 21" loading="lazy"
-          onclick="openZoom(this)"></div>
-    </div>
-  </section>
 
-  <!-- MODAL POP-UP ZOOM -->
-  <div id="imageZoomModal" class="zoom-modal" onclick="closeZoom()">
-    <span class="zoom-close-btn" onclick="closeZoom()">&times;</span>
-    <img class="zoom-modal-content" id="zoomedImage" alt="Zoomed View">
-  </div>
-  </div>
 
-  <!-- FOOTER SECTION (Paling Bawah) -->
-  <section class="w-full">
-    <footer
-      class="w-full bg-repeat bg-auto text-white px-4 sm:px-[5vw] pt-[60px] pb-5 box-border overflow-hidden border-t border-white/10"
-      style="background-image: url('asset_pixel/ttb/tanah.webp');">
+        <!-- ================= CARD 01 ================= -->
+        <article class="group relative pt-4 px-2">
 
-      <!-- Container Utama Footer -->
-      <div class="max-w-[1100px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-10">
+          <!-- Layer Kertas Belakang Miring Kiri (Efek Poster Bertumpuk) -->
+          <div class="absolute inset-x-3 top-5 bottom-1 -rotate-3 bg-[#d6d3cb] border border-zinc-500 shadow-lg 
+            transition duration-300 group-hover:-rotate-6">
+          </div>
 
-        <!-- SISI KIRI (Teks, Kotak Box, & Tombol) -->
-        <div class="flex-1 w-full max-w-[500px]">
+          <!-- Layer Poster Utama Miring Kanan -->
+          <div
+            class="relative rotate-1 bg-[#f2efe9] border-2 border-[#111111] p-3 shadow-[0_14px_30px_rgba(0,0,0,0.65)] transition duration-300 group-hover:rotate-0 group-hover:-translate-y-1">
 
-          <!-- Kotak Deskripsi -->
-          <div class="bg-black rounded-[5px] p-4 sm:p-5 box-border mb-6">
+            <!-- Top Tag Merah (Gaya Label YAMANASHI) -->
+            <div class="flex items-center justify-between mb-1">
+              <span
+                class="inline-flex items-center gap-1 bg-[#d93829] text-white px-2 py-0.5 text-[9px] font-black uppercase tracking-wider">
+                ● PROJECT 01
+              </span>
+              <span class="font-mono text-[10px] font-black text-[#111111]">Adobe ILustator</span>
+            </div>
+
+            <!-- Display Headline Raksasa (Gaya DENACHICC) -->
             <h3
-              class="font-['Montserrat',sans-serif] text-[1.6rem] sm:text-[1.8rem] font-extrabold mb-3 tracking-[1px]">
-              EXPLORE MY WORKS</h3>
-            <p
-              class="font-['Montserrat',Arial,Helvetica,sans-serif] text-[0.95rem] sm:text-[0.98rem] text-[#fdfdfd] leading-[1.6] mb-0">
-              Lihat demo prototipe game (Mobile and Desktop), dan aset pixel art lainnya di halaman itch.io resmi
-              saya.
-              <br><strong class="font-bold">Free download asset & Demo</strong>
-            </p>
-          </div>
-
-          <!-- Tombol Itch.io -->
-          <a href="https://fickry.itch.io" target="_blank" rel="noopener noreferrer"
-            class="inline-flex items-center gap-2.5 px-6 py-3 bg-[#fa5c5c] text-white font-['Montserrat',sans-serif] text-[0.95rem] font-bold rounded-lg shadow-[0_4px_14px_rgba(250,92,92,0.35)] hover:bg-[#ff4747] hover:-translate-y-0.5 hover:shadow-[0_6px_20px_rgba(250,92,92,0.5)] transition-all duration-300">
-            <svg class="w-5 h-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-              <path
-                d="M3.29 2C2.58 2 2 2.58 2 3.29v17.42C2 21.42 2.58 22 3.29 22h17.42c.71 0 1.29-.58 1.29-1.29V3.29C22 2.58 21.42 2 20.71 2H3.29zm2.42 4.29h12.58v1.71H5.71V6.29zm0 3.43h12.58v1.71H5.71V9.72zm2.57 3.43h7.43v1.71H8.28v-1.71zm1.72 3.43h4v1.71h-4v-1.71z" />
-            </svg>
-            <span>View on itch.io</span>
-          </a>
-
-        </div>
-
-        <!-- SISI KANAN (Gambar Miring / Tilted Showcase) -->
-        <div class="flex justify-center items-center w-full lg:w-auto my-6 lg:my-0">
-          <div
-            class="relative rotate-[-6deg] [transform:rotate(-6deg)_rotateY(-8deg)] hover:rotate-0 transition-transform duration-400">
-            <img src="asset_pixel/ttb/asset_ui_ux.webp" alt="Footer Showcase"
-              class="w-full max-w-[280px] sm:max-w-[340px] h-auto rounded-2xl block object-cover pointer-events-none"
-              loading="lazy">
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Bottom Copyright -->
-      <div
-        class="max-w-[1100px] mx-auto mt-10 pt-5 border-t-[5px] border-[#fcfafa] text-center text-[0.85rem] text-[#fffdfd]">
-        <p>&copy; 2026 Fickry Abdi Rabbani. All rights reserved.</p>
-      </div>
-
-    </footer>
-  </section>
-
-  <!-- SLIDE 10 — GALERI PORTOFOLIO PAGE 1 - 10 -->
-  <section class="py-16 relative overflow-hidden bg-gradient-to-b from-[#533416] to-[#F3D2AF] z-10"
-    id="fotografi-gallery">
-
-
-    <div class="container px-5 py-12 mx-auto flex flex-wrap relative  -z-10">
-
-      <!-- Judul & Deskripsi Gallery -->
-      <div class="flex w-full mb-12 flex-wrap justify-center text-center">
-        <h1 class="font-['clash'] text-2xl sm:text-5xl font-bold flex items-center justify-center gap-1">
-          <span class="inline-block bg-red-400 text-black px-2 py-1 leading-none rounded-sm">F</span>
-          <span class="inline-block bg-orange-400 text-black px-2 py-1 leading-none rounded-sm">O</span>
-          <span class="inline-block bg-amber-300 text-black px-2 py-1 leading-none rounded-sm">T</span>
-          <span class="inline-block bg-lime-400 text-black px-2 py-1 leading-none rounded-sm">O</span>
-          <span class="inline-block bg-emerald-400 text-black px-2 py-1 leading-none rounded-sm">G</span>
-          <span class="inline-block bg-cyan-400 text-black px-2 py-1 leading-none rounded-sm">R</span>
-          <span class="inline-block bg-sky-400 text-black px-2 py-1 leading-none rounded-sm">A</span>
-          <span class="inline-block bg-indigo-400 text-black px-2 py-1 leading-none rounded-sm">F</span>
-          <span class="inline-block bg-pink-400 text-black px-2 py-1 leading-none rounded-sm">I</span>
-        </h1>
-      </div>
-      <p class="lg:pl-6 lg:w-2/3 mx-auto leading-relaxed text-base text-gray-600 block md:hidden">
-        klik 2x untuk zoom in
-      </p>
-      <!-- Grid Layout Gambar (10 Halaman) -->
-      <div class=" flex flex-wrap md:-m-2 -m-1">
-        <!-- SISI KIRI (PAGE 1 - 5) -->
-        <div class="flex flex-wrap w-full md:w-1/2">
-
-          <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group relative overflow-hidden group">
-            <img alt="Gallery Page 1"
-              class="w-full object-cover h-full object-center block rounded-lg shadow-sm transition-opacity duration-300 group-hover:opacity-90"
-              src="gallery/foto_01.webp" loading="lazy" decoding="async" width="500" height="300"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp"
-              class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-
-          <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
-            <img alt="Gallery Page 2" class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
-              src="gallery/foto_02.webp" loading="lazy" decoding="async" width="501" height="301"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp"
-              class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-
-
-          <div class="md:p-2 p-1 w-full relative overflow-hidden group">
-            <img alt="Gallery Page 3" class="w-full h-full object-cover object-center block rounded-lg shadow-sm"
-              src="gallery/foto_03.webp" loading="lazy" decoding="async" width="600" height="360"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp"
-              class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-
-
-
-          <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
-            <img alt="Gallery Page 4" class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
-              src="gallery/foto_04.webp" loading="lazy" decoding="async" width="502" height="302"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp"
-              class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-
-
-          <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
-            <img alt="Gallery Page 5" class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
-              src="gallery/foto_06.webp" loading="lazy" decoding="async" width="503" height="303"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp"
-              class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-        </div>
-
-        <!-- SISI KANAN (PAGE 6 - 10) -->
-        <div class="flex flex-wrap w-full md:w-1/2 ">
-
-          <div class="md:p-2 p-1 w-full relative overflow-hidden group">
-            <img alt="Gallery Page 6" class="w-full h-full object-cover object-center block rounded-lg shadow-sm"
-              src="gallery/foto_09.webp" loading=" lazy" decoding="async" width="601" height="361"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out 
-               pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-
-          <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
-            <img alt="Gallery Page 7" class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
-              src="gallery/foto_07.webp" loading="lazy" decoding="async" width="504" height="304"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out 
-               pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-
-          <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
-            <img alt="Gallery Page 8" class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
-              src="gallery/foto_08.webp" loading="lazy" decoding="async" width="505" height="305"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out 
-               pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-
-
-          <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
-            <img alt="Gallery Page 9" class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
-              src="gallery/foto_10.webp" loading="lazy" decoding="async" width="506" height="306"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out 
-               pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-
-
-          <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
-            <img alt="Gallery Page 10" class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
-              src="gallery/foto_11.webp" loading="lazy" decoding="async" width="507" height="307"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out 
-               pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-        </div>
-
-
-
-        <!-- SISI kiri (PAGE 11 - 15) -->
-
-        <div class="flex flex-wrap w-full md:w-1/2">
-          <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
-            <img alt="Gallery Page 11" class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
-              src="gallery/ttb/page_01.webp" loading="lazy" decoding="async" width="500" height="300"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none 
-               rounded-lg -z-10 will-change-transform backface-hidden" alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-
-          <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
-            <img alt="Gallery Page 12" class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
-              src="gallery/ttb/page_07.webp" loading="lazy" decoding="async" width="501" height="301"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp"
-              class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-
-        </div>
-
-        <div class="flex flex-wrap w-full md:w-1/2">
-          <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group ">
-            <img alt="Gallery Page 13" class="w-full h-full object-cover object-center block rounded-lg shadow-sm"
-              src="gallery/foto_12.webp" loading="lazy" decoding="async" width="600" height="360"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp"
-              class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-
-
-          <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
-            <img alt="Gallery Page 13" class="w-full h-full object-cover object-center block rounded-lg shadow-sm"
-              src="gallery/ttb/page_08.webp" loading="lazy" decoding="async" width="600" height="360"
-              onclick="openZoom(this)" id="fotografi_pointer">
-
-            <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-            <img src="asset/asb.webp"
-              class="absolute inset-0 w-full h-full object-cover transform translate-y-full
-               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
-              alt="Foto Kedua yang Muncul dari Bawah">
-
-          </div>
-        </div>
-
-
-
-
-
-
-
-      </div>
-  </section>
-
-  <!-- SECTION PORTFOLIO / SHOWCASE -->
-  <section class="w-full bg-black py-16 px-4 sm:px-8 font-sans text-white">
-    <div class="max-w-5xl mx-auto">
-
-      <!-- Header Title -->
-      <div class="text-center mb-10">
-        <h2 class="font-['vam'] text-3xl sm:text-4xl font-light tracking-wide uppercase">POSTER</h2>
-        <p class="text-gray-400 text-sm sm:text-base mt-2">Adobe Illustrator, Figma & Photoshop</p>
-        <p class="text-gray-500 text-xs sm:text-sm mt-1 max-w-xl mx-auto">
-        <div class="flex flex-col text-center w-full mb-1 block md:hidden">
-          <p class="lg:w-2/3 mx-auto leading-relaxed text-base">Klik dua kali untuk melihat detail.</p>
-        </div>
-        </p>
-      </div>
-
-      <!-- Case Header -->
-      <div class="flex justify-between items-end border-b border-gray-800 pb-3 mb-6">
-        <span class="text-gray-400 text-sm">Poster untuk media Instagram CV Dambiro</span>
-        <span class="text-xl sm:text-2xl font-serif font-light text-gray-200 hidden md:block">01 WB Trans</span>
-      </div>
-
-      <!-- MAIN GRID CONTAINER -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
-
-        <!-- KOLOM KIRI: 1 Poster Utama Besar (Rasio 4:5 Pas Poster IG) -->
-        <div
-          class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-          <img src="poster/poster_06.webp" alt="Poster Utama WB Trans" class="w-full h-full object-cover "
-            loading="lazy" decoding="async" onclick="openZoom(this)">
-
-
-
-        </div>
-
-        <!-- KOLOM KANAN: Grid 2x2 (4 Poster Kecil dengan Rasio 4:5 Sesuai Gambar) -->
-        <div class="grid grid-cols-2 gap-3">
-
-          <!-- Poster Kecil 1 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/poster_07.webp" alt="Poster 1" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-          <!-- Poster Kecil 2 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/poster_12.webp" alt="Poster 2" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-          <!-- Poster Kecil 3 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/poster_09.webp" alt="Poster 3" class="w-full h-full object-cover " loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-          <!-- Poster Kecil 4 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/poster_10.webp" alt="Poster 4" class="w-full h-full object-cover " loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-        </div>
-
-      </div>
-
-
-
-      <!-- Case Header 2-->
-      <div class="flex justify-between items-end border-b border-gray-800 pb-3 mb-6">
-        <span class="text-gray-400 text-sm">Poster untuk media Instagram CV Dambiro</span>
-        <span class="text-xl sm:text-2xl font-serif font-light text-gray-200 hidden md:block">02 WB Trans</span>
-      </div>
-
-      <!-- MAIN GRID CONTAINER -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
-
-        <!-- KOLOM KIRI: 1 Poster Utama Besar (Rasio 4:5 Pas Poster IG) -->
-        <div
-          class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-          <img src="poster/poster_01.webp" alt="Poster Utama WB Trans" class="w-full h-full object-cover "
-            loading="lazy" decoding="async" onclick="openZoom(this)">
-        </div>
-
-
-        <!-- KOLOM KANAN: Grid 2x2 (4 Poster Kecil dengan Rasio 4:5 Sesuai Gambar) -->
-        <div class="grid grid-cols-2 gap-3">
-
-          <!-- Poster Kecil 1 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/poster_13.webp" alt="Poster 1" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-          <!-- Poster Kecil 2 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/poster_11.webp" alt="Poster 2" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-          <!-- Poster Kecil 3 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/poster_15.webp" alt="Poster 3" class="w-full h-full object-cover " loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-          <!-- Poster Kecil 4 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/poster_14.webp" alt="Poster 4" class="w-full h-full object-cover " loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Case Header 3-->
-      <div class="flex justify-between items-end border-b border-gray-800 pb-3 mb-6">
-        <span class="text-gray-400 text-sm">Poster untuk PO Laju Prima </span>
-        <span class="text-xl sm:text-2xl font-serif font-light text-gray-200 hidden md:block">02 WB Trans</span>
-      </div>
-
-      <!-- MAIN GRID CONTAINER -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
-
-        <!-- KOLOM KIRI: 1 Poster Utama Besar (Rasio 4:5 Pas Poster IG) -->
-        <div
-          class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-          <img src="poster/poster_05.webp" alt="Poster Utama WB Trans" class="w-full h-full object-cover "
-            loading="lazy" decoding="async">
-        </div>
-
-
-        <!-- KOLOM KANAN: Grid 2x2 (4 Poster Kecil dengan Rasio 4:5 Sesuai Gambar) -->
-        <div class="grid grid-cols-2 gap-3">
-
-          <!-- Poster Kecil 1 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/poster_04.webp" alt="Poster 1" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-          <!-- Poster Kecil 2 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/poster_03.webp" alt="Poster 2" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-          <!-- Poster Kecil 3 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/poster_02.webp" alt="Poster 3" class="w-full h-full object-cover " loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-          <!-- Poster Kecil 4 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/poster_16.webp" alt="Poster 4" class="w-full h-full object-cover " loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-        </div>
-      </div>
-
-
-
-      <!-- Case Header 4-->
-      <div class="flex justify-between items-end border-b border-gray-800 pb-3 mb-6">
-        <span class="text-gray-400 text-sm">Poster lomba untuk event </span>
-        <span class="text-xl sm:text-2xl font-serif font-light text-gray-200 hidden md:block">02 event</span>
-      </div>
-
-      <!-- MAIN GRID CONTAINER -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
-
-        <!-- KOLOM KIRI: 1 Poster Utama Besar (Rasio 4:5 Pas Poster IG) -->
-        <div
-          class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-          <img src="poster/brosur_event01.webp" alt="Poster Utama WB Trans" class="w-full h-full object-cover "
-            loading="lazy" decoding="async" onclick="openZoom(this)">
-
-
-
-        </div>
-
-
-        <!-- KOLOM KANAN: Grid 2x2 (4 Poster Kecil dengan Rasio 4:5 Sesuai Gambar) -->
-        <div class="grid grid-cols-2 gap-3">
-
-          <!-- Poster Kecil 1 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/brosur_event02.webp" alt="Poster 1" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-          <!-- Poster Kecil 2 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/brosur_event03.webp" alt="Poster 2" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-          <!-- Poster Kecil 3 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/brosur_event04.webp" alt="Poster 3" class="w-full h-full object-cover " loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-
-          <!-- Poster Kecil 4 -->
-          <div
-            class="w-full bg-[#121212] overflow-hidden border border-gray-800 hover:border-white transition-colors duration-300 aspect-[4/5] cursor-pointer">
-            <img src="poster/brosur_event05.webp" alt="Poster 4" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-        </div>
-      </div>
-
-      <!-- Case Header 5-->
-      <div class="flex justify-between items-end border-b border-gray-800 pb-3 mb-6">
-        <span class="text-gray-400 text-sm">Poster lainnya </span>
-        <span class="text-xl sm:text-2xl font-serif font-light text-gray-200 hidden md:block">poster</span>
-      </div>
-
-      <!-- KOLOM KANAN: Grid 2x2 (4 Poster Kecil) -->
-      <div class="grid grid-cols-2 gap-3">
-
-        <!-- Poster Kecil 1 -->
-        <div class="w-full aspect-[4/5] flex items-center justify-center cursor-pointer group">
-          <!-- Ubah h-[70%] menjadi h-[85%] atau h-[90%] agar lebih tinggi, hapus scale jika tidak ingin zoom -->
-          <div
-            class="w-[70%] h-[85%] bg-[#121212] border border-gray-800 hover:border-white transition-colors duration-300 overflow-hidden relative flex items-center justify-center">
-            <img src="poster/magazine.webp" alt="Poster 1" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-        </div>
-
-        <!-- Poster Kecil 2 -->
-        <div class="w-full aspect-[4/5] flex items-center justify-center cursor-pointer group">
-          <div
-            class="w-[70%] h-[85%] bg-[#121212] border border-gray-800 hover:border-white transition-colors duration-300 overflow-hidden relative flex items-center justify-center">
-            <img src="poster/lainnya01.webp" alt="Poster 2" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-        </div>
-
-        <!-- Poster Kecil 3 -->
-        <div class="w-full aspect-[4/5] flex items-center justify-center cursor-pointer group">
-          <div
-            class="w-[70%] h-[85%] bg-[#121212] border border-gray-800 hover:border-white transition-colors duration-300 overflow-hidden relative flex items-center justify-center">
-            <img src="poster/lainnya02.webp" alt="Poster 3" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-        </div>
-
-        <!-- Poster Kecil 4 -->
-        <div class="w-full aspect-[4/5] flex items-center justify-center cursor-pointer group">
-          <div
-            class="w-[70%] h-[85%] bg-[#121212] border border-gray-800 hover:border-white transition-colors duration-300 overflow-hidden relative flex items-center justify-center">
-            <img src="poster/lainnya03.webp" alt="Poster 4" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-        </div>
-
-        <!-- Poster Kecil 5 -->
-        <div class="w-full aspect-[4/5] flex items-center justify-center cursor-pointer group">
-          <div
-            class="w-[70%] h-[85%] bg-[#121212] border border-gray-800 hover:border-white transition-colors duration-300 overflow-hidden relative flex items-center justify-center">
-            <img src="poster/lainnya04.webp" alt="Poster 5" class="w-full h-full object-cover" loading="lazy"
-              decoding="async" onclick="openZoom(this)">
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-
-  <section class="text-gray-600 body-font bg-black">
-    <div class="w-full bg-black text-white font-sans py-6 px-2 overflow-hidden">
-
-
-      <!-- BARIS BAWAH: TEKS "TORCH" LEBIH BESAR -->
-      <div class="relative w-full overflow-hidden text-center leading-none">
-        <h1
-          class="text-[22vw] sm:text-[190px] font-black tracking-tighter uppercase bg-clip-text text-transparent bg-cover bg-center select-none scale-y-125 my-3"
-          style="background-image: url('gallery/ttb/page_24.webp');background-position: center 25%; font-family: 'Impact', 'Arial Black', sans-serif;">
-          IBIS PAINT X
-
-        </h1>
-      </div>
-    </div>
-
-
-    <section class="text-gray-600 body-font bg-black overflow-hidden">
-
-
-      <div class="relative w-full overflow-hidden text-center leading-none mb-6">
-        <h1
-          class="text-[22vw] sm:text-[90px] font-black tracking-tighter uppercase bg-clip-text text-transparent bg-cover bg-center select-none scale-y-125 my-3"
-          style="background-color: rgb(255, 254, 254); background-position: center 25%; font-family: 'Impact', 'Arial Black', sans-serif;">
-          <p class="text-[10vw] sm:text-[40px] text-white" style="font-family: 'Montserrat'">Art By</p>
-          IBIS PAINT X
-        </h1>
-      </div>
-
-      <!-- ========================================================= -->
-      <!-- ZZZ STYLE COMIC-PANEL SHOWCASE (Menggantikan Bento Lama)  -->
-      <!-- ========================================================= -->
-      <div class="w-full max-w-6xl mx-auto pb-16 px-4">
-
-        <!-- Header Judul Section -->
-        <div class="mb-4 border-b-2 border-zinc-800 pb-2 flex justify-between items-end">
-          <h3 class="text-lg sm:text-2xl font-black uppercase tracking-wider text-white font-mono">
-            Beberapa Art Ibis Paint X
-          </h3>
-          <span class="text-xs text-[#9b7ef5] font-bold uppercase tracking-widest font-mono">
-            Illustrator // @fcrybdibbi
-          </span>
-        </div>
-
-        <!-- POSTER FRAME UTAMA (Nuansa Kertas Terang #e2e0da + Footer Hitam #141416) -->
-        <div class="w-full bg-[#e2e0da] text-[#141416] shadow-2xl border-2 border-[#141416] overflow-hidden">
-
-          <!-- AREA PANEL ATAS (Grid Asimetris ala ZZZ) -->
-          <div class="p-3 sm:p-5 grid grid-cols-1 lg:grid-cols-12 gap-3.5">
-
-            <!-- KOLOM KIRI (8 Kolom: Panel Utama Lebar + Blok Tipografi + Panel Sekunder) -->
-            <div class="lg:col-span-8 flex flex-col gap-3.5">
-
-              <!-- PANEL 1: Wide Top Panel (Background Ungu + Ilustrasi Utama) -->
-              <div class="relative w-full h-56 sm:h-72 bg-[#8b6be8] border-2 border-[#141416] overflow-hidden group">
-                <img src="gallery/ttb/page_23.webp" alt="Main Art"
-                  class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500" />
-                <!-- Aksen Notches/Takik Hitam di Pinggir Bingkai seperti Komik ZZZ -->
-                <div class="absolute top-0 left-1/4 w-4 h-2.5 bg-[#e2e0da] border-x-2 border-b-2 border-[#141416]">
-                </div>
-                <div class="absolute bottom-0 right-1/3 w-5 h-2.5 bg-[#e2e0da] border-x-2 border-t-2 border-[#141416]">
-                </div>
-              </div>
-
-              <!-- BARIS BAWAH KIRI: Info Tipografi Besar + Panel Tengah -->
-              <div class="grid grid-cols-1 sm:grid-cols-12 gap-3.5 items-stretch">
-
-                <!-- Blok Tipografi Kiri (6 Kolom) -->
-                <div class="sm:col-span-6 flex flex-col justify-between py-1 pr-1">
-                  <!-- Baris Atas: Label Kecil + Angka Besar "04" / "ART" -->
-                  <div class="flex items-start justify-between gap-2">
-                    <div>
-                      <span class="block text-xs font-black tracking-tighter uppercase leading-none">
-                        IBIS PAINT X
-                      </span>
-                      <span
-                        class="inline-block mt-1 px-1.5 py-0.5 bg-[#141416] text-[#e2e0da] text-[9px] font-mono font-bold tracking-widest uppercase">
-                        DIGITAL // 2D
-                      </span>
-                    </div>
-
-                    <!-- Angka Blok Besar dengan Badge Miring & Tanda Tangan Ungu -->
-                    <div class="relative select-none pr-2">
-                      <span class="block text-6xl sm:text-7xl font-black leading-[0.8] tracking-tighter text-[#141416]"
-                        style="font-family: 'Impact', 'Arial Black', sans-serif;">
-                        01
-                      </span>
-                      <!-- Stiker Badge -->
-                      <span
-                        class="absolute -top-1 -left-4 -rotate-12 bg-[#e2e0da] border-2 border-[#141416] px-1.5 py-0.5 text-[9px] font-black uppercase shadow-sm">
-                        IBIS
-                      </span>
-                      <!-- Script Signature Ungu -->
-                      <span
-                        class="absolute bottom-0 right-0 -rotate-6 text-xl sm:text-2xl font-bold italic text-[#7c5ce0] drop-shadow">
-                        Art.
-                      </span>
-                    </div>
-                  </div>
-
-                  <!-- Nama Artist / Judul Besar di Kiri Bawah -->
-                  <div class="mt-4">
-                    <span
-                      class="inline-block bg-[#141416] text-[#e2e0da] text-[9px] font-mono font-bold px-2 py-0.5 uppercase tracking-widest mb-1">
-                      ▼ ARTIST
-                    </span>
-                    <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight leading-none text-[#141416]"
-                      style="font-family: 'Impact', 'Arial Black', sans-serif;">
-                      FCRYBDIBBI
-                    </h2>
-                  </div>
-                </div>
-
-                <!-- PANEL 2: Panel Tengah Bawah (6 Kolom, Background Ungu) -->
-                <div
-                  class="sm:col-span-6 relative h-40 sm:h-auto min-h-[150px] bg-[#8b6be8] border-2 border-[#141416] overflow-hidden group">
-                  <img src="gallery/ttb/page_25.webp" alt="Secondary Art"
-                    class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
-                  <div class="absolute top-0 right-6 w-3.5 h-2 bg-[#e2e0da] border-x-2 border-b-2 border-[#141416]">
-                  </div>
-                </div>
-
-              </div>
-            </div>
-
-            <!-- KOLOM KANAN (4 Kolom: Panel Tinggi Vertikal Penuh dari Atas ke Bawah) -->
+              class="text-3xl sm:text-4xl font-[''] uppercase tracking-tighter text-[#111111] leading-[0.88] select-none"
+              style="font-family: 'Impact', 'Arial Black', sans-serif;">
+              Brainstorming
+            </h3>
             <div
-              class="lg:col-span-4 relative min-h-[320px] lg:min-h-full bg-[#8b6be8] border-2 border-[#141416] overflow-hidden group">
-              <img src="gallery/ttb/page_24.png" alt="Vertical Featured Art"
-                class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
-              <!-- Tag Vertikal Putih/Hitam di Sudut -->
+              class="flex justify-between text-[8px] font-black uppercase tracking-widest text-zinc-700 mt-0.5 mb-1.5">
+              <span>Tindak Tutur Barudak</span>
+              <span>Mockup // Logo</span>
+            </div>
+
+            <!-- Area Artwork Utama -->
+            <div class="relative aspect-[4/3] w-full border-2 border-[#233043] bg-[#233043]  overflow-visible">
+              <img src="flipbook/ttb/Tindak Tutur Barudak-page-15.webp" alt="Project 01" loading="lazy"
+                onclick="openZoom(this)"
+                class="absolute bottom-16 right-0 h-[100px] w-full object-cover cursor-pointer">
+
+              <!-- Sticker Miring Kiri Atas (Gaya NASSUU!) -->
+              <span
+                class="pointer-events-none absolute -top-3 -left-3 -rotate-12 bg-[#161618] text-white border-2 border-white px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider shadow-md">
+                Academic Project!
+              </span>
+
+              <!-- Sticker Outline Tebal Kiri Tengah (Gaya new balance) -->
+              <div class="pointer-events-none absolute bottom-6 -left-3 -rotate-3 bg-white p-1 rounded-md shadow-md">
+                <span class="block bg-[#111111] text-[#f43f5e] px-2 py-0.5 text-[11px] font-black leading-none rounded">
+                  design*<br>brand
+                </span>
+              </div>
+
+              <!-- Sisipan Panel Mini Kanan (Gaya chikuwa gallery) -->
               <div
-                class="absolute bottom-3 left-3 bg-[#141416] text-[#e2e0da] border border-[#e2e0da] px-2.5 py-1 text-[10px] font-mono font-bold uppercase tracking-widest">
-                VER. 2026
+                class="pointer-events-none absolute top-3 -right-3 rotate-3 w-20 bg-[#161618] border-2 border-white p-1 shadow-lg">
+                <div class="text-[7px] font-black text-[#FCF1D0] leading-none mb-0.5">PREVIEW</div>
+                <img src="flipbook/ttb/Tindak Tutur Barudak-page-24.webp" alt="" class="h-10 w-full object-cover" />
               </div>
-            </div>
 
-          </div>
-
-          <!-- ========================================================= -->
-          <!-- FOOTER BAR HITAM (Gaya Kalender / Info Bar Bawah ZZZ)     -->
-          <!-- ========================================================= -->
-          <div
-            class="bg-[#141416] text-[#e2e0da] px-4 sm:px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-4 border-t-2 border-[#141416]">
-
-            <!-- Aksen Geometris Kiri -->
-            <div class="hidden md:flex items-center gap-3 shrink-0">
-              <div class="w-10 h-1 bg-[#e2e0da] -rotate-45"></div>
-              <div class="w-6 h-1 bg-[#8b6be8] -rotate-45"></div>
-            </div>
-
-            <!-- Grid Data / Tools / Spesifikasi Karya (Menggantikan Deretan Tanggal) -->
-            <div
-              class="grid grid-cols-5 sm:grid-cols-10 gap-x-4 gap-y-1.5 text-center font-mono text-[10px] sm:text-xs">
-              <div>
-                <span class="block text-[8px] text-zinc-400">APP</span>
-                <span class="font-bold">IBIS</span>
-              </div>
-              <div>
-                <span class="block text-[8px] text-zinc-400">RES</span>
-                <span class="font-bold">2K</span>
-              </div>
-              <div>
-                <span class="block text-[8px] text-zinc-400">DPI</span>
-                <span class="font-bold">350</span>
-              </div>
-              <div>
-                <span class="block text-[8px] text-[#8b6be8]">LAYER</span>
-                <span class="font-bold text-[#8b6be8]">48</span>
-              </div>
-              <div>
-                <span class="block text-[8px] text-[#8b6be8]">BRUSH</span>
-                <span class="font-bold text-[#8b6be8]">PEN</span>
-              </div>
-              <div>
-                <span class="block text-[8px] text-zinc-400">STYLE</span>
-                <span class="font-bold">2D</span>
-              </div>
-              <div>
-                <span class="block text-[8px] text-zinc-400">SHADE</span>
-                <span class="font-bold">CEL</span>
-              </div>
-              <div>
-                <span class="block text-[8px] text-zinc-400">LINE</span>
-                <span class="font-bold">INK</span>
-              </div>
-              <div>
-                <span class="block text-[8px] text-[#8b6be8]">MODE</span>
-                <span class="font-bold text-[#8b6be8]">RGB</span>
-              </div>
-              <div>
-                <span class="block text-[8px] text-zinc-400">YEAR</span>
-                <span class="font-bold">26</span>
-              </div>
-            </div>
-
-            <!-- Display Typography Kanan Bawah ("ARTWORK [01]") -->
-            <div class="flex items-center gap-3 shrink-0">
-              <div class="text-right">
-                <div class="text-2xl sm:text-3xl font-black uppercase tracking-tighter leading-none text-[#8b6be8]"
-                  style="font-family: 'Impact', 'Arial Black', sans-serif;">
-                  ARTWORK
-                </div>
-                <div class="text-[9px] font-mono text-zinc-400 tracking-widest mt-0.5">
-                  PORTFOLIO // [ 2026 ]
-                </div>
-              </div>
               <div
-                class="w-9 h-9 rounded-full border-2 border-[#8b6be8] flex items-center justify-center font-black text-sm text-[#e2e0da]">
+                class="pointer-events-none absolute top-10 -right-9 rotate-3 w-20 bg-[#161618] border-2 border-white p-1 shadow-lg">
+                <div class="text-[7px] font-black text-[#38bdf8] leading-none mb-0.5">PREVIEW</div>
+                <img src="flipbook/ttb/typo.webp" alt="" class="h-10 w-full object-cover" />
+              </div>
+            </div>
+
+            <!-- Sticker Judul Bawah Menumpuk Keluar Bingkai (Gaya Ena daily routine) -->
+            <div class="relative z-20 -mt-5 flex items-end justify-between px-1">
+              <a href="anchor/branding.html"
+                class="inline-block -rotate-2 bg-white p-1 rounded-xl shadow-[0_6px_14px_rgba(0,0,0,0.45)] group-hover:scale-105 transition">
+                <span
+                  class="block bg-[#161618] text-[#38bdf8] px-3 py-1 rounded-lg text-sm font-black tracking-tight leading-none">
+                  <span class="block text-[9px] text-white font-serif italic font-normal">Case Study</span>
+                  lihat project ↗
+                </span>
+              </a>
+
+              <!-- Badge Lingkaran Putih Kanan Bawah -->
+              <span
+                class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white border-2 border-[#111111] text-[10px] font-black text-[#111111] shadow">
                 01
-              </div>
+              </span>
             </div>
+          </div>
+        </article>
+
+
+
+        <!-- ================= CARD 02 ================= -->
+        <article class="group relative pt-4 px-2">
+
+          <div
+            class="absolute inset-x-3 top-5 bottom-1 rotate-3 bg-[#d6d3cb] border border-zinc-500 shadow-lg transition duration-300 group-hover:rotate-6">
+          </div>
+
+          <div class="absolute inset-x-3 top-5 bottom-1 translate-x-5 -translate-y-6 border-2
+            transition duration-300 group-hover:-rotate-6">
+            <img src="asset_pixel/ttb/asset_09.webp">
+            <img src="asset_pixel/ttb/asset_08.webp">
 
           </div>
-        </div>
-      </div>
-    </section>
 
-
-    <p class="font-['broken']  relative w-full overflow-hidden text-center leading-none text-[22vw] sm:text-[90px] font-black tracking-tighter uppercase bg-clip-text text-transparent bg-cover bg-center select-none scale-y-125 my-3"
-      style="background-color: rgb(255, 254, 254);background-position: center 25%; ">
-      Art
-      <br>Ilustrasi</br>
-    </p>
-    <div class="square-gallery-grid" style="padding-bottom: 5%;">
-
-      <div
-        class="square-gallery-item group relative overflow-hidden cursor-pointer rounded-xl border-2 border-[#8b6be8] transition-colors duration-300 hover:border-[#b794f4]">
-        <img src="gallery/ttb/page_13.webp" alt="Asset" loading="lazy" onclick="openZoom(this)"
-          class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
-        <div
-          class="pointer-events-none absolute inset-0 bg-[#8b6be8]/60 opacity-0 transition-opacity duration-300 group-hover:opacity-100 flex items-center justify-center">
-          <span
-            class="font-mono text-2xl sm:text-3xl font-extrabold text-white tracking-wider scale-75 transition-transform duration-300 group-hover:scale-100">
-            01
-          </span>
-        </div>
-      </div>
-
-      <div
-        class="square-gallery-item group relative overflow-hidden cursor-pointer rounded-xl border-2 border-[#8b6be8] transition-colors duration-300 hover:border-[#b794f4]">
-        <img src="gallery/ttb/page_14.webp" alt="Asset" loading="lazy" onclick="openZoom(this)"
-          class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
-        <div
-          class="pointer-events-none absolute inset-0 bg-[#8b6be8]/60 opacity-0 transition-opacity duration-300 group-hover:opacity-100 flex items-center justify-center">
-          <span
-            class="font-mono text-2xl sm:text-3xl font-extrabold text-white tracking-wider scale-75 transition-transform duration-300 group-hover:scale-100">
-            02
-          </span>
-        </div>
-      </div>
-
-      <div
-        class="square-gallery-item group relative overflow-hidden cursor-pointer rounded-xl border-2 border-[#8b6be8] transition-colors duration-300 hover:border-[#b794f4]">
-        <img src="gallery/ttb/page_15.webp" alt="Asset" loading="lazy" onclick="openZoom(this)"
-          class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
-        <div
-          class="pointer-events-none absolute inset-0 bg-[#8b6be8]/60 opacity-0 transition-opacity duration-300 group-hover:opacity-100 flex items-center justify-center">
-          <span
-            class="font-mono text-2xl sm:text-3xl font-extrabold text-white tracking-wider scale-75 transition-transform duration-300 group-hover:scale-100">
-            03
-          </span>
-        </div>
-      </div>
-
-      <div
-        class="square-gallery-item group relative overflow-hidden cursor-pointer rounded-xl border-2 border-[#8b6be8] transition-colors duration-300 hover:border-[#b794f4]">
-        <img src="gallery/ttb/page_16.webp" alt="Asset" loading="lazy" onclick="openZoom(this)"
-          class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
-        <div
-          class="pointer-events-none absolute inset-0 bg-[#8b6be8]/60 opacity-0 transition-opacity duration-300 group-hover:opacity-100 flex items-center justify-center">
-          <span
-            class="font-mono text-2xl sm:text-3xl font-extrabold text-white tracking-wider scale-75 transition-transform duration-300 group-hover:scale-100">
-            04
-          </span>
-        </div>
-      </div>
-
-      <div
-        class="square-gallery-item group relative overflow-hidden cursor-pointer rounded-xl border-2 border-[#8b6be8] transition-colors duration-300 hover:border-[#b794f4]">
-        <img src="gallery/ttb/page_17.webp" alt="Asset" loading="lazy" onclick="openZoom(this)"
-          class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
-        <div
-          class="pointer-events-none absolute inset-0 bg-[#8b6be8]/60 opacity-0 transition-opacity duration-300 group-hover:opacity-100 flex items-center justify-center">
-          <span
-            class="font-mono text-2xl sm:text-3xl font-extrabold text-white tracking-wider scale-75 transition-transform duration-300 group-hover:scale-100">
-            05
-          </span>
-        </div>
-      </div>
-
-      <div
-        class="square-gallery-item group relative overflow-hidden cursor-pointer rounded-xl border-2 border-[#8b6be8] transition-colors duration-300 hover:border-[#b794f4]">
-        <img src="gallery/ttb/page_18.webp" alt="Asset" loading="lazy" onclick="openZoom(this)"
-          class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
-        <div
-          class="pointer-events-none absolute inset-0 bg-[#8b6be8]/60 opacity-0 transition-opacity duration-300 group-hover:opacity-100 flex items-center justify-center">
-          <span
-            class="font-mono text-2xl sm:text-3xl font-extrabold text-white tracking-wider scale-75 transition-transform duration-300 group-hover:scale-100">
-            06
-          </span>
-        </div>
-      </div>
-
-      <div
-        class="square-gallery-item group relative overflow-hidden cursor-pointer rounded-xl border-2 border-[#8b6be8] transition-colors duration-300 hover:border-[#b794f4]">
-        <img src="gallery/ttb/page_19.webp" alt="Asset" loading="lazy" onclick="openZoom(this)"
-          class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
-        <div
-          class="pointer-events-none absolute inset-0 bg-[#8b6be8]/60 opacity-0 transition-opacity duration-300 group-hover:opacity-100 flex items-center justify-center">
-          <span
-            class="font-mono text-2xl sm:text-3xl font-extrabold text-white tracking-wider scale-75 transition-transform duration-300 group-hover:scale-100">
-            07
-          </span>
-        </div>
-      </div>
-
-      <div
-        class="square-gallery-item group relative overflow-hidden cursor-pointer rounded-xl border-2 border-[#8b6be8] transition-colors duration-300 hover:border-[#b794f4]">
-        <img src="gallery/ttb/page_20.webp" alt="Asset" loading="lazy" onclick="openZoom(this)"
-          class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
-        <div
-          class="pointer-events-none absolute inset-0 bg-[#8b6be8]/60 opacity-0 transition-opacity duration-300 group-hover:opacity-100 flex items-center justify-center">
-          <span
-            class="font-mono text-2xl sm:text-3xl font-extrabold text-white tracking-wider scale-75 transition-transform duration-300 group-hover:scale-100">
-            08
-          </span>
-        </div>
-      </div>
-
-      <div
-        class="square-gallery-item group relative overflow-hidden cursor-pointer rounded-xl border-2 border-[#8b6be8] transition-colors duration-300 hover:border-[#b794f4]">
-        <img src="gallery/ttb/page_21.webp" alt="Asset" loading="lazy" onclick="openZoom(this)"
-          class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
-        <div
-          class="pointer-events-none absolute inset-0 bg-[#8b6be8]/60 opacity-0 transition-opacity duration-300 group-hover:opacity-100 flex items-center justify-center">
-          <span
-            class="font-mono text-2xl sm:text-3xl font-extrabold text-white tracking-wider scale-75 transition-transform duration-300 group-hover:scale-100">
-            09
-          </span>
-        </div>
-      </div>
-
-      <div
-        class="square-gallery-item group relative overflow-hidden cursor-pointer rounded-xl border-2 border-[#8b6be8] transition-colors duration-300 hover:border-[#b794f4]">
-        <img src="gallery/ttb/page_22.webp" alt="Asset" loading="lazy" onclick="openZoom(this)"
-          class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
-        <div
-          class="pointer-events-none absolute inset-0 bg-[#8b6be8]/60 opacity-0 transition-opacity duration-300 group-hover:opacity-100 flex items-center justify-center">
-          <span
-            class="font-mono text-2xl sm:text-3xl font-extrabold text-white tracking-wider scale-75 transition-transform duration-300 group-hover:scale-100">
-            10
-          </span>
-        </div>
-      </div>
-
-    </div>
-  </section>
-  </section>
-
-
-  <!-- Section Showcase Diagonal (Kiri Gambar Miring & Kanan Grid 2x2) -->
-  <section class="py-12 px-4 max-w-7xl mx-auto">
-
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-
-      <!-- BAGIAN KIRI: Gambar Besar dengan Potongan Diagonal (Miring) -->
-      <div class="lg:col-span-6 h-[400px] sm:h-[500px] w-full relative group overflow-hidden rounded-l-2xl">
-        <!-- Container Gambar Miring menggunakan Clip-Path Polygon -->
-        <div class="w-full h-full bg-gray-300 overflow-hidden transition-transform duration-500 ">
-          <img src="a/kanan.webp" alt="Featured Large" class="w-full h-full object-cover object-center">
-        </div>
-      </div>
-
-      <!-- BAGIAN KANAN: 4 Gambar Grid 2x2 -->
-      <div class="lg:col-span-6 grid grid-cols-2 gap-4 sm:gap-6">
-
-        <!-- Gambar Kanan 1 -->
-        <div class="overflow-hidden rounded-2xl shadow-lg bg-gray-200 aspect-square group">
-          <img src="a/skt01.webp" alt="Gambar 1" class="w-full h-full object-cover  transition duration-300">
-        </div>
-
-        <!-- Gambar Kanan 2 -->
-        <div class="overflow-hidden rounded-2xl shadow-lg bg-gray-200 aspect-square group">
-          <img src="a/skt02.webp" alt="Gambar 2" class="w-full h-full object-cover  transition duration-300">
-        </div>
-
-        <!-- Gambar Kanan 3 -->
-        <div class="overflow-hidden rounded-2xl shadow-lg bg-gray-200 aspect-square group">
-          <img src="a/skt03.webp" alt="Gambar 3" class="w-full h-full object-cover  transition duration-300">
-        </div>
-
-        <!-- Gambar Kanan 4 -->
-        <div class="overflow-hidden rounded-2xl shadow-lg bg-gray-200 aspect-square group">
-          <img src="a/skt04.webp  " alt="Gambar 4" class="w-full h-full object-cover  transition duration-300">
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <section class="text-gray-600 body-font">
-    <div class="container px-5 py-24 mx-auto">
-      <!-- Judul Section -->
-      <div class="flex flex-col text-center w-full mb-20">
-        <h1 class="sm:text-3xl text-2xl font-medium title-font mb-4 text-gray-900">Beberapa karya lainnya</h1>
-        <p class="lg:w-2/3 mx-auto leading-relaxed text-base">Sisa beberapa karya yang saya buat.</p>
-      </div>
-
-      <!-- Catatan untuk Mobile -->
-      <div class="flex flex-col text-center w-full mb-1 block md:hidden">
-        <p class="lg:w-2/3 mx-auto leading-relaxed text-base">Klik 2x untuk melihat lebih lengkap.</p>
-      </div>
-
-      <!-- Grid Container -->
-      <div class="flex flex-wrap -m-4">
-
-        <!-- Kartu 1: Adobe InDesign -->
-        <div class="lg:w-1/3 sm:w-1/2 p-4 w-full">
-          <!-- Judul di atas gambar -->
-          <h3 class="text-lg font-semibold text-gray-800 mb-2">Digital Buku (Adobe Indesign)</h3>
-          <a href="https://drive.google.com/file/d/1G64aY5c0Ze66yiObwq62z5kXsnVMLcvd/view" target="_blank"
-            rel="noopener noreferrer" class="block h-full">
-            <div class="flex relative h-64 sm:h-72 rounded-lg overflow-hidden shadow-md">
-              <img alt="gallery" class="absolute inset-0 w-full h-full object-cover object-center"
-                src="A.indesign/foto_01.webp">
+          <div
+            class="relative -rotate-1 bg-[#f2efe9] border-2 border-[#111111] p-3 shadow-[0_14px_30px_rgba(0,0,0,0.65)] transition duration-300 group-hover:rotate-0 group-hover:-translate-y-1">
+            <div class="flex items-center justify-between mb-1">
+              <span
+                class="inline-flex items-center gap-1 bg-[#d93829] text-white px-2 py-0.5 text-[9px] font-black uppercase tracking-wider">●
+                PROJECT 02</span>
+              <span class="font-mono text-[10px] font-black text-[#111111]">Godot Engine</span>
+            </div>
+            <h3
+              class="text-3xl sm:text-4xl font-black uppercase tracking-tighter text-[#111111] leading-[0.88] select-none"
+              style="font-family: 'Impact', 'Arial Black', sans-serif;">
+              PIXEL FARM
+            </h3>
+            <div
+              class="flex justify-between text-[8px] font-black uppercase tracking-widest text-zinc-700 mt-0.5 mb-1.5">
+              <span>Keboon Land</span>
+              <span>64X64 TILESET</span>
+            </div>
+            <div class="relative aspect-[4/3] w-full border-2 border-[#111111] bg-[#f59e0b] overflow-visible">
+              <img src="asset_pixel/ttb/asset_01.webp" alt="Project 02" loading="lazy" onclick="openZoom(this)"
+                class="h-full w-full object-cover cursor-pointer" />
+              <span class="pointer-events-none absolute -top-3 -left-3 -rotate-12
+                 bg-[#161618] text-white border-2 border-white px-2.5 py-0.5 text-[10px] 
+                 font-black uppercase tracking-wider shadow-md">Asset Pack!!</span>
               <div
-                class="px-8 py-10 relative z-10 w-full border-4 border-gray-200 bg-white opacity-0 hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center">
-                <h2 class="tracking-widest text-sm title-font font-medium text-indigo-500 mb-1">EPUB (BUKU DIGITAL)</h2>
-                <h1 class="title-font text-lg font-medium text-gray-900 mb-3">Adobe InDesign</h1>
-                <p class="leading-relaxed">Memahami Adobe InDesign seperti pembuatan epub statis maupun animation.</p>
+                class="z-20 pointer-events-none absolute bottom-6 -left-3 rotate-2 bg-white p-1 rounded-md shadow-md">
+                <span
+                  class="block bg-[#111111] text-[#facc15] px-2 py-0.5 text-[11px] font-black leading-none rounded">2D
+                  asset
+                  pixel<br>demo by itch.io</span>
+              </div>
+              <div
+                class="pointer-events-none absolute top-3 -right-3 -rotate-3 w-20 bg-[#161618] border-2 border-white p-1 shadow-lg">
+                <div class="text-[7px] font-black text-[#facc15] leading-none mb-0.5">SPRITE</div>
+                <img src="asset_pixel/ttb/asset_12.webp" alt="" class="h-10 w-full object-cover" />
+              </div>
+
+              <div class="pointer-events-none absolute bottom-7 right-10">
+                <img src="asset_pixel/ttb/karakter_1.gif" alt=""
+                  class="w-20 h-20 object-contain 
+                  [filter:drop-shadow(1px_0_0_#fff)_drop-shadow(-1px_0_0_#fff)_drop-shadow(0_1px_0_#fff)_drop-shadow(0_-1px_0_#fff)]" />
+              </div>
+
+
+              <div class="pointer-events-none absolute bottom-7 left-10 z-10 ">
+                <img src="asset_pixel/ttb/farmgirl.gif" alt=""
+                  class="w-20 h-20 object-contain 
+                  [filter:drop-shadow(1px_0_0_#fff)_drop-shadow(-1px_0_0_#fff)_drop-shadow(0_1px_0_#fff)_drop-shadow(0_-1px_0_#fff)]" />
+              </div>
+
+
+            </div>
+            <div class="relative z-20 -mt-5 flex items-end justify-between px-1">
+              <a href="#"
+                class="inline-block rotate-1 bg-white p-1 rounded-xl shadow-[0_6px_14px_rgba(0,0,0,0.45)] group-hover:scale-105 transition">
+                <span
+                  class="block bg-[#161618] text-[#facc15] px-3 py-1 rounded-lg text-sm font-black tracking-tight leading-none">
+                  <span class="block text-[9px] text-white font-serif italic font-normal">Asset Game Dev</span>
+                  lihat project ↗
+                </span>
+              </a>
+              <span
+                class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white border-2 border-[#111111] text-[10px] font-black text-[#111111] shadow">02</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ================= CARD 03 ================= -->
+        <article class="group relative pt-4 px-2">
+          <div class="absolute inset-x-3 top-5 bottom-1 rotate-2 bg-[#d6d3cb]
+             border border-zinc-500 shadow-lg transition duration-300 group-hover:rotate-5">
+          </div>
+          <div
+            class="relative -rotate-1 bg-[#f2efe9] border-2 border-[#111111] 
+            p-3 shadow-[0_14px_30px_rgba(0,0,0,0.65)] transition duration-300 group-hover:rotate-0 group-hover:-translate-y-1">
+            <div class="flex items-center justify-between mb-1">
+              <span
+                class="inline-flex items-center gap-1 bg-[#d93829] text-white px-2 py-0.5 text-[9px] font-black uppercase tracking-wider">●
+                PROJECT 03</span>
+              <span class="font-mono text-[10px] font-black text-[#111111]">Cv Dambiro</span>
+            </div>
+            <h3
+              class="text-3xl sm:text-4xl font-black uppercase tracking-tighter text-[#111111] leading-[0.88] select-none"
+              style="font-family: 'Impact', 'Arial Black', sans-serif;">
+              KONTEN POSTER
+            </h3>
+            <div
+              class="flex justify-between text-[8px] font-black uppercase tracking-widest text-zinc-700 mt-0.5 mb-1.5">
+              <span>DESAIN MEDIA</span>
+              <span>TRAVEL // BUS</span>
+            </div>
+            <div class="relative aspect-[4/3] w-full border-2 border-[#111111] bg-zinc-800 overflow-visible">
+              <img src="poster/poster_01.webp" alt="Project 04" loading="lazy" onclick="openZoom(this)"
+                class="h-full w-full object-cover cursor-pointer" />
+              <span class="pointer-events-none absolute -top-3 -left-3 -rotate-12 
+                bg-[#161618] text-white border-2 border-white px-2.5 py-0.5 text-[10px] font-black 
+                uppercase tracking-wider shadow-md">INTERNSHIP!</span>
+              <div class="pointer-events-none absolute bottom-6 -left-3 -rotate-2 bg-white p-1 rounded-md shadow-md">
+                <span
+                  class="block bg-[#111111] text-[#f43f5e] px-2 py-0.5 text-[11px] font-black leading-none rounded">poster*<br>promosi</span>
+              </div>
+              <div class="pointer-events-none absolute top-3 -right-3 rotate-3 w-20">
+                <div class="text-[7px] font-black text-[#38bdf8] leading-none mb-0.5">@wbshuttle</div>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram"
+                  loading="lazy" class="w-6 h-6 object-contain">
               </div>
             </div>
-          </a>
-        </div>
+            <div class="relative z-20 -mt-5 flex items-end justify-between px-1">
+              <a href="#"
+                class="inline-block rotate-1 bg-white p-1 rounded-xl shadow-[0_6px_14px_rgba(0,0,0,0.45)] group-hover:scale-105 transition">
+                <span
+                  class="block bg-[#161618] text-[#38bdf8] px-3 py-1 rounded-lg text-sm font-black tracking-tight leading-none">
+                  <span class="block text-[9px] text-white font-serif italic font-normal">Graphic Design</span>
+                  lihat project ↗
+                </span>
+              </a>
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-full 
+                bg-white border-2 border-[#111111] text-[10px] font-black text-[#111111] shadow">03</span>
+            </div>
+          </div>
+        </article>
 
-        <!-- Kartu 2: Motion Splash Art -->
-        <div class="lg:w-1/3 sm:w-1/2 p-4 w-full">
-          <!-- Judul di atas gambar -->
-          <h3 class="text-lg font-semibold text-gray-800 mb-2">Motion Splash Art (Credit By Github)</h3>
-          <a href="https://chipper-horse-a3ec5f.netlify.app/" target="_blank" rel="noopener noreferrer"
-            class="block h-full">
-            <div class="flex relative h-64 sm:h-72 rounded-lg overflow-hidden shadow-md">
-              <img alt="gallery" class="absolute inset-0 w-full h-full object-cover object-center"
-                src="gallery/ttb/splash_art.webp">
+        <!-- ================= CARD 04 ================= -->
+        <article class="group relative pt-4 px-2">
+          <div class="absolute inset-x-3 top-5 bottom-1 rotate-2 bg-[#d6d3cb] border 
+            border-zinc-500 shadow-lg transition duration-300 group-hover:rotate-5">
+          </div>
+          <div
+            class="relative -rotate-1 bg-[#f2efe9] border-2 border-[#111111] 
+            p-3 shadow-[0_14px_30px_rgba(0,0,0,0.65)] transition duration-300 group-hover:rotate-0 group-hover:-translate-y-1">
+            <div class="flex items-center justify-between mb-1">
+              <span class="inline-flex items-center gap-1 bg-[#d93829] text-white px-2 py-0.5 
+                text-[9px] font-black uppercase tracking-wider">●
+                PROJECT 04</span>
+              <span class="font-mono text-[10px] font-black text-[#111111]">ART</span>
+            </div>
+            <h3
+              class="text-3xl sm:text-4xl font-black uppercase tracking-tighter text-[#111111] leading-[0.88] select-none"
+              style="font-family: 'Impact', 'Arial Black', sans-serif;">
+              IBIS PAINT X
+            </h3>
+            <div
+              class="flex justify-between text-[8px] font-black uppercase tracking-widest text-zinc-700 mt-0.5 mb-1.5">
+              <span>Ilustrasi</span>
+              <span>Digital Art</span>
+            </div>
+            <div class="relative aspect-[4/3] w-full border-2 border-[#111111] bg-zinc-800 overflow-visible">
+              <img src="gallery/ttb/page_16.webp" alt="Project 04" loading="lazy" onclick="openZoom(this)"
+                class="h-full w-full object-cover cursor-pointer" />
+              <span class="pointer-events-none absolute -top-3 -left-3 -rotate-12 bg-[#161618] text-white border-2 
+                border-white px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider shadow-md">Personal
+                Concept</span>
+              <div class="pointer-events-none absolute bottom-6 -left-3 -rotate-2 bg-white p-1 rounded-md shadow-md">
+                <span class="block bg-[#111111] text-[#f43f5e] px-2 py-0.5 text-[11px] 
+                  font-black leading-none rounded">Art<br>Coloring</span>
+              </div>
               <div
-                class="px-8 py-10 relative z-10 w-full border-4 border-gray-200 bg-white opacity-0 hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center">
-                <h2 class="tracking-widest text-sm title-font font-medium text-indigo-500 mb-1">MOTION SPLASH ART</h2>
-                <h1 class="title-font text-lg font-medium text-gray-900 mb-3">Character Genshin Kokomi</h1>
-                <p class="leading-relaxed">Saya membuatnya dengan mengambil project Github orang lain dan saya edit
-                  lagi.</p>
+                class="pointer-events-none absolute top-3 -right-3 rotate-3 w-20 bg-[#161618] border-2 border-white p-1 shadow-lg">
+                <div class="text-[7px] font-black text-[#38bdf8] leading-none mb-0.5">Ibis Paint X</div>
+                <img src="gallery/ttb/page_17.webp" alt="" class="h-10 w-full object-cover" />
               </div>
             </div>
-          </a>
-        </div>
-
-        <!-- Kartu 3: Redesign Website Sumarecone (Wix) -->
-        <div class="lg:w-1/3 sm:w-1/2 p-4 w-full">
-          <!-- Judul di atas gambar -->
-          <h3 class="text-lg font-semibold text-gray-800 mb-2">Branding Wix (website)</h3>
-          <a href="https://fickryrabbani.wixstudio.com/sumarecone" target="_blank" rel="noopener noreferrer"
-            class="block h-full">
-            <div class="flex relative h-64 sm:h-72 rounded-lg overflow-hidden shadow-md">
-              <img alt="gallery" class="absolute inset-0 w-full h-full object-cover object-center"
-                src="gallery/ttb/sm.webp">
-              <div
-                class="px-8 py-10 relative z-10 w-full border-4 border-gray-200 bg-white opacity-0 hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center">
-                <h2 class="tracking-widest text-sm title-font font-medium text-indigo-500 mb-1">REDESIGN WEBSITE
-                  SUMMARECON</h2>
-                <h1 class="title-font text-lg font-medium text-gray-900 mb-3">Menggunakan Wix</h1>
-                <p class="leading-relaxed">Project tugas kampus menggunakan Wix meredesign website Summarecon.</p>
-              </div>
+            <div class="relative z-20 -mt-5 flex items-end justify-between px-1">
+              <a href="#"
+                class="inline-block rotate-1 bg-white p-1 rounded-xl shadow-[0_6px_14px_rgba(0,0,0,0.45)] group-hover:scale-105 transition">
+                <span
+                  class="block bg-[#161618] text-[#38bdf8] px-3 py-1 rounded-lg text-sm font-black tracking-tight leading-none">
+                  <span class="block text-[9px] text-white font-serif italic font-normal">Graphic Design</span>
+                  lihat project ↗
+                </span>
+              </a>
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white 
+                border-2 border-[#111111] text-[10px] font-black text-[#111111] shadow">04</span>
             </div>
-          </a>
-        </div>
+          </div>
+        </article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- ================= CARD terakhir ================= -->
+        <article class="group relative pt-4 px-2">
+          <div class="absolute inset-x-3 top-5 bottom-1 -rotate-3 bg-[#d6d3cb] border border-zinc-500
+             shadow-lg transition duration-300 group-hover:rotate-6">
+          </div>
+
+
+
+          <div
+            class="relative rotate-1 bg-[#f2efe9] border-2 border-[#111111] 
+            p-3 shadow-[0_14px_30px_rgba(0,0,0,0.65)] transition duration-300 group-hover:rotate-0 group-hover:-translate-y-1">
+            <div class="flex items-center justify-between mb-1 ">
+              <span class="inline-flex items-center gap-1 bg-[#d93829] 
+                text-white px-2 py-0.5 text-[9px] font-black uppercase tracking-wider">●
+                project 5</span>
+              <span class="font-mono text-[10px] font-black text-[#111111]">Gallery</span>
+            </div>
+            <h3
+              class="text-3xl sm:text-4xl font-black uppercase tracking-tighter text-[#111111] leading-[0.88] select-none"
+              style="font-family: 'Impact', 'Arial Black', sans-serif;">
+              FOTOGRAFI
+            </h3>
+            <div
+              class="flex justify-between text-[8px] font-black uppercase tracking-widest text-zinc-700 mt-0.5 mb-1.5"
+              skew-x-6>
+              <span>HANDPHONE</span>
+              <span>foto</span>
+            </div>
+
+
+            <div class="relative aspect-[4/3] w-full border-2 border-[#111111] bg-[#8b6be8] overflow-visible">
+              <img src="gallery/ttb/page_01.webp" alt="project 12" loading="lazy" onclick="openZoom(this)"
+                class="h-full w-full object-cover cursor-pointer" />
+              <span
+                class="pointer-events-none absolute -top-3 -left-3 -rotate-12 bg-[#161618] 
+                text-white border-2 border-white px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider shadow-md">PLAYABLE!</span>
+              <div class="pointer-events-none absolute bottom-6 -left-3 -rotate-3 bg-white p-1 rounded-md shadow-md">
+                <span class="block bg-[#111111] 
+                  text-[#c084fc] px-2 py-0.5 text-[11px] font-black leading-none rounded">foto*<br>street</span>
+              </div>
+              <div
+                class="pointer-events-none absolute top-3 -right-3 rotate-3 w-20 bg-[#161618] border-2 border-white p-1 shadow-lg">
+                <div class="text-[7px] font-black text-[#c084fc] leading-none mb-0.5">DECK</div>
+                <img src="gallery/foto_05.webp" alt="" class="h-10 w-full object-cover" />
+              </div>
+
+              <div class="pointer-events-none absolute top-3 -left-3 rotate-3 w-20 z-20">
+                <!-- Jepitan kertas di bagian atas -->
+                <div class="relative mx-auto -mb-1.5 z-30 w-5 h-3.5 rounded-t-sm
+                  border-2 border-[#111111] bg-gradient-to-b from-zinc-200 to-zinc-400 shadow-sm">
+                  <span
+                    class="block mx-auto mt-0.5 w-2.5 h-1.5 rounded-t-xs border border-[#111111] bg-[#161618]"></span>
+                </div>
+
+                <!-- Kartu foto but -->
+                <div class="relative bg-[#f4f1ea] border-2 border-white p-1 pb-2 shadow-[0_8px_16px_rgba(0,0,0,0.75)]">
+                  <div class="flex items-center justify-between text-[7px] font-black leading-none mb-1 px-0.5">
+                    <span class="text-[#7e22ce]">Foto</span>
+                    <span class="font-mono text-[6px] text-zinc-500">05</span>
+                  </div>
+                  <img src="gallery/foto_05.webp" alt="" class="h-10 w-full object-cover border border-[#111111]" />
+                  <!-- Strip bawah ala foto but / kontak sheet -->
+                  <div class="mt-1 flex items-center justify-between px-0.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#111111]"></span>
+                    <span class="font-mono text-[6px] tracking-widest text-zinc-700">BUT//05</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#111111]"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="absolute bottom-0 right-2 w-44 h-24 -rotate-2 bg-[#f2efe9] border-2 
+                border-[#111111] shadow-lg transition duration-300 
+                group-hover:-rotate-6 group-hover:translate-x-1 flex flex-col justify-between p-2 text-[#111111]">
+                <!-- Header IG mini -->
+                <div class="flex items-center justify-between gap-1.5 border-b border-zinc-300 pb-1">
+                  <div class="flex items-center gap-1 min-w-0">
+                    <span class="w-3 h-3 rounded-full bg-[#8b6be8] border border-[#111111] shrink-0"></span>
+                    <span class="font-mono text-[8px] font-black truncate">@fcrybdibbi</span>
+                  </div>
+                  <span class="font-mono text-[7px] text-zinc-500">2h</span>
+                </div>
+
+                <!-- Love, like, share + tulisan -->
+                <div class="space-y-0.5">
+                  <div class="flex items-center justify-between text-[9px] font-bold">
+                    <div class="flex items-center gap-1.5">
+                      <span class="inline-flex items-center gap-0.5 text-[#e11d48]">❤︎︎<span
+                          class="font-mono text-[7px] text-[#111111]">128</span></span>
+                      <span class="inline-flex items-center gap-0.5">🗨<span
+                          class="font-mono text-[7px]">42</span></span>
+                      <span class="inline-flex items-center gap-0.5">➤ <span
+                          class="font-mono text-[7px]">19</span></span>
+                    </div>
+                    <span class="font-mono text-[7px] uppercase px-1 bg-[#111111] text-[#f2efe9]">IG</span>
+                  </div>
+
+                  <p class="text-[8px] leading-tight line-clamp-1">
+                    <span class="font-black">fcrybdibbi</span> Foto selama kuliah.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+            <div class="relative z-20 -mt-5 flex items-end justify-between px-1">
+              <a href="#"
+                class="inline-block -rotate-2 bg-white p-1 rounded-xl shadow-[0_6px_14px_rgba(0,0,0,0.45)] group-hover:scale-105 transition">
+                <span
+                  class="block bg-[#161618] text-[#c084fc] px-3 py-1 rounded-lg text-sm font-black tracking-tight leading-none">
+                  <span class="block text-[9px] text-white font-serif italic font-normal">Fotografi</span>
+                  Cooming soon ↗
+                </span>
+              </a>
+              <span class="inline-flex h-9 w-9 items-center justify-center 
+                rounded-full bg-white border-2 border-[#111111] text-[10px] font-black text-[#111111] shadow">05</span>
+            </div>
+          </div>
+        </article>
 
       </div>
     </div>
@@ -1932,7 +1173,7 @@
       // - Slide 12 (buffer 100) = Index 11 (Slide terakhir)
       // Masukkan indeks slide mana saja di sini secara manual:
       // ============================================================
-      const hiddenHintSlides = [3, 8, 10, 12, 13, 14, 15,];
+      const hiddenHintSlides = [4,];
 
       // 1. Fungsi untuk mengecek posisi scroll & toggle visibilitas hint
       function updateSpaceHintVisibility() {
@@ -1981,8 +1222,8 @@
             const nextSection = sections[nextIndex];
 
             // bufferList milikmu utuh tanpa diubah nilainya
-            //                   1    2   3    4  5    6   7   8    9   10  11  12   13  14  15
-            const bufferList = [120, 80, 120, 80, 80, 120, 80, 80, 80, 80, 80, 80, 100, 90, 90, 150, 80];
+            //                   1    2   3    4  
+            const bufferList = [120, 80, 120, 80,];
             const extraBuffer = bufferList[nextIndex] !== undefined ? bufferList[nextIndex] : 100;
 
             window.scrollTo({
@@ -2015,6 +1256,71 @@
       // Jalankan sekali saat halaman pertama dimuat
       updateSpaceHintVisibility();
     });
+
+    (function () {
+      const header = document.getElementById('dashboard-header');
+      const mobileDetails = document.getElementById('mobile-nav-details');
+      if (!header) return;
+
+      let lastScrollY = window.scrollY;
+      const threshold = 80;
+      const scrollDelta = 4;
+      let isNavigatingByClick = false;
+      let clickNavTimeout = null;
+
+      function hideNavbar() {
+        header.classList.add('-translate-y-full');
+        if (mobileDetails) mobileDetails.open = false;
+      }
+
+      function showNavbar() {
+        header.classList.remove('-translate-y-full');
+      }
+
+      // Saat link menu (#home, #about, dll) diklik -> paksa navbar sembunyi
+      header.querySelectorAll('a[href^="#"]').forEach(link => {
+        link.addEventListener('click', () => {
+          isNavigatingByClick = true;
+          hideNavbar();
+
+          clearTimeout(clickNavTimeout);
+          clickNavTimeout = setTimeout(() => {
+            isNavigatingByClick = false;
+            lastScrollY = window.scrollY;
+          }, 900);
+        });
+      });
+
+      window.addEventListener('scroll', () => {
+        const currentScrollY = window.scrollY;
+
+        // Jika sedang auto-scroll karena tombol menu diklik, tahan agar tetap sembunyi
+        if (isNavigatingByClick) {
+          hideNavbar();
+          lastScrollY = currentScrollY;
+          return;
+        }
+
+        const diff = currentScrollY - lastScrollY;
+
+        if (currentScrollY <= threshold) {
+          showNavbar();
+          lastScrollY = currentScrollY;
+          return;
+        }
+
+        if (diff > scrollDelta) {
+          // Scroll manual ke bawah -> sembunyikan navbar
+          hideNavbar();
+          lastScrollY = currentScrollY;
+        } else if (diff < -scrollDelta) {
+          // Scroll manual ke atas -> tampilkan navbar
+          showNavbar();
+          lastScrollY = currentScrollY;
+        }
+      }, { passive: true });
+    })();
+
   </script>
 </body>
 
