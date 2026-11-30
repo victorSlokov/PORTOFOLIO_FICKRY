@@ -1,21 +1,16 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: [
-    "./*.html",
-    "./anchor/**/*.html",
-    "./**/*.js",
-    "!./node_modules/**",
-    "!./dist/**",
-  ],
+  content: ["./*.html", "./src/**/*.{html,js}"], // Sesuaikan dengan struktur foldermu
   theme: {
     extend: {
       fontFamily: {
-        vam: ['"DancingVampyrish"', 'sans-serif'],
-        broken: ['"BROKEN15"', 'sans-serif'],
-        clash: ['"clash"', 'sans-serif'],
-        bd_hiragana_kuro: ['"hiragana"', 'sans-serif'],
+        // Nama key bebas, contoh di sini diberi nama 'vampyrish'
+        'vam': ['DancingVampyrish', 'sans-serif'],
+        'broken': ['BROKEN15', 'sans-serif'],
+        'clash': ['clash', 'bold'],
+        'bd_hiragana_kuro' : ['hiragana', 'bold'],
       },
     },
   },
   plugins: [],
-};
+}
