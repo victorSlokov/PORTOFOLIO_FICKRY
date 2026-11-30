@@ -90,52 +90,6 @@
 
     </div>
 
-    <!-- Bagian Footer / Tech Announcement Responsif Mobile (Sesuai Kode Anda) -->
-    <div class="w-full max-w-4xl mx-auto px-4 z-30 mt-6 mb-4">
-      <p
-        class="tech-announcement flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs text-neutral-600 text-center leading-relaxed">
-
-        <span>Website ini dibuat dengan bantuan</span>
-
-        <span
-          class="inline-flex items-center gap-1 bg-neutral-100 border border-neutral-300 px-2 py-0.5 rounded-md font-medium shadow-sm">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Google_Gemini_logo.svg" alt="Gemini AI"
-            class="w-3.5 h-3.5 sm:w-4 sm:h-4">
-          Gemini AI (model 3)
-        </span>,
-
-        <span
-          class="inline-flex items-center gap-1 bg-neutral-100 border border-neutral-300 px-2 py-0.5 rounded-md font-medium shadow-sm">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"
-            class="w-3.5 h-3.5 sm:w-4 sm:h-4">
-          HTML
-        </span>,
-
-        <span
-          class="inline-flex items-center gap-1 bg-neutral-100 border border-neutral-300 px-2 py-0.5 rounded-md font-medium shadow-sm">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"
-            class="w-3.5 h-3.5 sm:w-4 sm:h-4">
-          CSS
-        </span>,
-
-        <span
-          class="inline-flex items-center gap-1 bg-neutral-100 border border-neutral-300 px-2 py-0.5 rounded-md font-medium shadow-sm">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"
-            class="w-3.5 h-3.5 sm:w-4 sm:h-4">
-          Node.js <small class="text-[10px]">(CLI)</small>
-        </span>, dan
-
-        <span
-          class="inline-flex items-center gap-1 bg-neutral-100 border border-neutral-300 px-2 py-0.5 rounded-md font-medium shadow-sm">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
-            alt="Tailwind v3" class="w-3.5 h-3.5 sm:w-4 sm:h-4">
-          Tailwind CSS v3
-        </span>.
-
-        <b class="w-full text-center mt-1 text-neutral-800 font-semibold text-xs">Hasilnya sebagai portofolio &amp;
-          hobi.</b>
-      </p>
-    </div>
 
   </section>
 
@@ -2048,15 +2002,15 @@
       });
 
       // 3. Pantau scroll biasa (wheel/touch) untuk update tampilan hint
-      window.addEventListener('scroll', updateSpaceHintVisibility, {passive: true});
+      window.addEventListener('scroll', updateSpaceHintVisibility, { passive: true });
 
       window.addEventListener('wheel', () => {
         document.body.classList.remove('is-space-pressed');
-      }, {passive: true});
+      }, { passive: true });
 
       window.addEventListener('touchmove', () => {
         document.body.classList.remove('is-space-pressed');
-      }, {passive: true});
+      }, { passive: true });
 
       // Jalankan sekali saat halaman pertama dimuat
       updateSpaceHintVisibility();
