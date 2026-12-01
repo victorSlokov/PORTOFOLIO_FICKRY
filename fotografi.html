@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Fickry Abdi Rabbani</title>
+
+    <!-- Tailwind CSS v3 via CDN -->
+    <link rel="stylesheet" href="./dist/output.css">
+
+    <!-- Google Fonts: Montserrat & Libre Barcode 39 & Pixel Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Barcode+39&family=Montserrat:wght@400;700;900&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- File CSS Eksternal -->
+    <link rel="stylesheet" href="style/style.css">
+
+</head>
+
+<body>
+
+    <!-- Indikator Navigasi Spasi -->
+    <div class="space-hint">
+        <span class="hint-text">Press</span>
+        <kbd class="key-cap">SPACE</kbd>
+        <span class="hint-text">for next slide</span>
+    </div>
+
+    <!-- HEADER / NAVBAR (Persona 5 x Sticker Cutout Style) -->
+    <header id="dashboard-header"
+        class="dashboard-nav sticky top-0 z-50 bg-[#FFFFFF]  transition-transform duration-300">
+        <nav class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex justify-between items-center relative">
+
+            <!-- Brand / Logo -->
+            <a href="https://www.instagram.com/fcrybdibbi/" target="_blank" rel="noopener noreferrer"
+                class="text-lg sm:text-2xl font-black italic tracking-tighter text-[#0d0d0d] hover:text-[#e60012] transition-colors">
+                @FCRYBDIBBI
+            </a>
+
+            <!-- MENU DESKTOP (Trapesium Miring Khas UI Persona 5) -->
+            <div class="hidden md:flex items-center space-x-3">
+                <!-- Active Item -->
+                <a href="index.html#home"
+                    class="group relative inline-block -skew-x-12 bg-[#e60012] text-white border-2 border-white px-4 py-1.5 shadow-[4px_4px_0px_#000000,6px_6px_0px_#ffffff] hover:-translate-y-0.5 transition-all">
+                    <span class="block skew-x-12 font-black italic uppercase text-xs tracking-widest">
+                        Home
+                    </span>
+                </a>
+
+                <!-- Menu Item 2 -->
+                <a href="index.html#about"
+                    class="group relative inline-block -skew-x-12 bg-[#171717] text-white border-2 border-white/80 px-4 py-1.5 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d] hover:border-[#0d0d0d] hover:-translate-y-0.5 transition-all">
+                    <span class="block skew-x-12 font-black italic uppercase text-xs tracking-widest">
+                        About Me
+                    </span>
+                </a>
+
+                <!-- Menu Item 3 -->
+                <a href="index.html#background"
+                    class="group relative inline-block -skew-x-12 bg-[#171717] text-white border-2 border-white/80 px-4 py-1.5 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d] hover:border-[#0d0d0d] hover:-translate-y-0.5 transition-all">
+                    <span class="block skew-x-12 font-black italic uppercase text-xs tracking-widest">
+                        Background Me
+                    </span>
+                </a>
+
+                <!-- Menu Item 4 -->
+                <a href="index.html#project"
+                    class="group relative inline-block -skew-x-12 bg-[#171717] text-white border-2 border-white/80 px-4 py-1.5 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d] hover:border-[#0d0d0d] hover:-translate-y-0.5 transition-all">
+                    <span class="block skew-x-12 font-black italic uppercase text-xs tracking-widest">
+                        Project
+                    </span>
+                </a>
+            </div>
+
+            <!-- MENU MOBILE / BURGER BUTTON -->
+            <details id="mobile-nav-details" class="group md:hidden">
+                <summary
+                    class="list-none cursor-pointer inline-flex items-center justify-center p-2 -skew-x-12 bg-[#e60012] border-2 border-white text-white shadow-[3px_3px_0px_#ffffff] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none transition-all [&::-webkit-details-marker]:hidden">
+                    <!-- Ikon Garis Tiga (Burger) -->
+                    <svg class="w-5 h-5 skew-x-12 block group-open:hidden" fill="none" stroke="currentColor"
+                        stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="square" stroke-linejoin="miter" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <!-- Ikon Silang (Close) -->
+                    <svg class="w-5 h-5 skew-x-12 hidden group-open:block text-white" fill="none" stroke="currentColor"
+                        stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="square" stroke-linejoin="miter" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </summary>
+
+                <!-- Dropdown Menu HP (Menu Cutout Persona 5) -->
+                <div
+                    class="absolute left-0 right-0 top-full bg-[#0d0d0d] border-t-2 border-b-4 border-[#e60012] px-6 py-5 space-y-3 shadow-[0_12px_24px_rgba(0,0,0,0.9)]">
+                    <a href="index.html#home"
+                        class="mobile-nav-link block -skew-x-6 px-4 py-2.5 font-black italic uppercase text-xs tracking-widest bg-[#e60012] text-white border-2 border-white shadow-[4px_4px_0px_#ffffff]">
+                        <span class="block skew-x-6">01 // Home</span>
+                    </a>
+                    <a href="index.html#about"
+                        class="mobile-nav-link block -skew-x-6 px-4 py-2.5 font-black italic uppercase text-xs tracking-widest bg-[#171717] text-white border-2 border-white/80 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d]">
+                        <span class="block skew-x-6">02 // About Me</span>
+                    </a>
+                    <a href="index.html#background"
+                        class="mobile-nav-link block -skew-x-6 px-4 py-2.5 font-black italic uppercase text-xs tracking-widest bg-[#171717] text-white border-2 border-white/80 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d]">
+                        <span class="block skew-x-6">03 // Background Me</span>
+                    </a>
+                    <a href="index.html#project"
+                        class="mobile-nav-link block -skew-x-6 px-4 py-2.5 font-black italic uppercase text-xs tracking-widest bg-[#171717] text-white border-2 border-white/80 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d]">
+                        <span class="block skew-x-6">04 // Project</span>
+                    </a>
+                </div>
+            </details>
+
+        </nav>
+    </header>
+
+
+
+
+
+
+
+
+
+    <!-- SLIDE 10 — GALERI PORTOFOLIO PAGE 1 - 10 -->
+    <section class="py-16 relative overflow-hidden bg-gradient-to-b from-[#533416] to-[#F3D2AF] z-10"
+        id="fotografi-gallery">
+
+
+        <div class="container px-5 py-12 mx-auto flex flex-wrap relative  -z-10">
+
+            <!-- Judul & Deskripsi Gallery -->
+            <div class="flex w-full mb-12 flex-wrap justify-center text-center">
+                <h1 class="font-['clash'] text-2xl sm:text-5xl font-bold flex items-center justify-center gap-1">
+                    <span class="inline-block bg-red-400 text-black px-2 py-1 leading-none rounded-sm">F</span>
+                    <span class="inline-block bg-orange-400 text-black px-2 py-1 leading-none rounded-sm">O</span>
+                    <span class="inline-block bg-amber-300 text-black px-2 py-1 leading-none rounded-sm">T</span>
+                    <span class="inline-block bg-lime-400 text-black px-2 py-1 leading-none rounded-sm">O</span>
+                    <span class="inline-block bg-emerald-400 text-black px-2 py-1 leading-none rounded-sm">G</span>
+                    <span class="inline-block bg-cyan-400 text-black px-2 py-1 leading-none rounded-sm">R</span>
+                    <span class="inline-block bg-sky-400 text-black px-2 py-1 leading-none rounded-sm">A</span>
+                    <span class="inline-block bg-indigo-400 text-black px-2 py-1 leading-none rounded-sm">F</span>
+                    <span class="inline-block bg-pink-400 text-black px-2 py-1 leading-none rounded-sm">I</span>
+                </h1>
+            </div>
+            <p class="lg:pl-6 lg:w-2/3 mx-auto leading-relaxed text-base text-gray-600 block md:hidden">
+                klik 2x untuk zoom in
+            </p>
+            <!-- Grid Layout Gambar (10 Halaman) -->
+            <div class=" flex flex-wrap md:-m-2 -m-1">
+                <!-- SISI KIRI (PAGE 1 - 5) -->
+                <div class="flex flex-wrap w-full md:w-1/2">
+
+                    <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group relative overflow-hidden group">
+                        <img alt="Gallery Page 1"
+                            class="w-full object-cover h-full object-center block rounded-lg shadow-sm transition-opacity duration-300 group-hover:opacity-90"
+                            src="gallery/foto_01.webp" loading="lazy" decoding="async" width="500" height="300"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp"
+                            class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+
+                    <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
+                        <img alt="Gallery Page 2"
+                            class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
+                            src="gallery/foto_02.webp" loading="lazy" decoding="async" width="501" height="301"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp"
+                            class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+
+
+                    <div class="md:p-2 p-1 w-full relative overflow-hidden group">
+                        <img alt="Gallery Page 3"
+                            class="w-full h-full object-cover object-center block rounded-lg shadow-sm"
+                            src="gallery/foto_03.webp" loading="lazy" decoding="async" width="600" height="360"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp"
+                            class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+
+
+
+                    <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
+                        <img alt="Gallery Page 4"
+                            class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
+                            src="gallery/foto_04.webp" loading="lazy" decoding="async" width="502" height="302"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp"
+                            class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+
+
+                    <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
+                        <img alt="Gallery Page 5"
+                            class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
+                            src="gallery/foto_06.webp" loading="lazy" decoding="async" width="503" height="303"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp"
+                            class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+                </div>
+
+                <!-- SISI KANAN (PAGE 6 - 10) -->
+                <div class="flex flex-wrap w-full md:w-1/2 ">
+
+                    <div class="md:p-2 p-1 w-full relative overflow-hidden group">
+                        <img alt="Gallery Page 6"
+                            class="w-full h-full object-cover object-center block rounded-lg shadow-sm"
+                            src="gallery/foto_09.webp" loading=" lazy" decoding="async" width="601" height="361"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out 
+               pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+
+                    <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
+                        <img alt="Gallery Page 7"
+                            class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
+                            src="gallery/foto_07.webp" loading="lazy" decoding="async" width="504" height="304"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out 
+               pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+
+                    <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
+                        <img alt="Gallery Page 8"
+                            class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
+                            src="gallery/foto_08.webp" loading="lazy" decoding="async" width="505" height="305"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out 
+               pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+
+
+                    <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
+                        <img alt="Gallery Page 9"
+                            class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
+                            src="gallery/foto_10.webp" loading="lazy" decoding="async" width="506" height="306"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out 
+               pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+
+
+                    <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
+                        <img alt="Gallery Page 10"
+                            class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
+                            src="gallery/foto_11.webp" loading="lazy" decoding="async" width="507" height="307"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out 
+               pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+                </div>
+
+
+
+                <!-- SISI kiri (PAGE 11 - 15) -->
+
+                <div class="flex flex-wrap w-full md:w-1/2">
+                    <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
+                        <img alt="Gallery Page 11"
+                            class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
+                            src="gallery/ttb/page_01.webp" loading="lazy" decoding="async" width="500" height="300"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none 
+               rounded-lg -z-10 will-change-transform backface-hidden" alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+
+                    <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
+                        <img alt="Gallery Page 12"
+                            class="w-full object-cover h-full object-center block rounded-lg shadow-sm"
+                            src="gallery/ttb/page_07.webp" loading="lazy" decoding="async" width="501" height="301"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp"
+                            class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+
+                </div>
+
+                <div class="flex flex-wrap w-full md:w-1/2">
+                    <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group ">
+                        <img alt="Gallery Page 13"
+                            class="w-full h-full object-cover object-center block rounded-lg shadow-sm"
+                            src="gallery/foto_12.webp" loading="lazy" decoding="async" width="600" height="360"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp"
+                            class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+
+
+                    <div class="md:p-2 p-1 w-1/2 relative overflow-hidden group">
+                        <img alt="Gallery Page 13"
+                            class="w-full h-full object-cover object-center block rounded-lg shadow-sm"
+                            src="gallery/ttb/page_08.webp" loading="lazy" decoding="async" width="600" height="360"
+                            onclick="openZoom(this)" id="fotografi_pointer">
+
+                        <img src="asset/as.webp" class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                        <img src="asset/asb.webp"
+                            class="absolute inset-0 w-full h-full object-cover transform translate-y-full
+               group-hover:translate-y-0 transition-transform duration-500 ease-out pointer-events-none rounded-lg -z-10 will-change-transform backface-hidden"
+                            alt="Foto Kedua yang Muncul dari Bawah">
+
+                    </div>
+                </div>
+
+
+
+
+
+
+
+            </div>
+    </section>
+
+
+    <!-- Footer Section -->
+    <footer class="bg-black text-gray-400 border-t border-white/10 py-10 px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto space-y-8">
+
+            <!-- Baris Utama -->
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+
+                <!-- Brand / Ucapan -->
+                <div class="space-y-1">
+                    <h3 class="text-white font-bold text-lg tracking-wider">THANK YOU</h3>
+                    <p class="text-xs text-gray-500">Terima kasih sudah mampir melihat portofolio ini.</p>
+                </div>
+
+                <!-- Kontak & Sosial Media -->
+                <div
+                    class="flex flex-wrap items-center justify-center md:justify-end gap-x-6 gap-y-3 text-xs sm:text-sm">
+                    <a href="https://instagram.com/fcrybdibbi" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center gap-1.5 text-gray-300 hover:text-white transition duration-300">
+                        <span class="w-1.5 h-1.5 rounded-full bg-white/60"></span>
+                        <span>@fcrybdibbi</span>
+                    </a>
+
+                    <a href="mailto:Fickryrabbani@gmail.com"
+                        class="inline-flex items-center gap-1.5 text-gray-300 hover:text-white transition duration-300">
+                        <span class="w-1.5 h-1.5 rounded-full bg-white/60"></span>
+                        <span>Fickryrabbani@gmail.com</span>
+                    </a>
+
+                    <a href="https://wa.me/62881024248095" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center gap-1.5 text-gray-300 hover:text-white transition duration-300">
+                        <span class="w-1.5 h-1.5 rounded-full bg-white/60"></span>
+                        <span>0881-0242-48095</span>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Baris Bawah -->
+            <div
+                class="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-gray-500">
+                <span>© 2026 Fickry Abdi Rabbani. All rights reserved.</span>
+                <a href="#dashboard-header" class="text-gray-400 hover:text-white transition duration-300">Kembali ke
+                    atas ↑</a>
+            </div>
+
+        </div>
+    </footer>
+
+
+
+    <!-- File JavaScript Eksternal -->
+    <script src="script.js" defer></script>
+
+    <!-- Script Navigasi Tombol Spasi -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const spaceHintEl = document.querySelector('.space-hint');
+
+            // ============================================================
+            // DAFTAR INDEKS SLIDE YANG INGIN DI-HIDE HINT-NYA
+            // Indeks dimulai dari 0:
+            // - Slide 11 (buffer 90)  = Index 10
+            // - Slide 12 (buffer 100) = Index 11 (Slide terakhir)
+            // Masukkan indeks slide mana saja di sini secara manual:
+            // ============================================================
+            //====== page yang mau di hilangkan 
+            const hiddenHintSlides = [,];
+
+            // 1. Fungsi untuk mengecek posisi scroll & toggle visibilitas hint
+            function updateSpaceHintVisibility() {
+                if (!spaceHintEl) return;
+
+                const sections = Array.from(document.querySelectorAll('section, .cover-slide, .about-slide'))
+                    .filter(el => el.id !== 'dashboard-header' && !el.classList.contains('dashboard-nav'));
+
+                if (sections.length === 0) return;
+
+                const headerEl = document.getElementById('dashboard-header');
+                const headerOffset = headerEl ? headerEl.offsetHeight : 88;
+                const currentScroll = window.scrollY + headerOffset + 10;
+
+                // Cari slide terdekat saat ini
+                const activeIndex = sections.findIndex(section => section.offsetTop > currentScroll);
+
+                // Cek apakah posisi scroll saat ini (atau slide berikutnya/terakhir) ada di daftar hide
+                const currentIndex = activeIndex === -1 ? sections.length - 1 : activeIndex;
+
+                if (hiddenHintSlides.includes(currentIndex) || activeIndex === -1) {
+                    spaceHintEl.style.display = 'none';
+                } else {
+                    spaceHintEl.style.display = 'flex';
+                }
+            }
+
+            // 2. Event Listener Tombol SPACE (Navigasi & Jarak Tetap Utuh)
+            document.addEventListener('keydown', function (e) {
+                if (e.code === 'Space' || e.keyCode === 32) {
+                    e.preventDefault();
+                    document.body.classList.add('is-space-pressed');
+
+                    const sections = Array.from(document.querySelectorAll('section, .cover-slide, .about-slide'))
+                        .filter(el => el.id !== 'dashboard-header' && !el.classList.contains('dashboard-nav'));
+
+                    if (sections.length === 0) return;
+
+                    const headerEl = document.getElementById('dashboard-header');
+                    const headerOffset = headerEl ? headerEl.offsetHeight : 88;
+                    const currentScroll = window.scrollY + headerOffset + 10;
+
+                    const nextIndex = sections.findIndex(section => section.offsetTop > currentScroll);
+
+                    if (nextIndex !== -1) {
+                        const nextSection = sections[nextIndex];
+
+                        // bufferList milikmu utuh tanpa diubah nilainya
+                        //                   1    2   3    4  
+                        const bufferList = [120, 80, 120, 80,];
+                        const extraBuffer = bufferList[nextIndex] !== undefined ? bufferList[nextIndex] : 100;
+
+                        window.scrollTo({
+                            top: nextSection.offsetTop - headerOffset + extraBuffer,
+                            behavior: 'smooth'
+                        });
+                    } else {
+                        window.scrollTo({
+                            top: 0,
+                            behavior: 'smooth'
+                        });
+                    }
+
+                    // Perbarui visibilitas hint setelah pencetan spasi
+                    setTimeout(updateSpaceHintVisibility, 100);
+                }
+            });
+
+            // 3. Pantau scroll biasa (wheel/touch) untuk update tampilan hint
+            window.addEventListener('scroll', updateSpaceHintVisibility, {passive: true});
+
+            window.addEventListener('wheel', () => {
+                document.body.classList.remove('is-space-pressed');
+            }, {passive: true});
+
+            window.addEventListener('touchmove', () => {
+                document.body.classList.remove('is-space-pressed');
+            }, {passive: true});
+
+            // Jalankan sekali saat halaman pertama dimuat
+            updateSpaceHintVisibility();
+        });
+
+        (function () {
+            const header = document.getElementById('dashboard-header');
+            const mobileDetails = document.getElementById('mobile-nav-details');
+            if (!header) return;
+
+            let lastScrollY = window.scrollY;
+            const threshold = 80;
+            const scrollDelta = 4;
+            let isNavigatingByClick = false;
+            let clickNavTimeout = null;
+
+            function hideNavbar() {
+                header.classList.add('-translate-y-full');
+                if (mobileDetails) mobileDetails.open = false;
+            }
+
+            function showNavbar() {
+                header.classList.remove('-translate-y-full');
+            }
+
+            // Saat link menu (#home, #about, dll) diklik -> paksa navbar sembunyi
+            header.querySelectorAll('a[href^="#"]').forEach(link => {
+                link.addEventListener('click', () => {
+                    isNavigatingByClick = true;
+                    hideNavbar();
+
+                    clearTimeout(clickNavTimeout);
+                    clickNavTimeout = setTimeout(() => {
+                        isNavigatingByClick = false;
+                        lastScrollY = window.scrollY;
+                    }, 900);
+                });
+            });
+
+            window.addEventListener('scroll', () => {
+                const currentScrollY = window.scrollY;
+
+                // Jika sedang auto-scroll karena tombol menu diklik, tahan agar tetap sembunyi
+                if (isNavigatingByClick) {
+                    hideNavbar();
+                    lastScrollY = currentScrollY;
+                    return;
+                }
+
+                const diff = currentScrollY - lastScrollY;
+
+                if (currentScrollY <= threshold) {
+                    showNavbar();
+                    lastScrollY = currentScrollY;
+                    return;
+                }
+
+                if (diff > scrollDelta) {
+                    // Scroll manual ke bawah -> sembunyikan navbar
+                    hideNavbar();
+                    lastScrollY = currentScrollY;
+                } else if (diff < -scrollDelta) {
+                    // Scroll manual ke atas -> tampilkan navbar
+                    showNavbar();
+                    lastScrollY = currentScrollY;
+                }
+            }, {passive: true});
+        })();
+
+    </script>
+</body>
+
+</html>
