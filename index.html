@@ -264,40 +264,35 @@
         <h2 class="text-2xl sm:text-4xl font-black uppercase tracking-tight">About Me</h2>
         <p class="text-xs sm:text-sm font-semibold text-neutral-600 tracking-wider">Graphic Designer</p>
       </div>
-
       <!-- Kartu Bio Glassmorphism -->
       <div data-animate="slide-right" class="about-card relative w-full bg-gradient-to-b from-white/50 to-[#f2f2f2]/50 backdrop-blur-md 
       border border-black/20 rounded-[18px] 
-      p-4 sm:p-9 overflow-hidden 
+      p-4 sm:p-9 overflow-visible sm:overflow-hidden 
       shadow-[0_15px_35px_rgba(0,0,0,0.08)] flex flex-col justify-between">
 
-
         <!-- Pembungkus Utama Bagian Bio & Skill Grid -->
-        <div class="relative z-10 w-full lg:max-w-[73%] pb-12 sm:pb-14 lg:pb-2">
+        <div class="relative z-10 w-full min-w-0 lg:max-w-[73%] pb-4 sm:pb-8 lg:pb-2">
 
           <!-- Teks Deskripsi Bio -->
-          <p
-            class="about-card-text font-sans text-[11px] sm:text-[15px] leading-snug sm:leading-relaxed text-black mb-4">
-
+          <p class="about-card-text font-sans text-xs sm:text-[15px] leading-relaxed text-black mb-4 break-words">
             Saya memiliki ketertarikan di bidang jasa dan pelayanan, di toko cat delucent dulu saya sebagai pekerja
             freelance dari jam 12:00-20:00 dengan mengurus pelayanan, sortir cat perkilo, dan pencatatan penjualan.
             Selain itu saya memiliki ketertarikan dengan brainstroming produk, dan frontend dasar
-
           </p>
 
-          <!-- WRAPPER GRID: 1 Kolom di HP (<=375px), jadi 2 Kolom mulai layar sm ke atas -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-2.5 sm:gap-y-3">
+          <!-- WRAPPER GRID -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-3 min-w-0">
 
             <!-- ==================== KOLOM KIRI: HARD SKILLS ==================== -->
-            <div class="space-y-1.5 sm:space-y-2">
-              <h4 class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-neutral-500 mb-0.5">Hard
+            <div class="space-y-2 min-w-0">
+              <h4 class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-neutral-500 mb-1">Hard
                 Skills</h4>
 
               <!-- 1. Desain Grafis -->
-              <div class="space-y-0.5">
-                <div class="flex justify-between items-center text-[11px] sm:text-xs font-semibold text-neutral-900">
-                  <span>Desain Grafis</span>
-                  <span class="font-mono text-[9px] sm:text-[10px] text-neutral-600">90%</span>
+              <div class="space-y-1 min-w-0">
+                <div class="flex justify-between items-center gap-2 text-xs font-semibold text-neutral-900">
+                  <span class="truncate">Desain Grafis</span>
+                  <span class="font-mono text-[10px] text-neutral-600 shrink-0">90%</span>
                 </div>
                 <div
                   class="w-full bg-neutral-200 h-2.5 sm:h-2 rounded-full overflow-hidden p-0.5 border border-neutral-300 shadow-inner">
@@ -306,12 +301,11 @@
                 </div>
               </div>
 
-
-              <!-- 3. Fotografi -->
-              <div class="space-y-0.5">
-                <div class="flex justify-between items-center text-[11px] sm:text-xs font-semibold text-neutral-900">
-                  <span>Fotografi</span>
-                  <span class="font-mono text-[9px] sm:text-[10px] text-neutral-600">50%</span>
+              <!-- 2. Fotografi -->
+              <div class="space-y-1 min-w-0">
+                <div class="flex justify-between items-center gap-2 text-xs font-semibold text-neutral-900">
+                  <span class="truncate">Fotografi</span>
+                  <span class="font-mono text-[10px] text-neutral-600 shrink-0">50%</span>
                 </div>
                 <div
                   class="w-full bg-neutral-200 h-2.5 sm:h-2 rounded-full overflow-hidden p-0.5 border border-neutral-300 shadow-inner">
@@ -320,11 +314,11 @@
                 </div>
               </div>
 
-              <!-- 4. Videografi -->
-              <div class="space-y-0.5">
-                <div class="flex justify-between items-center text-[11px] sm:text-xs font-semibold text-neutral-900">
-                  <span>Videografi</span>
-                  <span class="font-mono text-[9px] sm:text-[10px] text-neutral-600">50%</span>
+              <!-- 3. Videografi -->
+              <div class="space-y-1 min-w-0">
+                <div class="flex justify-between items-center gap-2 text-xs font-semibold text-neutral-900">
+                  <span class="truncate">Videografi</span>
+                  <span class="font-mono text-[10px] text-neutral-600 shrink-0">50%</span>
                 </div>
                 <div
                   class="w-full bg-neutral-200 h-2.5 sm:h-2 rounded-full overflow-hidden p-0.5 border border-neutral-300 shadow-inner">
@@ -332,13 +326,12 @@
                   </div>
                 </div>
               </div>
-
 
               <!-- 4. Front-End / Godot -->
-              <div class="space-y-0.5">
-                <div class="flex justify-between items-center text-[11px] sm:text-xs font-semibold text-neutral-900">
-                  <span>Front-End / Godot</span>
-                  <span class="font-mono text-[9px] sm:text-[10px] text-neutral-600">40%</span>
+              <div class="space-y-1 min-w-0">
+                <div class="flex justify-between items-center gap-2 text-xs font-semibold text-neutral-900">
+                  <span class="truncate">Front-End / Godot</span>
+                  <span class="font-mono text-[10px] text-neutral-600 shrink-0">40%</span>
                 </div>
                 <div
                   class="w-full bg-neutral-200 h-2.5 sm:h-2 rounded-full overflow-hidden p-0.5 border border-neutral-300 shadow-inner">
@@ -352,8 +345,6 @@
 
         </div> <!-- Penutup div pembungkus utama -->
 
-
-
         <!-- Aksen Panel Kanan (Desktop Only) -->
         <div
           class="hidden lg:block absolute top-0 right-0 bottom-0 w-[25%] border-l border-neutral-200/80 overflow-hidden z-0"
@@ -364,6 +355,19 @@
         </div>
 
       </div> <!-- Penutup Kartu Bio Glassmorphism -->
+
+
+
+      <!-- Aksen Panel Kanan (Desktop Only) -->
+      <div
+        class="hidden lg:block absolute top-0 right-0 bottom-0 w-[25%] border-l border-neutral-200/80 overflow-hidden z-0"
+        style="background-color: #f3f4f6;">
+        <div class="w-full h-full opacity-20"
+          style="background-image: radial-gradient(#000000 1px, transparent 1px); background-size: 12px 12px;">
+        </div>
+      </div>
+
+    </div> <!-- Penutup Kartu Bio Glassmorphism -->
     </div>
 
   </section>
