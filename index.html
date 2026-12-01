@@ -218,7 +218,7 @@
 
   <!-- SLIDE 2 — ABOUT ME (RESPONSIF KHUSUS IPHONE SE & MOBILE) -->
   <section
-    class="about-slide relative w-full min-h-0 lg:min-h-[calc(100vh-88px)] bg-white border-t-2 border-black overflow-hidden flex flex-col lg:flex-row items-center justify-between px-4 sm:px-[6vw] py-10 lg:py-16 gap-6 lg:gap-[4vw]"
+    class="about-slide relative w-full min-h-0 lg:min-h-[calc(100vh-88px)] bg-white border-t-2 border-black overflow-x-clip lg:overflow-hidden flex flex-col lg:flex-row items-center justify-between px-4 sm:px-[6vw] py-10 lg:py-16 gap-6 lg:gap-[4vw]"
     id="about">
 
     <!-- Dekorasi Blob Abu-abu di Kanan Atas -->
@@ -233,12 +233,10 @@
 
     <!-- Dekorasi Gambar Latar Belakang (Onion) -->
     <div class="absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none z-0 hidden xl:block opacity-30">
-      <img src="union_4x.webp" alt="Illustration_onion" class="absolute right-10 w-96 h-auto" loading="lazy"
-        decoding="async">
+      <img src="union_4x.webp" alt="Illustration_onion" class="w-96 h-auto" loading="lazy" decoding="async">
     </div>
 
     <!-- KOLOM KIRI: Ilustrasi Karakter + Tombol CV -->
-
     <div class="about-left relative z-10 w-full lg:w-[34%] flex flex-col justify-end bg-[#c2c2c2] border-4 rounded-lg">
 
       <!-- Bungkus Ilustrasi Karakter -->
@@ -257,36 +255,36 @@
     </div>
 
     <!-- KOLOM KANAN: Judul + Kartu Bio -->
-    <div class="about-right relative z-10 w-full lg:flex-1 flex flex-col justify-center">
+    <div class="about-right relative z-10 w-full lg:flex-1 flex flex-col justify-center min-w-0">
 
-      <!-- Judul Section di Mobile/Tablet -->
+      <!-- Judul Section -->
       <div class="mb-3 lg:mb-4">
         <h2 class="text-2xl sm:text-4xl font-black uppercase tracking-tight">About Me</h2>
         <p class="text-xs sm:text-sm font-semibold text-neutral-600 tracking-wider">Graphic Designer</p>
       </div>
+
       <!-- Kartu Bio Glassmorphism -->
-      <div data-animate="slide-right" class="about-card relative w-full bg-gradient-to-b from-white/50 to-[#f2f2f2]/50 backdrop-blur-md 
-      border border-black/20 rounded-[18px] 
-      p-4 sm:p-9 overflow-visible sm:overflow-hidden 
-      shadow-[0_15px_35px_rgba(0,0,0,0.08)] flex flex-col justify-between">
+      <div data-animate="slide-right"
+        class="about-card relative w-full min-w-0 bg-gradient-to-b from-white/80 to-[#f2f2f2]/80 sm:from-white/50 sm:to-[#f2f2f2]/50 backdrop-blur-md border border-black/20 rounded-[18px] p-4 sm:p-9 overflow-visible shadow-[0_15px_35px_rgba(0,0,0,0.08)] flex flex-col justify-between">
 
         <!-- Pembungkus Utama Bagian Bio & Skill Grid -->
-        <div class="relative z-10 w-full min-w-0 lg:max-w-[73%] pb-4 sm:pb-8 lg:pb-2">
+        <div class="relative z-10 w-full min-w-0 lg:max-w-[73%]">
 
           <!-- Teks Deskripsi Bio -->
           <p class="about-card-text font-sans text-xs sm:text-[15px] leading-relaxed text-black mb-4 break-words">
             Saya memiliki ketertarikan di bidang jasa dan pelayanan, di toko cat delucent dulu saya sebagai pekerja
             freelance dari jam 12:00-20:00 dengan mengurus pelayanan, sortir cat perkilo, dan pencatatan penjualan.
-            Selain itu saya memiliki ketertarikan dengan brainstroming produk, dan frontend dasar
+            Selain itu saya memiliki ketertarikan dengan brainstorming produk, dan frontend dasar
           </p>
 
           <!-- WRAPPER GRID -->
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-3 min-w-0">
 
-            <!-- ==================== KOLOM KIRI: HARD SKILLS ==================== -->
+            <!-- ==================== HARD SKILLS ==================== -->
             <div class="space-y-2 min-w-0">
-              <h4 class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-neutral-500 mb-1">Hard
-                Skills</h4>
+              <h4 class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-neutral-500 mb-1">
+                Hard Skills
+              </h4>
 
               <!-- 1. Desain Grafis -->
               <div class="space-y-1 min-w-0">
@@ -339,39 +337,28 @@
                   </div>
                 </div>
               </div>
+
             </div>
+          </div>
 
-          </div> <!-- Penutup Grid -->
-
-        </div> <!-- Penutup div pembungkus utama -->
+        </div>
 
         <!-- Aksen Panel Kanan (Desktop Only) -->
         <div
-          class="hidden lg:block absolute top-0 right-0 bottom-0 w-[25%] border-l border-neutral-200/80 overflow-hidden z-0"
+          class="hidden lg:block absolute top-0 right-0 bottom-0 w-[25%] border-l border-neutral-200/80 overflow-hidden z-0 rounded-r-[18px]"
           style="background-color: #f3f4f6;">
           <div class="w-full h-full opacity-20"
             style="background-image: radial-gradient(#000000 1px, transparent 1px); background-size: 12px 12px;">
           </div>
         </div>
 
-      </div> <!-- Penutup Kartu Bio Glassmorphism -->
-
-
-
-      <!-- Aksen Panel Kanan (Desktop Only) -->
-      <div
-        class="hidden lg:block absolute top-0 right-0 bottom-0 w-[25%] border-l border-neutral-200/80 overflow-hidden z-0"
-        style="background-color: #f3f4f6;">
-        <div class="w-full h-full opacity-20"
-          style="background-image: radial-gradient(#000000 1px, transparent 1px); background-size: 12px 12px;">
-        </div>
       </div>
+      <!-- Penutup Kartu Bio Glassmorphism -->
 
-    </div> <!-- Penutup Kartu Bio Glassmorphism -->
     </div>
+    <!-- Penutup Kolom Kanan -->
 
   </section>
-
 
   <!-- SLIDE 3 — EXPERIENCE & SOFTWARE SKILLS -->
   <section class="experience-section" id="background">
