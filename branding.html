@@ -7,7 +7,7 @@
     <title>Portofolio - Fickry Abdi Rabbani</title>
 
     <!-- Tailwind CSS v3 via CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./dist/output.css">
 
     <!-- Google Fonts: Montserrat & Libre Barcode 39 & Pixel Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,17 +23,99 @@
 
 <body>
 
+    <!-- Indikator Navigasi Spasi -->
+    <div class="space-hint">
+        <span class="hint-text">Press</span>
+        <kbd class="key-cap">SPACE</kbd>
+        <span class="hint-text">for next slide</span>
+    </div>
 
-    <!-- HEADER / NAVBAR -->
-    <header id="dashboard-header" class="dashboard-nav">
-        <nav class="p-6 flex justify-between items-center bg-white shadow-sm sticky top-0 z-50">
-            <h1 class="text-2xl font-bold">@FCRYBDIBBI</h1>
-            <div class="space-x-6 text-gray-600"></div>
+    <!-- HEADER / NAVBAR (Persona 5 x Sticker Cutout Style) -->
+    <header id="dashboard-header"
+        class="dashboard-nav sticky top-0 z-50 bg-[#FFFFFF]  transition-transform duration-300">
+        <nav class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex justify-between items-center relative">
+
+            <!-- Brand / Logo -->
+            <a href="https://www.instagram.com/fcrybdibbi/" target="_blank" rel="noopener noreferrer"
+                class="text-lg sm:text-2xl font-black italic tracking-tighter text-[#0d0d0d] hover:text-[#e60012] transition-colors">
+                @FCRYBDIBBI
+            </a>
+
+            <!-- MENU DESKTOP (Trapesium Miring Khas UI Persona 5) -->
+            <div class="hidden md:flex items-center space-x-3">
+                <!-- Active Item -->
+                <a href="index.html#home"
+                    class="group relative inline-block -skew-x-12 bg-[#e60012] text-white border-2 border-white px-4 py-1.5 shadow-[4px_4px_0px_#000000,6px_6px_0px_#ffffff] hover:-translate-y-0.5 transition-all">
+                    <span class="block skew-x-12 font-black italic uppercase text-xs tracking-widest">
+                        Home
+                    </span>
+                </a>
+
+                <!-- Menu Item 2 -->
+                <a href="index.html#about"
+                    class="group relative inline-block -skew-x-12 bg-[#171717] text-white border-2 border-white/80 px-4 py-1.5 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d] hover:border-[#0d0d0d] hover:-translate-y-0.5 transition-all">
+                    <span class="block skew-x-12 font-black italic uppercase text-xs tracking-widest">
+                        About Me
+                    </span>
+                </a>
+
+                <!-- Menu Item 3 -->
+                <a href="index.html#background"
+                    class="group relative inline-block -skew-x-12 bg-[#171717] text-white border-2 border-white/80 px-4 py-1.5 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d] hover:border-[#0d0d0d] hover:-translate-y-0.5 transition-all">
+                    <span class="block skew-x-12 font-black italic uppercase text-xs tracking-widest">
+                        Background Me
+                    </span>
+                </a>
+
+                <!-- Menu Item 4 -->
+                <a href="index.html#project"
+                    class="group relative inline-block -skew-x-12 bg-[#171717] text-white border-2 border-white/80 px-4 py-1.5 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d] hover:border-[#0d0d0d] hover:-translate-y-0.5 transition-all">
+                    <span class="block skew-x-12 font-black italic uppercase text-xs tracking-widest">
+                        Project
+                    </span>
+                </a>
+            </div>
+
+            <!-- MENU MOBILE / BURGER BUTTON -->
+            <details id="mobile-nav-details" class="group md:hidden">
+                <summary
+                    class="list-none cursor-pointer inline-flex items-center justify-center p-2 -skew-x-12 bg-[#e60012] border-2 border-white text-white shadow-[3px_3px_0px_#ffffff] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none transition-all [&::-webkit-details-marker]:hidden">
+                    <!-- Ikon Garis Tiga (Burger) -->
+                    <svg class="w-5 h-5 skew-x-12 block group-open:hidden" fill="none" stroke="currentColor"
+                        stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="square" stroke-linejoin="miter" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <!-- Ikon Silang (Close) -->
+                    <svg class="w-5 h-5 skew-x-12 hidden group-open:block text-white" fill="none" stroke="currentColor"
+                        stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="square" stroke-linejoin="miter" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </summary>
+
+                <!-- Dropdown Menu HP (Menu Cutout Persona 5) -->
+                <div
+                    class="absolute left-0 right-0 top-full bg-[#0d0d0d] border-t-2 border-b-4 border-[#e60012] px-6 py-5 space-y-3 shadow-[0_12px_24px_rgba(0,0,0,0.9)]">
+                    <a href="index.html#home"
+                        class="mobile-nav-link block -skew-x-6 px-4 py-2.5 font-black italic uppercase text-xs tracking-widest bg-[#e60012] text-white border-2 border-white shadow-[4px_4px_0px_#ffffff]">
+                        <span class="block skew-x-6">01 // Home</span>
+                    </a>
+                    <a href="index.html#about"
+                        class="mobile-nav-link block -skew-x-6 px-4 py-2.5 font-black italic uppercase text-xs tracking-widest bg-[#171717] text-white border-2 border-white/80 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d]">
+                        <span class="block skew-x-6">02 // About Me</span>
+                    </a>
+                    <a href="index.html#background"
+                        class="mobile-nav-link block -skew-x-6 px-4 py-2.5 font-black italic uppercase text-xs tracking-widest bg-[#171717] text-white border-2 border-white/80 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d]">
+                        <span class="block skew-x-6">03 // Background Me</span>
+                    </a>
+                    <a href="index.html#project"
+                        class="mobile-nav-link block -skew-x-6 px-4 py-2.5 font-black italic uppercase text-xs tracking-widest bg-[#171717] text-white border-2 border-white/80 shadow-[3px_3px_0px_#e60012] hover:bg-white hover:text-[#0d0d0d]">
+                        <span class="block skew-x-6">04 // Project</span>
+                    </a>
+                </div>
+            </details>
+
         </nav>
-
-
     </header>
-
 
 
 
@@ -1531,8 +1613,6 @@
     <script src="script.js" defer></script>
 
     <!-- Script Navigasi Tombol Spasi -->
-
-    <!-- Script Navigasi Tombol Spasi -->
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             const spaceHintEl = document.querySelector('.space-hint');
@@ -1544,7 +1624,8 @@
             // - Slide 12 (buffer 100) = Index 11 (Slide terakhir)
             // Masukkan indeks slide mana saja di sini secara manual:
             // ============================================================
-            const hiddenHintSlides = [4,];
+            //====== page yang mau di hilangkan 
+            const hiddenHintSlides = [,];
 
             // 1. Fungsi untuk mengecek posisi scroll & toggle visibilitas hint
             function updateSpaceHintVisibility() {
@@ -1693,7 +1774,6 @@
         })();
 
     </script>
-
 </body>
 
 </html>
