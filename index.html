@@ -216,150 +216,142 @@
   </section>
 
 
-  <!-- SLIDE 2 — ABOUT ME (RESPONSIF KHUSUS IPHONE SE & MOBILE) -->
+  <!-- SLIDE 2 — ABOUT ME (TANPA KOTAK) -->
   <section
-    class="about-slide relative w-full min-h-0 lg:min-h-[calc(100vh-88px)] bg-white border-t-2 border-black overflow-x-clip lg:overflow-hidden flex flex-col lg:flex-row items-center justify-between px-4 sm:px-[6vw] py-10 lg:py-16 gap-6 lg:gap-[4vw]"
+    class="about-slide relative w-full min-h-0 lg:min-h-[calc(100vh-88px)] bg-[#f7f8fa] border-t-2 border-black overflow-visible flex items-start justify-center px-4 sm:px-[6vw] py-8 lg:py-12"
     id="about">
 
-    <!-- Dekorasi Blob Abu-abu di Kanan Atas -->
-    <div
-      class="blob-deco absolute top-0 right-0 w-full lg:w-[55%] h-[60%] z-0 pointer-events-none overflow-hidden opacity-60 lg:opacity-100"
-      aria-hidden="true">
-      <span
-        class="absolute block bg-[#e2e2e2] rounded-full -top-[30px] right-[120px] w-[340px] h-[90px] rotate-90"></span>
-      <span class="absolute block bg-[#e2e2e2] rounded-full top-[60px] -right-[40px] w-[300px] h-[90px]"></span>
-      <span class="absolute block bg-[#ececec] rounded-full top-[150px] right-[260px] w-[480px] h-[90px]"></span>
-    </div>
+    <div class="w-full max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
 
-    <!-- Dekorasi Gambar Latar Belakang (Onion) -->
-    <div class="absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none z-0 hidden xl:block opacity-30">
-      <img src="union_4x.webp" alt="Illustration_onion" class="w-96 h-auto" loading="lazy" decoding="async">
-    </div>
+      <!-- KOLOM KIRI: Profil & Info Kontak -->
+      <aside class="lg:col-span-4 flex flex-col items-center text-center">
 
-    <!-- KOLOM KIRI: Ilustrasi Karakter + Tombol CV -->
-    <div class="about-left relative z-10 w-full lg:w-[34%] flex flex-col justify-end bg-[#c2c2c2] border-4 rounded-lg">
-
-      <!-- Bungkus Ilustrasi Karakter -->
-      <div
-        class="about-illustration-wrap relative w-full flex justify-center bg-[#c2c2c2] rounded-t-2xl shadow-xl pt-4 px-4">
-        <img src="about_character.webp" alt="Ilustrasi Fickry Abdi Rabbani" id="aboutImg"
-          class="max-w-full h-auto max-h-[35vh] lg:max-h-[62vh] object-contain" loading="lazy" decoding="async"
-          width="1191" height="1440">
-      </div>
-
-      <!-- Tombol View CV -->
-      <a href="cv/Cv ATS.pdf" target="_blank" rel="noopener noreferrer" id="viewCvBtn"
-        class="view-cv-btn block mx-auto mt-4 mb-4 px-5 py-2.5 bg-[#e6e6e6] hover:bg-[#d3d3d3] text-[#111] font-bold text-xs sm:text-[15px] rounded-lg tracking-wide shadow-md transition-all duration-200 hover:-translate-y-0.5 text-center w-fit">
-        View Cv
-      </a>
-    </div>
-
-    <!-- KOLOM KANAN: Judul + Kartu Bio -->
-    <div class="about-right relative z-10 w-full lg:flex-1 flex flex-col justify-center min-w-0">
-
-      <!-- Judul Section -->
-      <div class="mb-3 lg:mb-4">
-        <h2 class="text-2xl sm:text-4xl font-black uppercase tracking-tight">About Me</h2>
-        <p class="text-xs sm:text-sm font-semibold text-neutral-600 tracking-wider">Graphic Designer</p>
-      </div>
-
-      <!-- Kartu Bio Glassmorphism (Lebih Ringkas & Aman di Layar HP) -->
-      <div data-animate="slide-right"
-        class="about-card relative w-full min-w-0 bg-gradient-to-b from-white/85 to-[#f2f2f2]/85 sm:from-white/50 sm:to-[#f2f2f2]/50 backdrop-blur-md border border-black/20 rounded-[18px] p-3.5 sm:p-9 overflow-visible shadow-[0_15px_35px_rgba(0,0,0,0.08)] flex flex-col justify-between">
-
-        <!-- Pembungkus Utama Bagian Bio & Skill Grid -->
-        <div class="relative z-10 w-full min-w-0 lg:max-w-[73%]">
-
-          <!-- Teks Deskripsi Bio -->
-          <p
-            class="about-card-text font-sans text-[11px] sm:text-[15px] leading-snug sm:leading-relaxed text-black mb-3 sm:mb-4 break-words">
-            Saya memiliki ketertarikan di bidang jasa dan pelayanan, di toko cat delucent dulu saya sebagai pekerja
-            freelance dari jam 12:00-20:00 dengan mengurus pelayanan, sortir cat perkilo, dan pencatatan penjualan.
-            Selain itu saya memiliki ketertarikan dengan brainstorming produk, dan frontend dasar
-          </p>
-
-          <!-- WRAPPER GRID -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-2 sm:gap-y-3 min-w-0">
-
-            <!-- ==================== HARD SKILLS ==================== -->
-            <div class="space-y-1.5 sm:space-y-2 min-w-0">
-              <h4 class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-neutral-500">
-                Hard Skills
-              </h4>
-
-              <!-- 1. Desain Grafis -->
-              <div class="space-y-0.5 min-w-0">
-                <div
-                  class="flex justify-between items-center gap-2 text-[11px] sm:text-xs font-semibold text-neutral-900">
-                  <span class="truncate">Desain Grafis</span>
-                  <span class="font-mono text-[9px] sm:text-[10px] text-neutral-600 shrink-0">90%</span>
-                </div>
-                <div
-                  class="w-full bg-neutral-200 h-2 rounded-full overflow-hidden p-0.5 border border-neutral-300 shadow-inner">
-                  <div class="bg-black h-full rounded-full transition-all duration-700 ease-out" style="width: 90%;">
-                  </div>
-                </div>
-              </div>
-
-              <!-- 2. Fotografi -->
-              <div class="space-y-0.5 min-w-0">
-                <div
-                  class="flex justify-between items-center gap-2 text-[11px] sm:text-xs font-semibold text-neutral-900">
-                  <span class="truncate">Fotografi</span>
-                  <span class="font-mono text-[9px] sm:text-[10px] text-neutral-600 shrink-0">50%</span>
-                </div>
-                <div
-                  class="w-full bg-neutral-200 h-2 rounded-full overflow-hidden p-0.5 border border-neutral-300 shadow-inner">
-                  <div class="bg-black h-full rounded-full transition-all duration-700 ease-out" style="width: 50%;">
-                  </div>
-                </div>
-              </div>
-
-              <!-- 3. Videografi -->
-              <div class="space-y-0.5 min-w-0">
-                <div
-                  class="flex justify-between items-center gap-2 text-[11px] sm:text-xs font-semibold text-neutral-900">
-                  <span class="truncate">Videografi</span>
-                  <span class="font-mono text-[9px] sm:text-[10px] text-neutral-600 shrink-0">50%</span>
-                </div>
-                <div
-                  class="w-full bg-neutral-200 h-2 rounded-full overflow-hidden p-0.5 border border-neutral-300 shadow-inner">
-                  <div class="bg-black h-full rounded-full transition-all duration-700 ease-out" style="width: 50%;">
-                  </div>
-                </div>
-              </div>
-
-              <!-- 4. Front-End / Godot -->
-              <div class="space-y-0.5 min-w-0">
-                <div
-                  class="flex justify-between items-center gap-2 text-[11px] sm:text-xs font-semibold text-neutral-900">
-                  <span class="truncate">Front-End / Godot</span>
-                  <span class="font-mono text-[9px] sm:text-[10px] text-neutral-600 shrink-0">40%</span>
-                </div>
-                <div
-                  class="w-full bg-neutral-200 h-2 rounded-full overflow-hidden p-0.5 border border-neutral-300 shadow-inner">
-                  <div class="bg-black h-full rounded-full transition-all duration-700 ease-out" style="width: 40%;">
-                  </div>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <!-- Aksen Panel Kanan (Desktop Only) -->
+        <!-- Foto / Ilustrasi Karakter -->
         <div
-          class="hidden lg:block absolute top-0 right-0 bottom-0 w-[25%] border-l border-neutral-200/80 overflow-hidden z-0 rounded-r-[18px]"
-          style="background-color: #f3f4f6;">
-          <div class="w-full h-full opacity-20"
-            style="background-image: radial-gradient(#000000 1px, transparent 1px); background-size: 12px 12px;">
-          </div>
+          class="w-36 h-40 sm:w-40 sm:h-44 rounded-2xl overflow-hidden bg-[#e5e7eb] border border-slate-200 shadow-sm mb-4">
+          <img src="about_character.jpeg" alt="Ilustrasi Fickry Abdi Rabbani" id="aboutImg"
+            class="w-full h-full object-cover object-top" loading="lazy" decoding="async" width="1191" height="1440">
         </div>
+
+        <!-- Nama & Role -->
+        <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">
+          Fickry Abdi Rabbani
+        </h3>
+        <p class="text-xs sm:text-sm font-medium text-slate-500 mt-1">
+          Graphic Designer
+        </p>
+
+
+        <!-- Tombol View / Download CV -->
+        <a href="cv/Cv ATS.pdf" target="_blank" rel="noopener noreferrer" id="viewCvBtn"
+          class="view-cv-btn mt-5 inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full text-white font-semibold text-xs sm:text-sm bg-gradient-to-r from-[#f59e0b] to-[#ef4444] hover:brightness-105 shadow-[0_8px_20px_rgba(239,68,68,0.28)] transition-all duration-200 hover:-translate-y-0.5">
+          <span>View CV (ATS)</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </aside>
+
+      <!-- KOLOM KANAN: About Me & Grid "What I Do!" -->
+      <div data-animate="slide-right" class="lg:col-span-8 lg:pt-2">
+
+        <!-- Judul Section + Garis Aksen -->
+        <div class="flex items-center gap-4 mb-4">
+          <h2 class="text-2xl sm:text-4xl font-black uppercase tracking-tight text-slate-900 shrink-0">
+            About Me
+          </h2>
+          <span class="h-[2px] w-32 sm:w-48 rounded-full bg-gradient-to-r from-[#f59e0b] to-[#ef4444]"></span>
+        </div>
+
+        <!-- Deskripsi Bio -->
+        <div class="space-y-2.5 text-xs sm:text-[15px] leading-relaxed text-slate-700 mb-6">
+          <p class="text-black">
+            Saya memiliki ketertarikan di bidang jasa dan pelayanan; di Toko Cat Delucent dulu saya bekerja freelance
+            dari jam 12:00–20:00 dengan mengurus pelayanan, sortir cat perkilo, dan pencatatan penjualan. Selain itu
+            saya senang melakukan brainstorming produk, perancangan identitas visual, serta pengembangan front-end
+            dasar.
+          </p>
+        </div>
+
+        <!-- Subjudul Grid -->
+        <h3 class="text-lg sm:text-2xl font-extrabold text-slate-900 mb-3.5">
+          What I do!
+        </h3>
+
+        <!-- Grid 4 Kartu Keahlian / Fokus -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+
+          <!-- Item 1 -->
+          <div class="rounded-2xl p-4 bg-[#fdf4e7]/80 border border-amber-200/60">
+            <div class="flex items-center gap-2.5 mb-1.5">
+              <span
+                class="w-7 h-7 rounded-lg bg-white text-amber-600 font-bold text-xs flex items-center justify-center shadow-xs shrink-0">
+                01
+              </span>
+              <h4 class="text-sm sm:text-base font-bold text-slate-900">
+                Graphic &amp; Brand Design
+              </h4>
+            </div>
+            <p class="text-xs sm:text-[13px] leading-relaxed text-slate-600">
+              Merancang logo, identitas visual, tata letak konten media sosial, serta presentasi mockup produk yang
+              rapi dan konsisten.
+            </p>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="rounded-2xl p-4 bg-[#f3f4f6] border border-slate-200/70">
+            <div class="flex items-center gap-2.5 mb-1.5">
+              <span
+                class="w-7 h-7 rounded-lg bg-white text-slate-800 font-bold text-xs flex items-center justify-center shadow-xs shrink-0">
+                02
+              </span>
+              <h4 class="text-sm sm:text-base font-bold text-slate-900">
+                Service &amp; Product Ops
+              </h4>
+            </div>
+            <p class="text-xs sm:text-[13px] leading-relaxed text-slate-600">
+              Berpengalaman dalam pelayanan pelanggan, penyortiran dan penimbangan produk, pencatatan transaksi,
+              serta brainstorming konsep produk.
+            </p>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="rounded-2xl p-4 bg-[#f3f4f6] border border-slate-200/70">
+            <div class="flex items-center gap-2.5 mb-1.5">
+              <span
+                class="w-7 h-7 rounded-lg bg-white text-slate-800 font-bold text-xs flex items-center justify-center shadow-xs shrink-0">
+                03
+              </span>
+              <h4 class="text-sm sm:text-base font-bold text-slate-900">
+                Asset Game &amp; Godot
+              </h4>
+            </div>
+            <p class="text-xs sm:text-[13px] leading-relaxed text-slate-600">
+              Membuat visual art asset untuk Game yang bisa di demo, download, dan berfungsi di Game engine .
+            </p>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="rounded-2xl p-4 bg-[#fdf4e7]/80 border border-amber-200/60">
+            <div class="flex items-center gap-2.5 mb-1.5">
+              <span
+                class="w-7 h-7 rounded-lg bg-white text-rose-600 font-bold text-xs flex items-center justify-center shadow-xs shrink-0">
+                04
+              </span>
+              <h4 class="text-sm sm:text-base font-bold text-slate-900">
+                Front-End &amp; Game Demo
+              </h4>
+            </div>
+            <p class="text-xs sm:text-[13px] leading-relaxed text-slate-600">
+              Membangun halaman web portofolio sederhana dengan Html, css, tailwind, Next.Js (CLI), dan keahlian git
+              sederhana seperti, commit, push,
+              repository.
+            </p>
+          </div>
+
+        </div>
+
       </div>
 
     </div>
-    <!-- Penutup Kolom Kanan -->
-
   </section>
 
   <!-- SLIDE 3 — EXPERIENCE & SOFTWARE SKILLS -->
@@ -388,7 +380,7 @@
             <div class="exp-item org-item">
               <h3>POLITEKNIK BINA MADANI</h3>
               <p class="company text-xs sm:text-[13px]">Program Studi Desain Media</p>
-              <span class="date">(2022 - 2026)</span>
+              <span class="date">(2025 - 2026)</span>
             </div>
           </div>
         </div>
@@ -543,6 +535,18 @@
                 <img src="https://brandlogos.sgp1.digitaloceanspaces.com/svg/arcticons/ibispaint-x.svg"
                   alt="ibis Paint X" loading="lazy" decoding="async" class="w-7 h-7 sm:w-8 sm:h-8 object-contain">
               </div>
+              <div class="skill-card" data-tooltip="Git">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"
+                  loading="lazy" decoding="async" class="w-7 h-7 sm:w-8 sm:h-8 object-contain">
+              </div>
+              <div class="skill-card" data-tooltip="GitHub">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"
+                  loading="lazy" decoding="async" class="w-7 h-7 sm:w-8 sm:h-8 object-contain">
+              </div>
+              <div class="skill-card" data-tooltip="XAMPP">
+                <img src="https://static.cdnlogo.com/logos/x/32/xampp.svg" alt="XAMPP" loading="lazy" decoding="async"
+                  class="w-7 h-7 sm:w-8 sm:h-8 object-contain">
+              </div>
             </div>
           </div>
 
@@ -688,11 +692,7 @@
               01
             </span>
           </div>
-
-
         </article>
-
-
 
         <!-- ================= CARD 02 ================= -->
         <article class="group relative pt-4 px-2">
@@ -774,315 +774,309 @@
             <span
               class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white border-2 border-[#111111] text-[10px] font-black text-[#111111] shadow">02</span>
           </div>
-      </div>
-      </article>
 
-      <!-- ================= CARD 03 ================= -->
+        </article>
 
-      <article class="group relative pt-4 px-2">
-        <a href="poster.html" class="block">
-          <div class="absolute inset-x-3 top-5 bottom-1 rotate-2 bg-[#d6d3cb]
+        <!-- ================= CARD 03 ================= -->
+        <article class="group relative pt-4 px-2">
+          <a href="poster.html" class="block">
+            <div class="absolute inset-x-3 top-5 bottom-1 rotate-2 bg-[#d6d3cb]
              border border-zinc-500 shadow-lg transition duration-300 group-hover:rotate-5">
-          </div>
-          <div
-            class="relative -rotate-1 bg-[#f2efe9] border-2 border-[#111111] 
-            p-3 shadow-[0_14px_30px_rgba(0,0,0,0.65)] transition duration-300 group-hover:rotate-0 group-hover:-translate-y-1">
-            <div class="flex items-center justify-between mb-1">
-              <span
-                class="inline-flex items-center gap-1 bg-[#d93829] text-white px-2 py-0.5 text-[9px] font-black uppercase tracking-wider">●
-                PROJECT 03</span>
-              <span class="font-mono text-[10px] font-black text-[#111111]">Cv Dambiro</span>
             </div>
-            <h3
-              class="text-3xl sm:text-4xl font-black uppercase tracking-tighter text-[#111111] leading-[0.88] select-none"
-              style="font-family: 'Impact', 'Arial Black', sans-serif;">
-              KONTEN POSTER
-            </h3>
             <div
-              class="flex justify-between text-[8px] font-black uppercase tracking-widest text-zinc-700 mt-0.5 mb-1.5">
-              <span>DESAIN MEDIA</span>
-              <span>TRAVEL // BUS</span>
-            </div>
-            <div class="relative aspect-[4/3] w-full border-2 border-[#111111] bg-zinc-800 overflow-visible">
-              <img src="poster/poster_01.webp" alt="Project 04" loading="lazy" onclick="openZoom(this)"
-                class="h-full w-full object-cover cursor-pointer" />
-              <span class="pointer-events-none absolute -top-3 -left-3 -rotate-12 
+              class="relative -rotate-1 bg-[#f2efe9] border-2 border-[#111111] 
+            p-3 shadow-[0_14px_30px_rgba(0,0,0,0.65)] transition duration-300 group-hover:rotate-0 group-hover:-translate-y-1">
+              <div class="flex items-center justify-between mb-1">
+                <span
+                  class="inline-flex items-center gap-1 bg-[#d93829] text-white px-2 py-0.5 text-[9px] font-black uppercase tracking-wider">●
+                  PROJECT 03</span>
+                <span class="font-mono text-[10px] font-black text-[#111111]">Cv Dambiro</span>
+              </div>
+              <h3
+                class="text-3xl sm:text-4xl font-black uppercase tracking-tighter text-[#111111] leading-[0.88] select-none"
+                style="font-family: 'Impact', 'Arial Black', sans-serif;">
+                KONTEN POSTER
+              </h3>
+              <div
+                class="flex justify-between text-[8px] font-black uppercase tracking-widest text-zinc-700 mt-0.5 mb-1.5">
+                <span>DESAIN MEDIA</span>
+                <span>TRAVEL // BUS</span>
+              </div>
+              <div class="relative aspect-[4/3] w-full border-2 border-[#111111] bg-zinc-800 overflow-visible">
+                <img src="poster/poster_01.webp" alt="Project 04" loading="lazy" onclick="openZoom(this)"
+                  class="h-full w-full object-cover cursor-pointer" />
+                <span class="pointer-events-none absolute -top-3 -left-3 -rotate-12 
                 bg-[#161618] text-white border-2 border-white px-2.5 py-0.5 text-[10px] font-black 
                 uppercase tracking-wider shadow-md">INTERNSHIP!</span>
-              <div class="pointer-events-none absolute bottom-6 -left-3 -rotate-2 bg-white p-1 rounded-md shadow-md">
-                <span
-                  class="block bg-[#111111] text-[#f43f5e] px-2 py-0.5 text-[11px] font-black leading-none rounded">poster*<br>promosi</span>
-              </div>
-              <div class="pointer-events-none absolute top-3 -right-3 rotate-3 w-20">
-                <div class="text-[7px] font-black text-[#38bdf8] leading-none mb-0.5">@wbshuttle</div>
-                <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram"
-                  loading="lazy" class="w-6 h-6 object-contain">
-              </div>
-            </div>
-        </a>
-        <div class="relative z-20 -mt-5 flex items-end justify-between px-1">
-          <a href="poster.html"
-            class="inline-block rotate-1 bg-white p-1 rounded-xl shadow-[0_6px_14px_rgba(0,0,0,0.45)] group-hover:scale-105 transition">
-            <span
-              class="block bg-[#161618] text-[#38bdf8] px-3 py-1 rounded-lg text-sm font-black tracking-tight leading-none">
-              <span class="block text-[9px] text-white font-serif italic font-normal">Graphic Design</span>
-              lihat project ↗
-            </span>
-          </a>
-          <span class="inline-flex h-9 w-9 items-center justify-center rounded-full 
-                bg-white border-2 border-[#111111] text-[10px] font-black text-[#111111] shadow">03</span>
-        </div>
-
-      </article>
-
-      <!-- ================= CARD 04 ================= -->
-      <article class="group relative pt-4 px-2">
-        <a href="ibispaint.html" class="block">
-          <div class="absolute inset-x-3 top-5 bottom-1 rotate-2 bg-[#d6d3cb] border 
-            border-zinc-500 shadow-lg transition duration-300 group-hover:rotate-5">
-          </div>
-          <div
-            class="relative -rotate-1 bg-[#f2efe9] border-2 border-[#111111] 
-            p-3 shadow-[0_14px_30px_rgba(0,0,0,0.65)] transition duration-300 group-hover:rotate-0 group-hover:-translate-y-1">
-            <div class="flex items-center justify-between mb-1">
-              <span class="inline-flex items-center gap-1 bg-[#d93829] text-white px-2 py-0.5 
-                text-[9px] font-black uppercase tracking-wider">●
-                PROJECT 04</span>
-              <span class="font-mono text-[10px] font-black text-[#111111]">ART</span>
-            </div>
-            <h3
-              class="text-3xl sm:text-4xl font-black uppercase tracking-tighter text-[#111111] leading-[0.88] select-none"
-              style="font-family: 'Impact', 'Arial Black', sans-serif;">
-              IBIS PAINT X
-            </h3>
-            <div
-              class="flex justify-between text-[8px] font-black uppercase tracking-widest text-zinc-700 mt-0.5 mb-1.5">
-              <span>Ilustrasi</span>
-              <span>Digital Art</span>
-            </div>
-            <div class="relative aspect-[4/3] w-full border-2 border-[#111111] bg-zinc-800 overflow-visible">
-              <img src="gallery/ttb/page_16.webp" alt="Project 04" loading="lazy" onclick="openZoom(this)"
-                class="h-full w-full object-cover cursor-pointer" />
-              <span class="pointer-events-none absolute -top-3 -left-3 -rotate-12 bg-[#161618] text-white border-2 
-                border-white px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider shadow-md">Personal
-                Concept</span>
-              <div class="pointer-events-none absolute bottom-6 -left-3 -rotate-2 bg-white p-1 rounded-md shadow-md">
-                <span class="block bg-[#111111] text-[#f43f5e] px-2 py-0.5 text-[11px] 
-                  font-black leading-none rounded">Art<br>Coloring</span>
-              </div>
-              <div
-                class="pointer-events-none absolute top-3 -right-3 rotate-3 w-20 bg-[#161618] border-2 border-white p-1 shadow-lg">
-                <div class="text-[7px] font-black text-[#38bdf8] leading-none mb-0.5">Ibis Paint X</div>
-                <img src="gallery/ttb/page_17.webp" alt="" class="h-10 w-full object-cover" />
-              </div>
-            </div>
-        </a>
-        <div class="relative z-20 -mt-5 flex items-end justify-between px-1">
-          <a href="ibispaint.html"
-            class="inline-block rotate-1 bg-white p-1 rounded-xl shadow-[0_6px_14px_rgba(0,0,0,0.45)] group-hover:scale-105 transition">
-            <span
-              class="block bg-[#161618] text-[#38bdf8] px-3 py-1 rounded-lg text-sm font-black tracking-tight leading-none">
-              <span class="block text-[9px] text-white font-serif italic font-normal">Graphic Design</span>
-              lihat project ↗
-            </span>
-          </a>
-          <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white 
-                border-2 border-[#111111] text-[10px] font-black text-[#111111] shadow">04</span>
-        </div>
-
-      </article>
-
-
-      <!-- ================= CARD 05 ================= -->
-      <!-- ================= CARD 05 ================= -->
-      <article class="group relative pt-4 px-2">
-        <a href="logo.html" class="block">
-          <div class="absolute inset-x-3 top-5 bottom-1 rotate-2 bg-[#d6d3cb] border 
-            border-zinc-500 shadow-lg transition duration-300 group-hover:rotate-5">
-          </div>
-          <div
-            class="relative -rotate-1 bg-[#f2efe9] border-2 border-[#111111] 
-            p-3 shadow-[0_14px_30px_rgba(0,0,0,0.65)] transition duration-300 group-hover:rotate-0 group-hover:-translate-y-1">
-            <div class="flex items-center justify-between mb-1">
-              <span class="inline-flex items-center gap-1 bg-[#d93829] text-white px-2 py-0.5 
-                text-[9px] font-black uppercase tracking-wider">●
-                PROJECT 05</span>
-              <span class="font-mono text-[10px] font-black text-[#111111]">LOGO</span>
-            </div>
-            <h3
-              class="text-3xl sm:text-4xl font-black uppercase tracking-tighter text-[#111111] leading-[0.88] select-none"
-              style="font-family: 'Impact', 'Arial Black', sans-serif;">
-              LOGO DESIGN
-            </h3>
-            <div
-              class="flex justify-between text-[8px] font-black uppercase tracking-widest text-zinc-700 mt-0.5 mb-1.5">
-              <span>Brand Mark</span>
-              <span>Identity &amp; Mockup</span>
-            </div>
-            <div class="relative aspect-[4/3] w-full border-2 border-[#111111] bg-zinc-800 overflow-visible">
-              <img src="logo/bone.webp" alt="Project 05 Logo Design" loading="lazy" onclick="openZoom(this)"
-                class="h-full w-full object-cover cursor-pointer" />
-              <span class="pointer-events-none absolute -top-3 -left-3 -rotate-12 bg-[#161618] text-white border-2 
-                border-white px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider shadow-md">B-ONE
-                Mark</span>
-              <div class="pointer-events-none absolute bottom-6 -left-3 -rotate-2 bg-white p-1 rounded-md shadow-md">
-                <span class="block bg-[#111111] text-[#f43f5e] px-2 py-0.5 text-[11px] 
-                  font-black leading-none rounded">Monogram<br>System</span>
-              </div>
-              <div
-                class="pointer-events-none absolute top-3 -right-3 rotate-3 w-20 bg-[#161618] border-2 border-white p-1 shadow-lg">
-                <div class="text-[7px] font-black text-[#38bdf8] leading-none mb-0.5">B-ONE</div>
-                <img src="logo/bone.webp" alt="B-ONE Logo Preview" class="h-10 w-full object-cover" />
-              </div>
-            </div>
-          </div>
-        </a>
-        <div class="relative z-20 -mt-5 flex items-end justify-between px-1">
-          <a href="logo.html"
-            class="inline-block rotate-1 bg-white p-1 rounded-xl shadow-[0_6px_14px_rgba(0,0,0,0.45)] group-hover:scale-105 transition">
-            <span
-              class="block bg-[#161618] text-[#38bdf8] px-3 py-1 rounded-lg text-sm font-black tracking-tight leading-none">
-              <span class="block text-[9px] text-white font-serif italic font-normal">Brand Identity</span>
-              lihat project ↗
-            </span>
-          </a>
-          <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white 
-                border-2 border-[#111111] text-[10px] font-black text-[#111111] shadow">05</span>
-        </div>
-
-      </article>
-
-
-
-
-
-
-
-
-
-
-
-
-      <!-- ================= CARD terakhir ================= -->
-      <article class="group relative pt-4 px-2">
-        <a href="fotografi.html" class="block">
-          <div class="absolute inset-x-3 top-5 bottom-1 -rotate-3 bg-[#d6d3cb] border border-zinc-500
-             shadow-lg transition duration-300 group-hover:rotate-6">
-          </div>
-
-
-
-          <div
-            class="relative rotate-1 bg-[#f2efe9] border-2 border-[#111111] 
-            p-3 shadow-[0_14px_30px_rgba(0,0,0,0.65)] transition duration-300 group-hover:rotate-0 group-hover:-translate-y-1">
-            <div class="flex items-center justify-between mb-1 ">
-              <span class="inline-flex items-center gap-1 bg-[#d93829] 
-                text-white px-2 py-0.5 text-[9px] font-black uppercase tracking-wider">●
-                project 5</span>
-              <span class="font-mono text-[10px] font-black text-[#111111]">Gallery</span>
-            </div>
-            <h3
-              class="text-3xl sm:text-4xl font-black uppercase tracking-tighter text-[#111111] leading-[0.88] select-none"
-              style="font-family: 'Impact', 'Arial Black', sans-serif;">
-              FOTOGRAFI
-            </h3>
-            <div
-              class="flex justify-between text-[8px] font-black uppercase tracking-widest text-zinc-700 mt-0.5 mb-1.5"
-              skew-x-6>
-              <span>HANDPHONE</span>
-              <span>foto</span>
-            </div>
-
-
-            <div class="relative aspect-[4/3] w-full border-2 border-[#111111] bg-[#8b6be8] overflow-visible">
-              <img src="gallery/ttb/page_01.webp" alt="project 12" loading="lazy" onclick="openZoom(this)"
-                class="h-full w-full object-cover cursor-pointer" />
-              <span
-                class="pointer-events-none absolute -top-3 -left-3 -rotate-12 bg-[#161618] 
-                text-white border-2 border-white px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider shadow-md">PLAYABLE!</span>
-              <div class="pointer-events-none absolute bottom-6 -left-3 -rotate-3 bg-white p-1 rounded-md shadow-md">
-                <span class="block bg-[#111111] 
-                  text-[#c084fc] px-2 py-0.5 text-[11px] font-black leading-none rounded">foto*<br>street</span>
-              </div>
-              <div
-                class="pointer-events-none absolute top-3 -right-3 rotate-3 w-20 bg-[#161618] border-2 border-white p-1 shadow-lg">
-                <div class="text-[7px] font-black text-[#c084fc] leading-none mb-0.5">DECK</div>
-                <img src="gallery/foto_05.webp" alt="" class="h-10 w-full object-cover" />
-              </div>
-
-              <div class="pointer-events-none absolute top-3 -left-3 rotate-3 w-20 z-20">
-                <!-- Jepitan kertas di bagian atas -->
-                <div class="relative mx-auto -mb-1.5 z-30 w-5 h-3.5 rounded-t-sm
-                  border-2 border-[#111111] bg-gradient-to-b from-zinc-200 to-zinc-400 shadow-sm">
+                <div class="pointer-events-none absolute bottom-6 -left-3 -rotate-2 bg-white p-1 rounded-md shadow-md">
                   <span
-                    class="block mx-auto mt-0.5 w-2.5 h-1.5 rounded-t-xs border border-[#111111] bg-[#161618]"></span>
+                    class="block bg-[#111111] text-[#f43f5e] px-2 py-0.5 text-[11px] font-black leading-none rounded">poster*<br>promosi</span>
                 </div>
-
-                <!-- Kartu foto but -->
-                <div class="relative bg-[#f4f1ea] border-2 border-white p-1 pb-2 shadow-[0_8px_16px_rgba(0,0,0,0.75)]">
-                  <div class="flex items-center justify-between text-[7px] font-black leading-none mb-1 px-0.5">
-                    <span class="text-[#7e22ce]">Foto</span>
-                    <span class="font-mono text-[6px] text-zinc-500">05</span>
-                  </div>
-                  <img src="gallery/foto_05.webp" alt="" class="h-10 w-full object-cover border border-[#111111]" />
-                  <!-- Strip bawah ala foto but / kontak sheet -->
-                  <div class="mt-1 flex items-center justify-between px-0.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-[#111111]"></span>
-                    <span class="font-mono text-[6px] tracking-widest text-zinc-700">BUT//05</span>
-                    <span class="w-1.5 h-1.5 rounded-full bg-[#111111]"></span>
-                  </div>
+                <div class="pointer-events-none absolute top-3 -right-3 rotate-3 w-20">
+                  <div class="text-[7px] font-black text-[#38bdf8] leading-none mb-0.5">@wbshuttle</div>
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram"
+                    loading="lazy" class="w-6 h-6 object-contain">
                 </div>
               </div>
+          </a>
+          <div class="relative z-20 -mt-5 flex items-end justify-between px-1">
+            <a href="poster.html"
+              class="inline-block rotate-1 bg-white p-1 rounded-xl shadow-[0_6px_14px_rgba(0,0,0,0.45)] group-hover:scale-105 transition">
+              <span
+                class="block bg-[#161618] text-[#38bdf8] px-3 py-1 rounded-lg text-sm font-black tracking-tight leading-none">
+                <span class="block text-[9px] text-white font-serif italic font-normal">Graphic Design</span>
+                lihat project ↗
+              </span>
+            </a>
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-full 
+                bg-white border-2 border-[#111111] text-[10px] font-black text-[#111111] shadow">03</span>
+          </div>
 
-              <div class="absolute bottom-0 right-2 w-44 h-24 -rotate-2 bg-[#f2efe9] border-2 
+        </article>
+
+        <!-- ================= CARD 04 ================= -->
+        <article class="group relative pt-4 px-2">
+          <a href="ibispaint.html" class="block">
+            <div class="absolute inset-x-3 top-5 bottom-1 rotate-2 bg-[#d6d3cb] border 
+            border-zinc-500 shadow-lg transition duration-300 group-hover:rotate-5">
+            </div>
+            <div
+              class="relative -rotate-1 bg-[#f2efe9] border-2 border-[#111111] 
+            p-3 shadow-[0_14px_30px_rgba(0,0,0,0.65)] transition duration-300 group-hover:rotate-0 group-hover:-translate-y-1">
+              <div class="flex items-center justify-between mb-1">
+                <span class="inline-flex items-center gap-1 bg-[#d93829] text-white px-2 py-0.5 
+                text-[9px] font-black uppercase tracking-wider">●
+                  PROJECT 04</span>
+                <span class="font-mono text-[10px] font-black text-[#111111]">ART</span>
+              </div>
+              <h3
+                class="text-3xl sm:text-4xl font-black uppercase tracking-tighter text-[#111111] leading-[0.88] select-none"
+                style="font-family: 'Impact', 'Arial Black', sans-serif;">
+                IBIS PAINT X
+              </h3>
+              <div
+                class="flex justify-between text-[8px] font-black uppercase tracking-widest text-zinc-700 mt-0.5 mb-1.5">
+                <span>Ilustrasi</span>
+                <span>Digital Art</span>
+              </div>
+              <div class="relative aspect-[4/3] w-full border-2 border-[#111111] bg-zinc-800 overflow-visible">
+                <img src="gallery/ttb/page_16.webp" alt="Project 04" loading="lazy" onclick="openZoom(this)"
+                  class="h-full w-full object-cover cursor-pointer" />
+                <span class="pointer-events-none absolute -top-3 -left-3 -rotate-12 bg-[#161618] text-white border-2 
+                border-white px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider shadow-md">Personal
+                  Concept</span>
+                <div class="pointer-events-none absolute bottom-6 -left-3 -rotate-2 bg-white p-1 rounded-md shadow-md">
+                  <span class="block bg-[#111111] text-[#f43f5e] px-2 py-0.5 text-[11px] 
+                  font-black leading-none rounded">Art<br>Coloring</span>
+                </div>
+                <div
+                  class="pointer-events-none absolute top-3 -right-3 rotate-3 w-20 bg-[#161618] border-2 border-white p-1 shadow-lg">
+                  <div class="text-[7px] font-black text-[#38bdf8] leading-none mb-0.5">Ibis Paint X</div>
+                  <img src="gallery/ttb/page_17.webp" alt="" class="h-10 w-full object-cover" />
+                </div>
+              </div>
+          </a>
+          <div class="relative z-20 -mt-5 flex items-end justify-between px-1">
+            <a href="ibispaint.html"
+              class="inline-block rotate-1 bg-white p-1 rounded-xl shadow-[0_6px_14px_rgba(0,0,0,0.45)] group-hover:scale-105 transition">
+              <span
+                class="block bg-[#161618] text-[#38bdf8] px-3 py-1 rounded-lg text-sm font-black tracking-tight leading-none">
+                <span class="block text-[9px] text-white font-serif italic font-normal">Graphic Design</span>
+                lihat project ↗
+              </span>
+            </a>
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white 
+                border-2 border-[#111111] text-[10px] font-black text-[#111111] shadow">04</span>
+          </div>
+
+        </article>
+
+        <!-- ================= CARD 05 ================= -->
+        <article class="group relative pt-4 px-2">
+          <a href="logo.html" class="block">
+            <div class="absolute inset-x-3 top-5 bottom-1 rotate-2 bg-[#d6d3cb] border 
+            border-zinc-500 shadow-lg transition duration-300 group-hover:rotate-5">
+            </div>
+            <div
+              class="relative -rotate-1 bg-[#f2efe9] border-2 border-[#111111] 
+            p-3 shadow-[0_14px_30px_rgba(0,0,0,0.65)] transition duration-300 group-hover:rotate-0 group-hover:-translate-y-1">
+              <div class="flex items-center justify-between mb-1">
+                <span class="inline-flex items-center gap-1 bg-[#d93829] text-white px-2 py-0.5 
+                text-[9px] font-black uppercase tracking-wider">●
+                  PROJECT 05</span>
+                <span class="font-mono text-[10px] font-black text-[#111111]">LOGO</span>
+              </div>
+              <h3
+                class="text-3xl sm:text-4xl font-black uppercase tracking-tighter text-[#111111] leading-[0.88] select-none"
+                style="font-family: 'Impact', 'Arial Black', sans-serif;">
+                LOGO DESIGN
+              </h3>
+              <div
+                class="flex justify-between text-[8px] font-black uppercase tracking-widest text-zinc-700 mt-0.5 mb-1.5">
+                <span>Brand Mark</span>
+                <span>Identity &amp; Mockup</span>
+              </div>
+              <div class="relative aspect-[4/3] w-full border-2 border-[#111111] bg-zinc-800 overflow-visible">
+                <img src="logo/bone.webp" alt="Project 05 Logo Design" loading="lazy" onclick="openZoom(this)"
+                  class="h-full w-full object-cover cursor-pointer" />
+                <span class="pointer-events-none absolute -top-3 -left-3 -rotate-12 bg-[#161618] text-white border-2 
+                border-white px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider shadow-md">B-ONE
+                  Mark</span>
+                <div class="pointer-events-none absolute bottom-6 -left-3 -rotate-2 bg-white p-1 rounded-md shadow-md">
+                  <span class="block bg-[#111111] text-[#f43f5e] px-2 py-0.5 text-[11px] 
+                  font-black leading-none rounded">Monogram<br>System</span>
+                </div>
+                <div
+                  class="pointer-events-none absolute top-3 -right-3 rotate-3 w-20 bg-[#161618] border-2 border-white p-1 shadow-lg">
+                  <div class="text-[7px] font-black text-[#38bdf8] leading-none mb-0.5">B-ONE</div>
+                  <img src="logo/bone.webp" alt="B-ONE Logo Preview" class="h-10 w-full object-cover" />
+                </div>
+              </div>
+            </div>
+          </a>
+          <div class="relative z-20 -mt-5 flex items-end justify-between px-1">
+            <a href="logo.html"
+              class="inline-block rotate-1 bg-white p-1 rounded-xl shadow-[0_6px_14px_rgba(0,0,0,0.45)] group-hover:scale-105 transition">
+              <span
+                class="block bg-[#161618] text-[#38bdf8] px-3 py-1 rounded-lg text-sm font-black tracking-tight leading-none">
+                <span class="block text-[9px] text-white font-serif italic font-normal">Brand Identity</span>
+                lihat project ↗
+              </span>
+            </a>
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white 
+                border-2 border-[#111111] text-[10px] font-black text-[#111111] shadow">05</span>
+          </div>
+
+        </article>
+
+
+
+
+
+
+
+
+        <!-- ================= CARD terakhir ================= -->
+        <article class="group relative pt-4 px-2">
+          <a href="fotografi.html" class="block">
+            <div class="absolute inset-x-3 top-5 bottom-1 -rotate-3 bg-[#d6d3cb] border border-zinc-500
+             shadow-lg transition duration-300 group-hover:rotate-6">
+            </div>
+
+
+
+            <div
+              class="relative rotate-1 bg-[#f2efe9] border-2 border-[#111111] 
+            p-3 shadow-[0_14px_30px_rgba(0,0,0,0.65)] transition duration-300 group-hover:rotate-0 group-hover:-translate-y-1">
+              <div class="flex items-center justify-between mb-1 ">
+                <span class="inline-flex items-center gap-1 bg-[#d93829] 
+                text-white px-2 py-0.5 text-[9px] font-black uppercase tracking-wider">●
+                  project 5</span>
+                <span class="font-mono text-[10px] font-black text-[#111111]">Gallery</span>
+              </div>
+              <h3
+                class="text-3xl sm:text-4xl font-black uppercase tracking-tighter text-[#111111] leading-[0.88] select-none"
+                style="font-family: 'Impact', 'Arial Black', sans-serif;">
+                FOTOGRAFI
+              </h3>
+              <div
+                class="flex justify-between text-[8px] font-black uppercase tracking-widest text-zinc-700 mt-0.5 mb-1.5"
+                skew-x-6>
+                <span>HANDPHONE</span>
+                <span>foto</span>
+              </div>
+
+
+              <div class="relative aspect-[4/3] w-full border-2 border-[#111111] bg-[#8b6be8] overflow-visible">
+                <img src="gallery/ttb/page_01.webp" alt="project 12" loading="lazy" onclick="openZoom(this)"
+                  class="h-full w-full object-cover cursor-pointer" />
+                <span
+                  class="pointer-events-none absolute -top-3 -left-3 -rotate-12 bg-[#161618] 
+                text-white border-2 border-white px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider shadow-md">PLAYABLE!</span>
+                <div class="pointer-events-none absolute bottom-6 -left-3 -rotate-3 bg-white p-1 rounded-md shadow-md">
+                  <span class="block bg-[#111111] 
+                  text-[#c084fc] px-2 py-0.5 text-[11px] font-black leading-none rounded">foto*<br>street</span>
+                </div>
+                <div
+                  class="pointer-events-none absolute top-3 -right-3 rotate-3 w-20 bg-[#161618] border-2 border-white p-1 shadow-lg">
+                  <div class="text-[7px] font-black text-[#c084fc] leading-none mb-0.5">DECK</div>
+                  <img src="gallery/foto_05.webp" alt="" class="h-10 w-full object-cover" />
+                </div>
+
+                <div class="pointer-events-none absolute top-3 -left-3 rotate-3 w-20 z-20">
+                  <!-- Jepitan kertas di bagian atas -->
+                  <div class="relative mx-auto -mb-1.5 z-30 w-5 h-3.5 rounded-t-sm
+                  border-2 border-[#111111] bg-gradient-to-b from-zinc-200 to-zinc-400 shadow-sm">
+                    <span
+                      class="block mx-auto mt-0.5 w-2.5 h-1.5 rounded-t-xs border border-[#111111] bg-[#161618]"></span>
+                  </div>
+
+                  <!-- Kartu foto but -->
+                  <div
+                    class="relative bg-[#f4f1ea] border-2 border-white p-1 pb-2 shadow-[0_8px_16px_rgba(0,0,0,0.75)]">
+                    <div class="flex items-center justify-between text-[7px] font-black leading-none mb-1 px-0.5">
+                      <span class="text-[#7e22ce]">Foto</span>
+                      <span class="font-mono text-[6px] text-zinc-500">05</span>
+                    </div>
+                    <img src="gallery/foto_05.webp" alt="" class="h-10 w-full object-cover border border-[#111111]" />
+                    <!-- Strip bawah ala foto but / kontak sheet -->
+                    <div class="mt-1 flex items-center justify-between px-0.5">
+                      <span class="w-1.5 h-1.5 rounded-full bg-[#111111]"></span>
+                      <span class="font-mono text-[6px] tracking-widest text-zinc-700">BUT//05</span>
+                      <span class="w-1.5 h-1.5 rounded-full bg-[#111111]"></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="absolute bottom-0 right-2 w-44 h-24 -rotate-2 bg-[#f2efe9] border-2 
                 border-[#111111] shadow-lg transition duration-300 
                 group-hover:-rotate-6 group-hover:translate-x-1 flex flex-col justify-between p-2 text-[#111111]">
-                <!-- Header IG mini -->
-                <div class="flex items-center justify-between gap-1.5 border-b border-zinc-300 pb-1">
-                  <div class="flex items-center gap-1 min-w-0">
-                    <span class="w-3 h-3 rounded-full bg-[#8b6be8] border border-[#111111] shrink-0"></span>
-                    <span class="font-mono text-[8px] font-black truncate">@fcrybdibbi</span>
-                  </div>
-                  <span class="font-mono text-[7px] text-zinc-500">2h</span>
-                </div>
-
-                <!-- Love, like, share + tulisan -->
-                <div class="space-y-0.5">
-                  <div class="flex items-center justify-between text-[9px] font-bold">
-                    <div class="flex items-center gap-1.5">
-                      <span class="inline-flex items-center gap-0.5 text-[#e11d48]">❤︎︎<span
-                          class="font-mono text-[7px] text-[#111111]">128</span></span>
-                      <span class="inline-flex items-center gap-0.5">🗨<span
-                          class="font-mono text-[7px]">42</span></span>
-                      <span class="inline-flex items-center gap-0.5">➤ <span
-                          class="font-mono text-[7px]">19</span></span>
+                  <!-- Header IG mini -->
+                  <div class="flex items-center justify-between gap-1.5 border-b border-zinc-300 pb-1">
+                    <div class="flex items-center gap-1 min-w-0">
+                      <span class="w-3 h-3 rounded-full bg-[#8b6be8] border border-[#111111] shrink-0"></span>
+                      <span class="font-mono text-[8px] font-black truncate">@fcrybdibbi</span>
                     </div>
-                    <span class="font-mono text-[7px] uppercase px-1 bg-[#111111] text-[#f2efe9]">IG</span>
+                    <span class="font-mono text-[7px] text-zinc-500">2h</span>
                   </div>
 
-                  <p class="text-[8px] leading-tight line-clamp-1">
-                    <span class="font-black">fcrybdibbi</span> Foto selama kuliah.
-                  </p>
+                  <!-- Love, like, share + tulisan -->
+                  <div class="space-y-0.5">
+                    <div class="flex items-center justify-between text-[9px] font-bold">
+                      <div class="flex items-center gap-1.5">
+                        <span class="inline-flex items-center gap-0.5 text-[#e11d48]">❤︎︎<span
+                            class="font-mono text-[7px] text-[#111111]">128</span></span>
+                        <span class="inline-flex items-center gap-0.5">🗨<span
+                            class="font-mono text-[7px]">42</span></span>
+                        <span class="inline-flex items-center gap-0.5">➤ <span
+                            class="font-mono text-[7px]">19</span></span>
+                      </div>
+                      <span class="font-mono text-[7px] uppercase px-1 bg-[#111111] text-[#f2efe9]">IG</span>
+                    </div>
+
+                    <p class="text-[8px] leading-tight line-clamp-1">
+                      <span class="font-black">fcrybdibbi</span> Foto selama kuliah.
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
-        </a>
-        <div class="relative z-20 -mt-5 flex items-end justify-between px-1">
-          <a href="fotografi.html"
-            class="inline-block -rotate-2 bg-white p-1 rounded-xl shadow-[0_6px_14px_rgba(0,0,0,0.45)] group-hover:scale-105 transition">
-            <span
-              class="block bg-[#161618] text-[#c084fc] px-3 py-1 rounded-lg text-sm font-black tracking-tight leading-none">
-              <span class="block text-[9px] text-white font-serif italic font-normal">Fotografi</span>
-              Lihat projeck ↗
-            </span>
           </a>
-          <span class="inline-flex h-9 w-9 items-center justify-center 
+          <div class="relative z-20 -mt-5 flex items-end justify-between px-1">
+            <a href="fotografi.html"
+              class="inline-block -rotate-2 bg-white p-1 rounded-xl shadow-[0_6px_14px_rgba(0,0,0,0.45)] group-hover:scale-105 transition">
+              <span
+                class="block bg-[#161618] text-[#c084fc] px-3 py-1 rounded-lg text-sm font-black tracking-tight leading-none">
+                <span class="block text-[9px] text-white font-serif italic font-normal">Fotografi</span>
+                Lihat projeck ↗
+              </span>
+            </a>
+            <span class="inline-flex h-9 w-9 items-center justify-center 
                 rounded-full bg-white border-2 border-[#111111] text-[10px] font-black text-[#111111] shadow">05</span>
-        </div>
+          </div>
 
-      </article>
+        </article>
 
-    </div>
+      </div>
 
   </section>
 
