@@ -19,6 +19,20 @@
     <!-- File CSS Eksternal -->
     <link rel="stylesheet" href="style/style.css">
 
+    <!-- Optimasi HP: awan (mask-image + gambar besar) disembunyikan di layar kecil agar scroll tidak lag -->
+    <style>
+        img[src*="Adobe_ilustrasi/awan"] {
+            display: none;
+        }
+
+        @media (min-width: 640px) {
+            img[src*="Adobe_ilustrasi/awan"] {
+                display: block;
+            }
+        }
+    </style>
+
+
 </head>
 
 <body>
@@ -128,7 +142,7 @@
     <section class="relative z-10 w-full min-h-[auto] sm:min-h-screen overflow-hidden border-b border-white/10 
     bg-black flex flex-col justify-start py-6 sm:py-10" id="project-1">
 
-        <img src="Adobe_ilustrasi/awan1.webp" alt="" class="pointer-events-none absolute 
+        <img loading="lazy" decoding="async" src="Adobe_ilustrasi/awan1.webp" alt="" class="pointer-events-none absolute 
     inset-0 z-0 h-full w-full object-cover object-bottom 
       [mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)] 
       [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)]">
@@ -161,7 +175,7 @@
     <!-- ============ SLIDE 5 — Deskripsi Produk ============ -->
     <section
         class="relative z-10 w-full min-h-[auto] sm:min-h-screen overflow-hidden border-b border-white/10 bg-black flex flex-col justify-start py-6 sm:py-10">
-        <img src="Adobe_ilustrasi/awan2.webp" alt="" class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover object-bottom 
+        <img loading="lazy" decoding="async" src="Adobe_ilustrasi/awan2.webp" alt="" class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover object-bottom 
       [mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)] 
       [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)]">
 
@@ -192,14 +206,14 @@
 
             <div class="mt-4 sm:mt-8 grid w-full grid-cols-1 gap-4 sm:gap-6 sm:grid-cols-2 pb-4">
                 <div class="overflow-hidden rounded-lg">
-                    <img src="flipbook/ttb/Tindak Tutur Barudak-page-14.webp" alt="Mockup TTB 1"
-                        class="h-full max-h-[250px] sm:max-h-[380px] w-full object-cover" onclick="openZoom(this)"
-                        id="fotografi_pointer">
+                    <img loading="lazy" decoding="async" src="flipbook/ttb/Tindak Tutur Barudak-page-14.webp"
+                        alt="Mockup TTB 1" class="h-full max-h-[250px] sm:max-h-[380px] w-full object-cover"
+                        onclick="openZoom(this)" id="fotografi_pointer">
                 </div>
                 <div class="overflow-hidden rounded-lg [--delay:0.2s]">
-                    <img src="flipbook/ttb/Tindak Tutur Barudak-page-24.webp" alt="Mockup TTB 2"
-                        class="h-full max-h-[250px] sm:max-h-[380px] w-full object-cover" onclick="openZoom(this)"
-                        id="fotografi_pointer">
+                    <img loading="lazy" decoding="async" src="flipbook/ttb/Tindak Tutur Barudak-page-24.webp"
+                        alt="Mockup TTB 2" class="h-full max-h-[250px] sm:max-h-[380px] w-full object-cover"
+                        onclick="openZoom(this)" id="fotografi_pointer">
                 </div>
             </div>
         </div>
@@ -208,7 +222,7 @@
     <!-- ============ SLIDE 7 — Mockup Produk ============ -->
     <section
         class="relative z-10 w-full min-h-[auto] sm:min-h-screen overflow-hidden border-b border-white/10 bg-black flex flex-col justify-start py-6 sm:py-10">
-        <img src="Adobe_ilustrasi/awan2.webp" alt="" class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover object-bottom 
+        <img loading="lazy" decoding="async" src="Adobe_ilustrasi/awan2.webp" alt="" class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover object-bottom 
       [mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)] 
       [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)]">
 
@@ -219,12 +233,14 @@
 
             <div class="mt-4 flex w-full max-w-6xl flex-col items-center">
                 <div class="flex w-full flex-col sm:flex-row gap-2 sm:gap-0">
-                    <img src="flipbook/ttb/Tindak Tutur Barudak-page-18.webp" alt="Design Folcard"
-                        class="w-full object-contain sm:w-1/2 max-h-[200px] sm:max-h-none">
-                    <img src="flipbook/ttb/Tindak Tutur Barudak-page-17.webp" alt="Kemasan produk"
+                    <img loading="lazy" decoding="async" src="flipbook/ttb/Tindak Tutur Barudak-page-18.webp"
+                        alt="Design Folcard" class="w-full object-contain sm:w-1/2 max-h-[200px] sm:max-h-none">
+                    <img loading="lazy" decoding="async" src="flipbook/ttb/Tindak Tutur Barudak-page-17.webp"
+                        alt="Kemasan produk"
                         class="w-full object-contain sm:w-1/2 max-h-[200px] sm:max-h-none [--delay:0.2s]">
                 </div>
-                <img src="flipbook/ttb/Tindak Tutur Barudak-page-16.webp" alt="Logo merek dan t-shirt"
+                <img loading="lazy" decoding="async" src="flipbook/ttb/Tindak Tutur Barudak-page-16.webp"
+                    alt="Logo merek dan t-shirt"
                     class="max-h-[25vh] sm:max-h-[38vh] w-full max-w-3xl object-contain [--delay:0.4s] mt-2">
             </div>
         </div>
@@ -233,16 +249,16 @@
     <!-- ============ SLIDE 8 — Mockup Model ============ -->
     <section
         class="relative z-10 w-full min-h-[auto] sm:min-h-screen overflow-hidden border-b border-white/10 bg-black flex flex-col justify-start py-6 sm:py-10">
-        <img src="Adobe_ilustrasi/awan1.webp" alt="" class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover object-bottom 
+        <img loading="lazy" decoding="async" src="Adobe_ilustrasi/awan1.webp" alt="" class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover object-bottom 
       [mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)] 
       [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)]">
 
         <div class="relative z-10 flex h-full items-center py-4">
             <div class="grid w-full grid-cols-1 sm:grid-cols-2 gap-4">
-                <img src="flipbook/ttb/Tindak Tutur Barudak-page-25.webp" alt="Mockup model 1"
-                    class="w-full object-contain max-h-[300px] sm:max-h-none">
-                <img src="flipbook/ttb/Tindak Tutur Barudak-page-26.webp" alt="Mockup model 2"
-                    class="w-full object-contain max-h-[300px] sm:max-h-none [--delay:0.2s]">
+                <img loading="lazy" decoding="async" src="flipbook/ttb/Tindak Tutur Barudak-page-25.webp"
+                    alt="Mockup model 1" class="w-full object-contain max-h-[300px] sm:max-h-none">
+                <img loading="lazy" decoding="async" src="flipbook/ttb/Tindak Tutur Barudak-page-26.webp"
+                    alt="Mockup model 2" class="w-full object-contain max-h-[300px] sm:max-h-none [--delay:0.2s]">
             </div>
         </div>
 
@@ -250,7 +266,7 @@
         <a href="https://drive.google.com/file/d/1sm1iXnrQtOAV0-pJyXa1WimI-oC-3t0G/view?usp=drive_open" target="_blank"
             rel="noopener noreferrer"
             class="group absolute bottom-6 sm:bottom-12 left-1/2 -translate-x-1/2 z-30 flex flex-col items-center gap-1.5 rounded-xl border border-white/20 bg-black/75 px-3 py-2 sm:px-4 sm:py-3 shadow-xl backdrop-blur hover:bg-white hover:border-white">
-            <img src="Adobe_ilustrasi/btnwebp.webp" alt=""
+            <img loading="lazy" decoding="async" src="Adobe_ilustrasi/btnwebp.webp" alt=""
                 class="h-[35px] w-[35px] sm:h-[50px] sm:w-[50px] object-contain transition group-hover:scale-110">
             <span class="text-[10px] sm:text-[11px] font-semibold tracking-wide text-white group-hover:text-black">Lihat
                 Full
@@ -268,42 +284,42 @@
 
                 <!-- Item Gambar 1 -->
                 <div class="overflow-hidden rounded-xl shadow-lg bg-gray-800 group">
-                    <img src="mockup/pon01.webp" alt="Karya 1"
+                    <img loading="lazy" decoding="async" src="mockup/pon01.webp" alt="Karya 1"
                         class="w-full h-auto object-contain  transition duration-300 cursor-pointer"
                         onclick="openZoom(this)">
                 </div>
 
                 <!-- Item Gambar 2 -->
                 <div class="overflow-hidden rounded-xl shadow-lg bg-gray-800 group">
-                    <img src="mockup/pon02.webp" alt="Karya 2"
+                    <img loading="lazy" decoding="async" src="mockup/pon02.webp" alt="Karya 2"
                         class="w-full h-auto object-contain  transition duration-300 cursor-pointer"
                         onclick="openZoom(this)">
                 </div>
 
                 <!-- Item Gambar 3 -->
                 <div class="overflow-hidden rounded-xl shadow-lg bg-gray-800 group">
-                    <img src="mockup/pon03.webp" alt="Karya 3"
+                    <img loading="lazy" decoding="async" src="mockup/pon03.webp" alt="Karya 3"
                         class="w-full h-auto object-contain  transition duration-300 cursor-pointer"
                         onclick="openZoom(this)">
                 </div>
 
                 <!-- Item Gambar 4 -->
                 <div class="overflow-hidden rounded-xl shadow-lg bg-gray-800 group">
-                    <img src="mockup/pon04.webp" alt="Karya 4"
+                    <img loading="lazy" decoding="async" src="mockup/pon04.webp" alt="Karya 4"
                         class="w-full h-auto object-contain  transition duration-300 cursor-pointer"
                         onclick="openZoom(this)">
                 </div>
 
                 <!-- Item Gambar 5 -->
                 <div class="overflow-hidden rounded-xl shadow-lg bg-gray-800 group">
-                    <img src="mockup/pon05.webp" alt="Karya 5"
+                    <img loading="lazy" decoding="async" src="mockup/pon05.webp" alt="Karya 5"
                         class="w-full h-auto object-contain  transition duration-300 cursor-pointer"
                         onclick="openZoom(this)">
                 </div>
 
                 <!-- Item Gambar 6 -->
                 <div class="overflow-hidden rounded-xl shadow-lg bg-gray-800 group">
-                    <img src="mockup/pon06.webp" alt="Karya 6"
+                    <img loading="lazy" decoding="async" src="mockup/pon06.webp" alt="Karya 6"
                         class="w-full h-auto object-contain  transition duration-300 cursor-pointer"
                         onclick="openZoom(this)">
                 </div>
@@ -381,12 +397,18 @@
             //====== page yang mau di hilangkan 
             const hiddenHintSlides = [,];
 
+            let cachedSections = null;
+            let hintVisible = null;
+
             // 1. Fungsi untuk mengecek posisi scroll & toggle visibilitas hint
             function updateSpaceHintVisibility() {
                 if (!spaceHintEl) return;
 
-                const sections = Array.from(document.querySelectorAll('section, .cover-slide, .about-slide'))
-                    .filter(el => el.id !== 'dashboard-header' && !el.classList.contains('dashboard-nav'));
+                if (!cachedSections) {
+                    cachedSections = Array.from(document.querySelectorAll('section, .cover-slide, .about-slide'))
+                        .filter(el => el.id !== 'dashboard-header' && !el.classList.contains('dashboard-nav'));
+                }
+                const sections = cachedSections;
 
                 if (sections.length === 0) return;
 
@@ -400,10 +422,10 @@
                 // Cek apakah posisi scroll saat ini (atau slide berikutnya/terakhir) ada di daftar hide
                 const currentIndex = activeIndex === -1 ? sections.length - 1 : activeIndex;
 
-                if (hiddenHintSlides.includes(currentIndex) || activeIndex === -1) {
-                    spaceHintEl.style.display = 'none';
-                } else {
-                    spaceHintEl.style.display = 'flex';
+                const shouldShow = !(hiddenHintSlides.includes(currentIndex) || activeIndex === -1);
+                if (shouldShow !== hintVisible) {
+                    hintVisible = shouldShow;
+                    spaceHintEl.style.display = shouldShow ? 'flex' : 'none';
                 }
             }
 
@@ -449,7 +471,17 @@
             });
 
             // 3. Pantau scroll biasa (wheel/touch) untuk update tampilan hint
-            window.addEventListener('scroll', updateSpaceHintVisibility, {passive: true});
+            let hintTicking = false;
+            window.addEventListener('scroll', function () {
+                if (hintTicking) return;
+                hintTicking = true;
+                requestAnimationFrame(function () {
+                    updateSpaceHintVisibility();
+                    hintTicking = false;
+                });
+            }, {passive: true});
+
+            window.addEventListener('resize', function () {cachedSections = null;}, {passive: true});
 
             window.addEventListener('wheel', () => {
                 document.body.classList.remove('is-space-pressed');
@@ -497,7 +529,14 @@
                 });
             });
 
+            let navTicking = false;
             window.addEventListener('scroll', () => {
+                if (navTicking) return;
+                navTicking = true;
+                requestAnimationFrame(() => {navTicking = false; handleNavScroll();});
+            }, {passive: true});
+
+            function handleNavScroll() {
                 const currentScrollY = window.scrollY;
 
                 // Jika sedang auto-scroll karena tombol menu diklik, tahan agar tetap sembunyi
@@ -524,7 +563,7 @@
                     showNavbar();
                     lastScrollY = currentScrollY;
                 }
-            }, {passive: true});
+            }
         })();
 
     </script>
